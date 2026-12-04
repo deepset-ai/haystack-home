@@ -79,3 +79,6 @@ html:has(body.redesign){scroll-behavior:smooth}
 .footer-cols a{display:block;padding:5px 0;font-size:14px;font-weight:500;color:var(--navy)}
 .footer-cols a:hover{color:var(--blue)}
 @media(max-width:900px){.redesign-footer{grid-template-columns:1fr}.footer-cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Touch targets */
+@media(max-width:900px){.nav-cta{min-height:44px;display:inline-flex;align-items:center}.nav-toggle-btn{width:44px;height:44px}}

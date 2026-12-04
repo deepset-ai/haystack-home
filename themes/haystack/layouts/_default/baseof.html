@@ -7,8 +7,8 @@
     {{ partial "gtag-body" . }}
 
     <a class="skip-link" href="#content">Skip to content</a>
-    {{ partial "redesign/announcement.html" . }}
     {{ partial "redesign/header.html" . }}
+    {{ partial "redesign/announcement.html" . }}
     <main id="content">{{ block "main" . }}{{ end }}</main>
     {{ partial "redesign/footer.html" . }}
     <script src="/js/redesign-navigation.js" defer></script>

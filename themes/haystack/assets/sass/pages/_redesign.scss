@@ -70,3 +70,12 @@
 }
 
 html:has(body.redesign){scroll-behavior:smooth}
+
+/* Footer built from nav data */
+.redesign-footer{grid-template-columns:1fr 3fr}
+.footer-intro>p{font-size:13px;color:#6f728d;margin:14px 0 0;max-width:240px}
+.footer-cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:28px 24px}
+.footer-cols h2{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#777c98;margin:0 0 10px;font-weight:700}
+.footer-cols a{display:block;padding:5px 0;font-size:14px;font-weight:500;color:var(--navy)}
+.footer-cols a:hover{color:var(--blue)}
+@media(max-width:900px){.redesign-footer{grid-template-columns:1fr}.footer-cols{grid-template-columns:repeat(2,minmax(0,1fr))}}

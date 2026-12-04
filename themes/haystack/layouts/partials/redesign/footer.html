@@ -1,2 +1,14 @@
-<footer class="redesign-footer"><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"></span><strong>Haystack</strong></a><p>Open-source AI orchestration for production-grade agents.</p><div class="footer-links"><a href="/overview/intro/">Documentation</a><a href="https://github.com/deepset-ai/haystack">GitHub</a><a href="https://discord.com/invite/VBpFzsgRVF">Discord</a><a href="/">deepset</a></div><small>© 2026 deepset GmbH. Haystack is open source.</small></footer>
-
+<footer class="redesign-footer">
+  <div class="footer-intro">
+    <a class="brand footer-brand" href="/"><span class="brand-mark" aria-hidden="true"></span><strong>Haystack</strong></a>
+    <p>Open-source AI orchestration for production-grade agents.</p>
+  </div>
+  <nav class="footer-cols" aria-label="Footer">
+    {{ range site.Data.redesign_navigation.primary }}
+      {{ if .groups }}{{ range .groups }}
+        <section><h2>{{ .heading }}</h2>{{ range .links }}<a href="{{ .url }}"{{ if hasPrefix .url "http" }} rel="noopener"{{ end }}>{{ .label }}</a>{{ end }}</section>
+      {{ end }}{{ end }}
+    {{ end }}
+  </nav>
+  <small>© {{ now.Year }} deepset GmbH. Haystack is open source.</small>
+</footer>

@@ -21,8 +21,8 @@ body.redesign {
       h1 {
         font-family: inherit;
         font-size: clamp(3.2rem, 6vw, 6rem);
-        line-height: .95;
-        letter-spacing: -.055em;
+        line-height: 1;
+        letter-spacing: -.02em;
         font-weight: 500;
         color: var(--navy);
         margin: 0 0 24px;
@@ -95,8 +95,8 @@ body.redesign {
   .overview.article {
     .toc-sidebar { border-right: 1px solid var(--line); padding-right: 28px; a, summary { color: #666b88; } }
     .article-content {
-      h1 { font-family: inherit; font-size: clamp(3rem, 5vw, 5rem); line-height: .95; letter-spacing: -.055em; font-weight: 500; margin-bottom: 35px; color: var(--navy); }
-      h2 { font-size: 2rem; margin: 56px 0 16px; letter-spacing: -.03em; }
+      h1 { font-family: inherit; font-size: clamp(3rem, 5vw, 5rem); line-height: 1; letter-spacing: -.02em; font-weight: 500; margin-bottom: 35px; color: var(--navy); }
+      h2 { font-size: 2rem; margin: 56px 0 16px; letter-spacing: -.01em; }
       p, li { font-size: 1.05rem; line-height: 1.75; color: #555b78; }
       a { color: var(--blue); }
     }
@@ -106,7 +106,7 @@ body.redesign {
   .article-title h1, .article-content > h1, .blog-post-content h1 {
     font-size: clamp(2.4rem, 4.2vw, 4rem);
     line-height: 1.02;
-    letter-spacing: -.045em;
+    letter-spacing: -.02em;
     font-weight: 500;
     color: var(--navy);
   }

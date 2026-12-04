@@ -17,7 +17,15 @@ primary:
           - { label: "Enterprise Trial", url: "https://www.deepset.ai/deepset-studio", tag: "Sign up" }
           - { label: "Enterprise Blog", url: "https://www.deepset.ai/blog" }
   - label: "Solutions"
-    url: "/overview/use-cases/"
+    groups:
+      - heading: "Build with Haystack"
+        links:
+          - { label: "What will you build?", url: "/overview/use-cases/" }
+      - heading: "For organizations"
+        links:
+          - { label: "Enterprise", url: "https://www.deepset.ai/solutions/enterprise" }
+          - { label: "Public Sector", url: "https://www.deepset.ai/solutions/public-sector" }
+          - { label: "Defense & National Security", url: "https://www.deepset.ai/solutions/defense" }
   - label: "Resources"
     groups:
       - heading: "Learn"
@@ -48,5 +56,7 @@ primary:
     groups:
       - heading: "deepset"
         links:
-          - { label: "About deepset", url: "https://www.deepset.ai" }
+          - { label: "About deepset", url: "https://www.deepset.ai/about" }
+          - { label: "Partners", url: "https://www.deepset.ai/partners" }
+          - { label: "News", url: "https://www.deepset.ai/news" }
           - { label: "Careers", url: "https://www.deepset.ai/careers" }

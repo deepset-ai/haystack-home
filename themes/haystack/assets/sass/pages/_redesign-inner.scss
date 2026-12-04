@@ -12,7 +12,7 @@ body.redesign {
 
   // ---- Page hero (tutorials, cookbook, integrations, blog, release notes)
   .page-hero {
-    padding: 72px 4vw 62px;
+    padding: 72px var(--edge, 4vw) 62px;
     background: linear-gradient(135deg, #fff 45%, #eef3ff);
     border-bottom: 1px solid var(--line);
     > .container.container-padded { max-width: none; margin: 0; padding: 0; align-items: flex-end; }
@@ -35,7 +35,7 @@ body.redesign {
     }
   }
 
-  .container.container-padded, .grid-page-content .container, .blog-list .container, #release-notes .container { max-width: none; padding-left: 4vw; padding-right: 4vw; }
+  .container.container-padded, .grid-page-content .container, .blog-list .container, #release-notes .container { max-width: none; padding-left: var(--edge, 4vw); padding-right: var(--edge, 4vw); }
   .grid-page-content, .blog-list-content, #release-notes { background: #fff; padding-top: 52px; padding-bottom: 110px; }
   .grid-page h2.section-title, .blog-list h2.section-title { font-size: 1.25rem; font-weight: 700; }
 

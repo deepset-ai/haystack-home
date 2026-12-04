@@ -147,7 +147,6 @@ body.redesign .btn,body.redesign .docs-content a.btn{border-radius:8px;font-fami
 body.redesign .announcement{height:auto;margin:.5rem 2rem 0;padding:.625rem 1rem;border-radius:8px;background:#161731;color:#fff;font-size:15px;font-weight:500;line-height:1.3}
 body.redesign .announcement span:first-child{color:#cad7f8;font-weight:700}
 body.redesign .announcement a{color:#fff;font-weight:500}
-@media(max-width:600px){body.redesign .brand .logo-div,body.redesign .brand .ds{display:none}}
 @media(max-width:900px){body.redesign .announcement{margin:.5rem 1rem 0;font-size:13px}}
 body.redesign .mega-column a{white-space:normal}body.redesign .mega-column .nav-tag{white-space:nowrap;display:inline-block;vertical-align:middle}
 body.redesign .button{gap:.5rem}
@@ -229,3 +228,10 @@ body.redesign .hero{padding-top:61px}
 @media(max-width:1199px){body.redesign .nav{gap:8px}body.redesign .nav-dropdown>button,body.redesign .nav-links>a{padding:.5rem .375rem .5rem .625rem}body.redesign .nav-links>a{padding-right:.625rem}}
 @media(max-width:900px){body.redesign .hero{padding-top:70px}}
 @media(max-width:767px){body.redesign .nav{padding:12px 16px}body.redesign .brand{padding-left:0}}
+
+/* deepset.ai: both wordmarks drop out <=479px, leaving icon | icon */
+@media(max-width:479px){body.redesign .brand img[src*=logo-text]{display:none}body.redesign .brand img[src*=deepset-logo-icon],body.redesign .brand img[src*=haystack-logo-icon]{margin-right:0}}
+/* Keep the first menu link where deepset.ai has it (their 4 links are centred; ours extends rightwards with the 5th) */
+@media(min-width:1280px){body.redesign .nav{justify-content:flex-start}body.redesign .nav-links{margin-left:calc((100% - 245px - 125.7px - 551.5px)/2)}body.redesign .nav-actions{margin-left:auto}}
+@media(max-width:991px){body.redesign .nav-toggle-btn{flex:none;width:44px;height:44px;box-sizing:border-box}}
+body.redesign .container.container-padded{max-width:none;padding-left:var(--edge);padding-right:var(--edge)}

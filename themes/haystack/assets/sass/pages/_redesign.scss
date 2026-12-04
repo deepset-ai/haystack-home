@@ -235,3 +235,7 @@ body.redesign .hero{padding-top:61px}
 @media(min-width:1280px){body.redesign .nav{justify-content:flex-start}body.redesign .nav-links{margin-left:calc((100% - 245px - 125.7px - 551.5px)/2)}body.redesign .nav-actions{margin-left:auto}}
 @media(max-width:991px){body.redesign .nav-toggle-btn{flex:none;width:44px;height:44px;box-sizing:border-box}}
 body.redesign .container.container-padded{max-width:none;padding-left:var(--edge);padding-right:var(--edge)}
+/* every page container uses the same gutter as deepset.ai (.n-container: 40px / 16px, 1440px max) */
+body.redesign .container{max-width:none;padding-left:var(--edge);padding-right:var(--edge)}
+/* article reading column = deepset.ai article body (776px) */
+body.redesign .blog-post-content>p,body.redesign .blog-post-content>ul,body.redesign .blog-post-content>ol,body.redesign .blog-post-content>h2,body.redesign .blog-post-content>h3,body.redesign .blog-post-content>h4,body.redesign .blog-post-content>blockquote{max-width:776px}

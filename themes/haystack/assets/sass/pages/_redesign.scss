@@ -82,3 +82,18 @@ html:has(body.redesign){scroll-behavior:smooth}
 
 /* Touch targets */
 @media(max-width:900px){.nav-cta{min-height:44px;display:inline-flex;align-items:center}.nav-toggle-btn{width:44px;height:44px}}
+
+/* Hero pipeline card: clean vertical flow (replaces absolutely-positioned nodes) */
+body.redesign .pipeline{height:auto;display:flex;flex-direction:column;align-items:stretch;padding:68px 0 68px;position:relative}
+body.redesign .pipeline-top,body.redesign .pipeline-foot{position:absolute}
+body.redesign .pipeline-top{top:0}
+body.redesign .pipeline-top>span:first-child{text-transform:none;letter-spacing:.04em;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;color:#4b557f}
+body.redesign .pipeline-foot{bottom:0}
+body.redesign .pipeline .node{position:relative;top:auto;left:auto;right:auto;width:auto;margin:0 28px;padding:14px 18px;display:grid;grid-template-columns:auto 1fr;grid-template-areas:"tag name" "tag meta";column-gap:18px;align-items:center}
+body.redesign .pipeline .node small{grid-area:tag;margin:0;min-width:64px;font-size:9px}
+body.redesign .pipeline .node b{grid-area:name;font-size:14px}
+body.redesign .pipeline .node span{grid-area:meta;margin-top:3px;font-size:11px}
+body.redesign .pipeline .node-c{border-width:2px;padding:13px 17px}
+body.redesign .pipeline .connector{position:relative;top:auto;left:auto;right:auto;width:0;height:22px;margin:0 0 0 calc(28px + 18px + 32px);border-width:0 0 0 1px;align-self:flex-start}
+body.redesign .pipeline .connector::after{content:"";position:absolute;left:-4px;bottom:-1px;width:7px;height:7px;border-right:1px solid #6f8fe8;border-bottom:1px solid #6f8fe8;transform:rotate(45deg) translate(-2px,-2px)}
+@media(max-width:600px){body.redesign .pipeline{height:auto}body.redesign .pipeline .node{margin:0 16px;padding:12px 14px;column-gap:12px}body.redesign .pipeline .node small{min-width:56px}body.redesign .pipeline .connector{margin-left:calc(16px + 14px + 28px)}body.redesign .hero{min-height:0}}

@@ -232,7 +232,7 @@ body.redesign .hero{padding-top:61px}
 /* deepset.ai: both wordmarks drop out <=479px, leaving icon | icon */
 @media(max-width:479px){body.redesign .brand img[src*=logo-text]{display:none}body.redesign .brand img[src*=deepset-logo-icon],body.redesign .brand img[src*=haystack-logo-icon]{margin-right:0}}
 /* Keep the first menu link where deepset.ai has it (their 4 links are centred; ours extends rightwards with the 5th) */
-@media(min-width:1280px){body.redesign .nav{justify-content:flex-start}body.redesign .nav-links{margin-left:calc((100% - 245px - 125.7px - 551.5px)/2)}body.redesign .nav-actions{margin-left:auto}}
+@media(min-width:1280px){body.redesign .nav{justify-content:flex-start}body.redesign .nav-links{margin-left:#{"max(0px,min(calc((100% - 245px - 125.7px - 551.5px)/2 - 20px),calc(100% - 245px - 685.6px - 125.7px - 40px)))"}}body.redesign .nav-actions{margin-left:auto}}
 @media(max-width:991px){body.redesign .nav-toggle-btn{flex:none;width:44px;height:44px;box-sizing:border-box}}
 body.redesign .container.container-padded{max-width:none;padding-left:var(--edge);padding-right:var(--edge)}
 /* every page container uses the same gutter as deepset.ai (.n-container: 40px / 16px, 1440px max) */

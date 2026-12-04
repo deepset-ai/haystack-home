@@ -20,7 +20,7 @@ body.redesign {
       max-width: 960px;
       h1 {
         font-family: inherit;
-        font-size: clamp(3.2rem, 6vw, 6rem);
+        font-size: clamp(2.75rem, 5.4vw, 4.875rem);
         line-height: 1;
         letter-spacing: -.02em;
         font-weight: 500;
@@ -95,7 +95,7 @@ body.redesign {
   .overview.article {
     .toc-sidebar { border-right: 1px solid var(--line); padding-right: 28px; a, summary { color: #666b88; } }
     .article-content {
-      h1 { font-family: inherit; font-size: clamp(3rem, 5vw, 5rem); line-height: 1; letter-spacing: -.02em; font-weight: 500; margin-bottom: 35px; color: var(--navy); }
+      h1 { font-family: inherit; font-size: clamp(2.5rem, 5vw, 4.25rem); line-height: 1; letter-spacing: -.02em; font-weight: 500; margin-bottom: 35px; color: var(--navy); }
       h2 { font-size: 2rem; margin: 56px 0 16px; letter-spacing: -.01em; }
       p, li { font-size: 1.05rem; line-height: 1.75; color: #555b78; }
       a { color: var(--blue); }

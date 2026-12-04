@@ -1,11 +1,11 @@
 <header class="site-header">
   <nav class="nav" aria-label="Main navigation">
-    <a class="brand" href="/" aria-label="Haystack home"><span class="brand-mark" aria-hidden="true"></span><strong>Haystack</strong></a>
+    <a class="brand" href="/" aria-label="Haystack home"><span class="ds"><img src="/images/redesign/deepset-logo-icon.png" alt=""> </span><img class="ds" src="/images/redesign/deepset-logo-text.png" alt="deepset"><span class="logo-div" aria-hidden="true"></span><span class="hs"><img class="ic" src="/images/redesign/haystack-logo-icon.png" alt=""><img class="tx" src="/images/redesign/haystack-logo-text.png" alt="haystack" height="14"></span></a>
     <div class="nav-links">
       {{ range site.Data.redesign_navigation.primary }}
         {{ if .groups }}
           <div class="nav-dropdown">
-            <button type="button" aria-haspopup="true" aria-expanded="false">{{ .label }} <span aria-hidden="true">⌄</span></button>
+            <button type="button" aria-haspopup="true" aria-expanded="false">{{ .label }} <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6.5l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
             <div class="mega-menu" style="--cols:{{ len .groups }}">
               {{ range .groups }}
                 <section class="mega-column"><h2>{{ .heading }}</h2>{{ range .links }}<a href="{{ .url }}"{{ if hasPrefix .url "http" }} rel="noopener"{{ end }}>{{ .label }}{{ with .tag }} <span class="nav-tag">{{ . }}</span>{{ end }}</a>{{ end }}</section>
@@ -18,7 +18,7 @@
       {{ end }}
     </div>
     <div class="nav-actions">
-      <a class="nav-cta" href="https://www.deepset.ai/request-demo" rel="noopener">Book a Demo <span aria-hidden="true">↗</span></a>
+      <a class="nav-cta" href="https://www.deepset.ai/request-demo" rel="noopener">Book a Demo</a>
       <button class="nav-toggle-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
     </div>
   </nav>

@@ -1,5 +1,5 @@
 // Redesign (new visual look) - scoped to body.redesign so it cannot leak into inner pages.
-.redesign{--navy:#242747;--blue:#2558ff;--font-primary:Haffer,Arial,Helvetica,sans-serif;--pale:#e5edff;--ice:#f6f7fb;--mint:#e5f5ef;--line:rgba(27,29,59,.14);
+.redesign{--navy:#1b1d3b;--blue:#3356f1;--font-primary:Haffer,Arial,Helvetica,sans-serif;--pale:#e5edff;--ice:#f6f7fb;--mint:#e5f5ef;--line:rgba(27,29,59,.14);
   background:#fff;color:var(--navy);font-family:var(--font-primary);-webkit-font-smoothing:antialiased;
   *{box-sizing:border-box}
   a{color:inherit;text-decoration:none}
@@ -105,3 +105,47 @@ body.redesign :where(h3){letter-spacing:-.01em;line-height:1.1}
 body.redesign :where(h4,h5,h6){line-height:1.2}
 body.redesign :where(code,pre,kbd,samp){font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 @media(max-width:600px){body.redesign .hero h1{font-size:46px}body.redesign .section-heading h2,body.redesign .code-copy h2,body.redesign .community h2{font-size:36px}body.redesign .final-cta h2{font-size:42px}}
+
+/* ---- deepset.ai header + buttons (measured from deepset.ai's stylesheet) ---- */
+body.redesign .nav{height:auto;min-height:67px;padding:.75rem 2.5rem;border-bottom:0;column-gap:1.25rem}
+body.redesign .brand{display:flex;align-items:center;gap:.9rem;font-size:15px}
+body.redesign .brand img{display:block;height:auto}
+body.redesign .brand .ds img,body.redesign .brand img.ds{}
+body.redesign .brand img[src*=deepset-logo-icon]{width:20px}
+body.redesign .brand img[src*=deepset-logo-text]{width:55px}
+body.redesign .brand img[src*=haystack-logo-icon]{width:14px}
+body.redesign .brand img[src*=haystack-logo-text]{width:62.5px}
+body.redesign .brand .logo-div{width:1px;height:20px;background:#cad7f8}
+body.redesign .brand .hs{display:flex;align-items:center;gap:.4rem}
+body.redesign .brand-mark{display:none}
+body.redesign .nav-links{gap:0;font-size:15px;font-weight:500}
+body.redesign .nav-dropdown{height:auto;position:relative}
+body.redesign .nav-dropdown>button,body.redesign .nav-links>a{font-size:15px;font-weight:500;line-height:1;padding:.5rem .75rem .5rem 1.125rem;gap:.5rem;color:var(--navy)}
+body.redesign .nav-links>a{padding-right:1.125rem}
+body.redesign .nav-dropdown>button svg{width:16px;height:16px;transition:transform .2s ease}
+body.redesign .nav-dropdown:hover>button svg,body.redesign .nav-dropdown:focus-within>button svg{transform:rotate(180deg)}
+body.redesign .nav-dropdown>button span{display:none}
+body.redesign .mega-menu{left:50%;right:auto;top:100%;width:calc(var(--cols,3)*18rem);max-width:calc(100vw - 2rem);background:#fff;border:0;border-radius:12px;box-shadow:0 0 16px rgba(22,23,49,.1);padding:1.25rem 1.5rem 1rem;gap:1.5rem;transform:translate(-50%,6px)}
+body.redesign .nav-dropdown:hover .mega-menu,body.redesign .nav-dropdown:focus-within .mega-menu,body.redesign .nav-dropdown>button[aria-expanded="true"]+.mega-menu{transform:translate(-50%,0)}
+body.redesign .nav-dropdown:first-child .mega-menu{left:0;transform:translate(0,6px)}
+body.redesign .nav-dropdown:first-child:hover .mega-menu,body.redesign .nav-dropdown:first-child:focus-within .mega-menu,body.redesign .nav-dropdown:first-child>button[aria-expanded="true"]+.mega-menu{transform:none}
+body.redesign .nav-dropdown:last-child .mega-menu{left:auto;right:0;transform:translate(0,6px)}
+body.redesign .nav-dropdown:last-child:hover .mega-menu,body.redesign .nav-dropdown:last-child:focus-within .mega-menu,body.redesign .nav-dropdown:last-child>button[aria-expanded="true"]+.mega-menu{transform:none}
+body.redesign .mega-column h2{font-size:13px;font-weight:500;letter-spacing:.01em;color:#4e5271;margin:0 0 .5rem;padding:0 .625rem;border:0}
+body.redesign .mega-column a{font-size:15px;font-weight:400;line-height:1.3;color:#000;padding:.5rem .625rem;border-radius:6px;transition:background-color .2s}
+body.redesign .mega-column a:hover,body.redesign .mega-column a:focus{background:#e5edff;color:#000;transform:none}
+body.redesign .nav-cta,body.redesign .button{display:inline-flex;align-items:center;justify-content:center;gap:0;padding:.875rem 1.125rem;border-radius:8px;font-size:15px;font-weight:500;line-height:1.2;text-align:center;transition:background-color .2s,color .2s}
+body.redesign .nav-cta,body.redesign .button-light{background:var(--blue);color:#fff}
+body.redesign .nav-cta:hover,body.redesign .button-light:hover{background:#1f49d4}
+body.redesign .button-dark{background:#e4e6ed;color:var(--navy)}
+body.redesign .button-dark:hover{background:#cfd2e1}
+body.redesign .install{padding:.875rem 1.125rem;border-radius:8px;font-size:15px;gap:1rem;align-items:center;background:#e4e6ed}
+body.redesign .hero-actions{gap:.625rem}
+body.redesign .btn,body.redesign .docs-content a.btn{border-radius:8px;font-family:var(--font-primary);font-weight:500;font-size:15px;line-height:1.2}
+/* floating announcement bar under the nav, as on deepset.ai */
+body.redesign .announcement{height:auto;margin:.5rem 2rem 0;padding:.625rem 1rem;border-radius:8px;background:#161731;color:#fff;font-size:15px;font-weight:500;line-height:1.3}
+body.redesign .announcement span:first-child{color:#cad7f8;font-weight:700}
+body.redesign .announcement a{color:#fff;font-weight:500}
+@media(max-width:900px){body.redesign .nav{padding:.75rem 1rem}body.redesign .brand .logo-div,body.redesign .brand .ds{display:none}body.redesign .announcement{margin:.5rem 1rem 0;font-size:13px}}
+body.redesign .mega-column a{white-space:normal}body.redesign .mega-column .nav-tag{white-space:nowrap;display:inline-block;vertical-align:middle}
+body.redesign .button{gap:.5rem}

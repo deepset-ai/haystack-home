@@ -1,30 +1,52 @@
+# Single source of truth for the redesigned header (desktop mega menu + mobile menu).
+# Each primary item has either a `url` or `groups` (rendered as a dropdown / accordion).
 primary:
   - label: "Products & Services"
-    url: "/overview/intro/"
-  - label: "Community"
-    menu: community
+    groups:
+      - heading: "Haystack Open Source"
+        links:
+          - { label: "What is Haystack?", url: "/overview/intro/" }
+          - { label: "Get Started", url: "/overview/quick-start/" }
+          - { label: "Demos", url: "/overview/demo/" }
+          - { label: "Roadmap", url: "/overview/roadmap/" }
+          - { label: "Documentation", url: "https://docs.haystack.deepset.ai/docs" }
+          - { label: "Integrations", url: "/integrations/" }
+      - heading: "Haystack Enterprise"
+        links:
+          - { label: "Enterprise Platform", url: "https://www.deepset.ai/products-and-services/deepset-ai-platform" }
+          - { label: "Enterprise Trial", url: "https://www.deepset.ai/deepset-studio", tag: "Sign up" }
+          - { label: "Enterprise Blog", url: "https://www.deepset.ai/blog" }
   - label: "Solutions"
     url: "/overview/use-cases/"
   - label: "Resources"
-    url: "/blog/"
+    groups:
+      - heading: "Learn"
+        links:
+          - { label: "Tutorials", url: "/tutorials/" }
+          - { label: "Cookbook", url: "/cookbook/" }
+          - { label: "Haystack 3.0 Launch Week", url: "/launch-week/haystack-3/", tag: "New" }
+          - { label: "Release Notes", url: "/release-notes/" }
+      - heading: "Courses"
+        links:
+          - { label: "DataCamp: Building AI Agents", url: "https://app.datacamp.com/learn/courses/building-ai-agents-with-haystack" }
+          - { label: "DeepLearning.AI: Building AI Applications", url: "https://www.deeplearning.ai/short-courses/building-ai-applications-with-haystack/" }
+      - heading: "Read"
+        links:
+          - { label: "Blog", url: "/blog/" }
+          - { label: "Benchmarks", url: "/benchmarks/" }
+  - label: "Community"
+    groups:
+      - heading: "Connect"
+        links:
+          - { label: "GitHub", url: "https://github.com/deepset-ai/haystack" }
+          - { label: "Discord", url: "https://discord.com/invite/VBpFzsgRVF" }
+          - { label: "Events", url: "https://luma.com/haystack" }
+      - heading: "Get involved"
+        links:
+          - { label: "Ambassadors", url: "/ambassadors/" }
   - label: "Company"
-    url: "/ambassadors/"
-community:
-  - heading: "Get Started"
-    links:
-      - { label: "What is Haystack?", url: "/overview/intro/" }
-      - { label: "Get Started", url: "/overview/quick-start/" }
-      - { label: "Tutorials", url: "/tutorials/" }
-      - { label: "Recipes", url: "/cookbook/" }
-  - heading: "Grow"
-    links:
-      - { label: "Integrations", url: "/integrations/" }
-      - { label: "Documentation", url: "/overview/intro/" }
-      - { label: "Release Notes", url: "/release-notes/" }
-      - { label: "Blog", url: "/blog/" }
-  - heading: "Connect"
-    links:
-      - { label: "Github", url: "https://github.com/deepset-ai/haystack" }
-      - { label: "Discord", url: "https://discord.com/invite/VBpFzsgRVF" }
-      - { label: "Events", url: "https://luma.com/haystack" }
-      - { label: "Ambassadors", url: "/ambassadors/" }
+    groups:
+      - heading: "deepset"
+        links:
+          - { label: "About deepset", url: "https://www.deepset.ai" }
+          - { label: "Careers", url: "https://www.deepset.ai/careers" }

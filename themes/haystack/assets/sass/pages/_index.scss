@@ -857,6 +857,63 @@
     }
   }
 
+  .community-ambassador-note {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.25rem;
+    margin-top: 2rem;
+    padding: 1.25rem;
+    border: 0.58px solid var(--color-dark-blue);
+    border-radius: 0.5rem;
+    background-color: var(--color-white);
+
+    @include md {
+      flex-direction: row;
+      align-items: center;
+      gap: 1.5rem;
+      padding: 1.5rem 2rem;
+    }
+
+    .note-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      width: 3rem;
+      height: 3rem;
+      border-radius: 0.5rem;
+      background-color: rgba(var(--color-deepset-blue-rgb), 0.1);
+      color: var(--color-deepset-blue);
+    }
+
+    .note-text {
+      flex: 1;
+
+      h3 {
+        font-size: 1.125rem;
+        font-weight: var(--font-weight-extra-bold);
+        color: var(--color-dark-blue);
+        margin: 0;
+
+        @include md {
+          font-size: 1.25rem;
+        }
+      }
+
+      p {
+        margin: 0.25rem 0 0;
+        font-size: 0.9375rem;
+        line-height: 150%;
+        color: var(--color-dark-grey);
+      }
+    }
+
+    .btn {
+      flex-shrink: 0;
+    }
+  }
+
   .discord-card,
   .newsletter-card {
     display: flex;

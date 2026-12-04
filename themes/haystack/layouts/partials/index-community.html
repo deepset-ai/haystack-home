@@ -11,6 +11,22 @@
         {{ partial "newsletter-card" (dict "context" . "community" .Params.community) }}
       </div>
 
+      {{/* Ambassador banner */}}
+      {{ with .Params.community.ambassadorNote }}
+      <div class="community-ambassador-note">
+        <div class="note-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.5 6.6 19.5l1.2-6L3.3 9.3l6.1-.7L12 3z" />
+          </svg>
+        </div>
+        <div class="note-text">
+          <h3>{{ .title }}</h3>
+          <p>{{ .text }}</p>
+        </div>
+        {{ partial "arrow-button" (dict "context" $ "type" "link" "text" .buttonText "url" .url "color" "deepset-blue") }}
+      </div>
+      {{ end }}
+
       {{/* Upcoming Events */}}
       <div class="upcoming-events">
         <h3>Upcoming Haystack Events</h3>

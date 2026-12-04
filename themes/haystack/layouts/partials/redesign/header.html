@@ -3,10 +3,14 @@
     <a class="brand" href="/" aria-label="Haystack home"><span class="brand-mark" aria-hidden="true"></span><strong>Haystack</strong></a>
     <div class="nav-links">
       {{ range site.Data.redesign_navigation.primary }}
-        {{ if .menu }}
+        {{ if .groups }}
           <div class="nav-dropdown">
             <button type="button" aria-haspopup="true" aria-expanded="false">{{ .label }} <span aria-hidden="true">⌄</span></button>
-            {{ partial "redesign/community-menu.html" $ }}
+            <div class="mega-menu" style="--cols:{{ len .groups }}">
+              {{ range .groups }}
+                <section class="mega-column"><h2>{{ .heading }}</h2>{{ range .links }}<a href="{{ .url }}"{{ if hasPrefix .url "http" }} rel="noopener"{{ end }}>{{ .label }}{{ with .tag }} <span class="nav-tag">{{ . }}</span>{{ end }}</a>{{ end }}</section>
+              {{ end }}
+            </div>
           </div>
         {{ else }}
           <a href="{{ .url }}">{{ .label }}</a>
@@ -20,15 +24,17 @@
   </nav>
   <div class="mobile-menu" id="mobile-menu" hidden>
     {{ range site.Data.redesign_navigation.primary }}
-      {{ if .menu }}
-        {{ range site.Data.redesign_navigation.community }}
-          <section class="mobile-group"><h2>{{ .heading }}</h2>{{ range .links }}<a href="{{ .url }}">{{ .label }}</a>{{ end }}</section>
-        {{ end }}
+      {{ if .groups }}
+        <details class="mobile-group">
+          <summary>{{ .label }}</summary>
+          {{ range .groups }}
+            <h2>{{ .heading }}</h2>
+            {{ range .links }}<a href="{{ .url }}"{{ if hasPrefix .url "http" }} rel="noopener"{{ end }}>{{ .label }}{{ with .tag }} <span class="nav-tag">{{ . }}</span>{{ end }}</a>{{ end }}
+          {{ end }}
+        </details>
+      {{ else }}
+        <a class="mobile-link" href="{{ .url }}">{{ .label }}</a>
       {{ end }}
     {{ end }}
-    <section class="mobile-group mobile-primary">
-      {{ range site.Data.redesign_navigation.primary }}{{ if not .menu }}<a href="{{ .url }}">{{ .label }}</a>{{ end }}{{ end }}
-    </section>
   </div>
 </header>
-

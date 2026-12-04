@@ -12,6 +12,12 @@
   .resource-card footer{border:0;background:transparent;padding-left:0;padding-right:0}
   .hero-actions-inline{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
   .docs-content ul,.docs-content ol{margin:1em 0;padding-left:1.4em;list-style:revert}
+  .docs-content{min-width:0}
+  .tabbed-content-js{min-width:0;max-width:100%}
+  .tabbed-content-js .tabs{flex-wrap:wrap}
+  .tabbed-content-js .tab-pane{min-width:0;overflow-x:auto}
+  .docs-content pre{max-width:100%;overflow-x:auto}
+  .docs-content table{display:block;overflow-x:auto}
   .docs-content img{max-width:100%;height:auto}
   .docs-content table{border-collapse:collapse;width:100%}
   .inner-hero-copy>div{align-self:end}

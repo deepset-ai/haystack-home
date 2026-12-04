@@ -7,7 +7,7 @@
   {{ $items := $guides | append $featured | append $rest }}
   {{ $title := .Params.title | replaceRE "^[^A-Za-z0-9]+" "" | strings.TrimSpace }}
   <div class="inner-page">
-    {{ partial "redesign/inner-hero.html" (dict "crumb" "Community / Tutorials" "title" $title "accent" .Params.accent "desc" (.Params.subtitle | markdownify | plainify) "actions" (slice (dict "url" .Params.contribute.url "text" .Params.contribute.buttonText "primary" true))) }}
+    {{ partial "redesign/inner-hero.html" (dict "crumb" "Resources / Tutorials" "title" $title "accent" .Params.accent "desc" (.Params.subtitle | markdownify | plainify) "actions" (slice (dict "url" .Params.contribute.url "text" .Params.contribute.buttonText "primary" true))) }}
     {{ partial "redesign/catalog.html" (dict "kind" "tutorials" "items" $items "noun" "tutorials & walkthroughs" "allLabel" "All levels" "searchLabel" "tutorials" "cats" (slice "beginner" "intermediate" "advanced")) }}
   </div>
 {{ end }}

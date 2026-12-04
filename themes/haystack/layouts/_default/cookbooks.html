@@ -4,7 +4,7 @@
   {{ $topics := slice }}{{ range $items }}{{ range .Params.topics }}{{ $topics = $topics | append . }}{{ end }}{{ end }}
   {{ $title := .Params.title | replaceRE "^[^A-Za-z0-9]+" "" | strings.TrimSpace }}
   <div class="inner-page">
-    {{ partial "redesign/inner-hero.html" (dict "crumb" "Community / Cookbook" "title" $title "accent" .Params.accent "desc" (.Params.subtitle | markdownify | plainify) "actions" (slice (dict "url" .Params.contribute.url "text" .Params.contribute.buttonText "primary" true))) }}
+    {{ partial "redesign/inner-hero.html" (dict "crumb" "Resources / Cookbook" "title" $title "accent" .Params.accent "desc" (.Params.subtitle | markdownify | plainify) "actions" (slice (dict "url" .Params.contribute.url "text" .Params.contribute.buttonText "primary" true))) }}
     {{ partial "redesign/catalog.html" (dict "kind" "cookbook" "items" $items "noun" "recipes" "allLabel" "All topics" "searchLabel" "recipes" "cats" (sort ($topics | uniq))) }}
   </div>
 {{ end }}

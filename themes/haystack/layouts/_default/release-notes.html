@@ -3,7 +3,7 @@
   {{ $items := where .Data.Pages "Params.hidden" "!=" true }}
   {{ $title := .Params.title | replaceRE "^[^A-Za-z0-9]+" "" | strings.TrimSpace }}
   <div class="inner-page">
-    {{ partial "redesign/inner-hero.html" (dict "crumb" "Community / Release Notes" "title" $title "accent" .Params.accent "desc" .Params.subtitle) }}
+    {{ partial "redesign/inner-hero.html" (dict "crumb" "Resources / Release Notes" "title" $title "accent" .Params.accent "desc" .Params.subtitle) }}
     {{ partial "redesign/catalog.html" (dict "kind" "releases" "items" $items "noun" "releases" "allLabel" "All releases" "searchLabel" "releases" "cats" (slice "Major" "Minor" "Patch")) }}
   </div>
 {{ end }}

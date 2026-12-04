@@ -4,7 +4,7 @@
   {{ $types := slice }}{{ range $items }}{{ with .Params.type }}{{ $types = $types | append . }}{{ end }}{{ end }}
   {{ $title := .Params.title | replaceRE "^[^A-Za-z0-9]+" "" | strings.TrimSpace }}
   <div class="inner-page">
-    {{ partial "redesign/inner-hero.html" (dict "crumb" "Community / Integrations" "title" $title "accent" .Params.accent "desc" (.Params.subtitle | markdownify | plainify) "actions" (slice (dict "url" .Params.hero.url "text" .Params.hero.text "primary" true) (dict "url" .Params.hero.contributeUrl "text" .Params.hero.contributeText "primary" false))) }}
+    {{ partial "redesign/inner-hero.html" (dict "crumb" "Products &amp; Services / Integrations" "title" $title "accent" .Params.accent "desc" (.Params.subtitle | markdownify | plainify) "actions" (slice (dict "url" .Params.hero.url "text" .Params.hero.text "primary" true) (dict "url" .Params.hero.contributeUrl "text" .Params.hero.contributeText "primary" false))) }}
     {{ partial "redesign/catalog.html" (dict "kind" "integrations" "items" $items "noun" "integrations" "allLabel" "All types" "searchLabel" "integrations" "cats" (sort ($types | uniq))) }}
   </div>
 {{ end }}

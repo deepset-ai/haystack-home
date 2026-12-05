@@ -42,15 +42,11 @@ primary:
         links:
           - { label: "Blog", url: "/blog/" }
           - { label: "Benchmarks", url: "/benchmarks/" }
-  - label: "Community"
-    groups:
-      - heading: "Connect"
+      - heading: "Community"
         links:
           - { label: "GitHub", url: "https://github.com/deepset-ai/haystack" }
           - { label: "Discord", url: "https://discord.com/invite/VBpFzsgRVF" }
           - { label: "Events", url: "https://luma.com/haystack" }
-      - heading: "Get involved"
-        links:
           - { label: "Ambassadors", url: "/ambassadors/" }
   - label: "Company"
     groups:

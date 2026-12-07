@@ -265,3 +265,19 @@ body.redesign .announcement{width:calc(100% - 40px);max-width:1376px;margin:8.4p
 body.redesign .nav-cta,body.redesign .button-light,body.redesign .button-dark,body.redesign .btn{transition:color .3s,background-color .5s}
 body.redesign .nav-cta:hover,body.redesign .button-light:hover,body.redesign .btn-green:hover,body.redesign .btn-blue:hover{background:#26369e;color:#fff}
 body.redesign .button-dark:hover{background:#cfd2e1;color:#1b1d3b}
+
+/* Component audit: deepset.ai keeps nav (translucent white + 20px blur, no border) and announcement bar fixed while scrolling */
+body.redesign .site-header{position:sticky;top:0;z-index:900}
+body.redesign .site-header .nav{background:rgba(255,255,255,.5);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border-bottom:0}
+body.redesign .announcement{position:sticky;top:76px;z-index:800}
+@media(max-width:767px){body.redesign .announcement{top:75.6px}}
+
+/* Component audit: dropdown panels follow deepset.ai's narrow, centred list panels (16px 14px padding, 37px rows) */
+@media(min-width:992px){
+body.redesign .mega-menu{left:50%;right:auto;width:max-content;min-width:240px;max-width:24rem;padding:16px 14px;display:flex;flex-direction:column;gap:12px;transform:translate(-50%,6px)}
+body.redesign .mega-menu.wide{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:36rem;max-width:calc(100vw - 2rem);column-gap:12px;row-gap:12px}
+body.redesign .nav-dropdown:first-child .mega-menu,body.redesign .nav-dropdown:last-child .mega-menu{left:50%;right:auto;transform:translate(-50%,6px)}
+body.redesign .nav-dropdown:hover .mega-menu,body.redesign .nav-dropdown:focus-within .mega-menu,body.redesign .nav-dropdown>button[aria-expanded="true"]+.mega-menu,body.redesign .nav-dropdown:first-child:hover .mega-menu,body.redesign .nav-dropdown:last-child:hover .mega-menu{transform:translate(-50%,0)}
+body.redesign .mega-column a{line-height:21px}
+body.redesign .mega-column h2{line-height:15px;margin-bottom:6px}
+}

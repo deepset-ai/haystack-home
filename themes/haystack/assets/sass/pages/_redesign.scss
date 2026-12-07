@@ -292,3 +292,8 @@ body.redesign .nav-dropdown:nth-child(3){position:static}
 body.redesign .nav-dropdown:nth-child(3) .mega-menu{left:auto;right:0;top:52.3px;transform:translate(0,6px)}
 body.redesign .nav-dropdown:nth-child(3):hover .mega-menu,body.redesign .nav-dropdown:nth-child(3):focus-within .mega-menu,body.redesign .nav-dropdown:nth-child(3)>button[aria-expanded="true"]+.mega-menu{transform:none}
 }
+
+/* Component audit: footer column rhythm (64px top, 18.2px titles at 50% white, 27.4px link rows) */
+body.redesign .redesign-footer{padding-top:64px}
+body.redesign .footer-cols h2{color:rgba(255,255,255,.5);letter-spacing:.13px;line-height:18.2px;margin-bottom:8px}
+body.redesign .footer-cols a{padding:3.2px 0;line-height:21px}

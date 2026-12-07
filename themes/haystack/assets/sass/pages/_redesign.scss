@@ -260,3 +260,8 @@ html:has(body.redesign)::-webkit-scrollbar{display:none}
 /* announcement bar: deepset.ai's wrapper leaves 20px each side and caps the box at 1376px (8px sides on phones) */
 body.redesign .announcement{width:calc(100% - 40px);max-width:1376px;margin:8.4px auto 0}
 @media(max-width:767px){body.redesign .announcement{width:calc(100% - 16px);margin:8px auto 0;padding:8px 8px 8px 16px}}
+
+/* Component audit: button hover states match deepset.ai (primary #26369e, 0.5s bg / 0.3s colour) */
+body.redesign .nav-cta,body.redesign .button-light,body.redesign .button-dark,body.redesign .btn{transition:color .3s,background-color .5s}
+body.redesign .nav-cta:hover,body.redesign .button-light:hover,body.redesign .btn-green:hover,body.redesign .btn-blue:hover{background:#26369e;color:#fff}
+body.redesign .button-dark:hover{background:#cfd2e1;color:#1b1d3b}

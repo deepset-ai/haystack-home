@@ -348,3 +348,23 @@ body.redesign .eco-grid .button,body.redesign .eco-grid .text-link{margin-top:au
 body.redesign .redesign-footer small a{color:inherit;text-decoration:underline}
 body.redesign .redesign-footer small .legal{float:right;display:inline-flex;gap:1.25rem}
 @media(max-width:900px){body.redesign .eco-grid{grid-template-columns:1fr}body.redesign .redesign-footer small .legal{float:none;display:flex;margin-top:.5rem}}
+
+/* Community extras: newsletter, talks, hero note */
+body.redesign .hero-note{margin:20px 0 0;font-size:14px;color:rgba(27,29,59,.7)}
+body.redesign .hero-note a{color:var(--blue);font-weight:500}
+body.redesign .community-more{background:var(--blue);color:#fff;display:grid;grid-template-columns:1.2fr 1fr;gap:48px;padding-top:0;border-top:1px solid rgba(255,255,255,.2);margin-top:-1px}
+body.redesign .community-more .kicker{color:#cad7ff}
+body.redesign .community-more h3{font-size:32px;line-height:1.2;margin:8px 0}
+body.redesign .community-more p{margin:0 0 16px}
+body.redesign .newsletter{padding-top:56px}
+body.redesign .talks{padding-top:56px}
+body.redesign .talks ul{list-style:none;margin:12px 0 0;padding:0}
+body.redesign .talks li{border-top:1px solid rgba(255,255,255,.25)}
+body.redesign .talks a{display:block;padding:12px 0;color:#fff;font-weight:500}
+body.redesign .talks a:hover{text-decoration:underline}
+body.redesign .js-newsletter-form{display:flex;flex-wrap:wrap;gap:12px}
+body.redesign .js-newsletter-form input{flex:1 1 220px;min-width:0;padding:.875rem 1rem;border-radius:8px;border:1px solid rgba(255,255,255,.4);background:#fff;color:var(--navy);font:inherit;font-size:15px}
+body.redesign .js-newsletter-form .button{background:var(--navy);border:0;cursor:pointer}
+body.redesign .js-newsletter-form .button:disabled{opacity:.6;cursor:not-allowed}
+body.redesign .js-newsletter-form .success-message{flex-basis:100%;font-size:14px}
+@media(max-width:900px){body.redesign .community-more{grid-template-columns:1fr;gap:0}body.redesign .talks{padding-top:32px;padding-bottom:16px}}

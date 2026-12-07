@@ -13,6 +13,7 @@ primary:
           - { label: "Integrations", url: "/integrations/" }
       - heading: "Haystack Enterprise"
         links:
+          - { label: "Enterprise Support", url: "https://www.deepset.ai/products-and-services/haystack-enterprise" }
           - { label: "Enterprise Platform", url: "https://www.deepset.ai/haystack-platform" }
           - { label: "Enterprise Trial", url: "https://www.deepset.ai/deepset-studio", tag: "Sign up" }
           - { label: "Enterprise Blog", url: "https://www.deepset.ai/blog" }
@@ -45,9 +46,14 @@ primary:
       - heading: "Community"
         links:
           - { label: "GitHub", url: "https://github.com/deepset-ai/haystack" }
-          - { label: "Discord", url: "https://discord.com/invite/VBpFzsgRVF" }
+          - { label: "Discord", url: "https://discord.com/invite/xYvH6drSmA" }
           - { label: "Events", url: "https://luma.com/haystack" }
           - { label: "Ambassadors", url: "/ambassadors/" }
+          - { label: "GitHub Discussions", url: "https://github.com/deepset-ai/haystack/discussions" }
+          - { label: "Hugging Face", url: "https://huggingface.co/deepset" }
+          - { label: "YouTube", url: "https://www.youtube.com/channel/UC5dfn9m310oyt-cbeegfvZw" }
+          - { label: "X / Twitter", url: "https://twitter.com/haystack_ai" }
+          - { label: "LinkedIn", url: "https://www.linkedin.com/company/deepset-ai" }
   - label: "Company"
     groups:
       - heading: "deepset"

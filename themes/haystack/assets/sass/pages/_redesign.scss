@@ -334,3 +334,17 @@ body.redesign .pipeline .node-e{animation-delay:3s}
 @keyframes toolPulse{0%,45%,100%{box-shadow:0 0 0 4px rgba(107,145,255,.16),0 14px 30px rgba(51,86,241,.12)}15%,30%{box-shadow:0 0 0 6px rgba(51,86,241,.35),0 14px 30px rgba(51,86,241,.2)}}
 @media(prefers-reduced-motion:reduce){body.redesign .pipeline-flow .back,body.redesign .pipeline .node-b,body.redesign .pipeline .node-e{animation:none}}
 @media(max-width:600px){body.redesign .pipeline .node,body.redesign .pipeline .node-a,body.redesign .pipeline .node-b,body.redesign .pipeline .node-c,body.redesign .pipeline .node-d,body.redesign .pipeline .node-e{width:auto;top:auto;left:auto;right:auto;animation:none}}
+
+/* Ecosystem section + footer legal (restores old-site content) */
+body.redesign .ecosystem{background:var(--pale)}
+body.redesign .eco-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:56px}
+body.redesign .eco-grid article{background:#fff;border:1px solid var(--line);border-radius:12px;padding:32px;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+body.redesign .eco-grid article.eco-oss{border:2px solid var(--blue)}
+body.redesign .eco-grid h3{font-size:28px;line-height:1.2;margin:0}
+body.redesign .eco-grid p{margin:0}
+body.redesign .eco-grid ul{margin:0;padding-left:18px;flex:1}
+body.redesign .eco-grid li{margin:4px 0;line-height:1.4}
+body.redesign .eco-grid .button,body.redesign .eco-grid .text-link{margin-top:auto}
+body.redesign .redesign-footer small a{color:inherit;text-decoration:underline}
+body.redesign .redesign-footer small .legal{float:right;display:inline-flex;gap:1.25rem}
+@media(max-width:900px){body.redesign .eco-grid{grid-template-columns:1fr}body.redesign .redesign-footer small .legal{float:none;display:flex;margin-top:.5rem}}

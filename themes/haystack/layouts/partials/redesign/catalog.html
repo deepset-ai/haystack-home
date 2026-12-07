@@ -47,12 +47,14 @@
         {{ $tag = $kindName }}{{ $meta = $p.Date | time.Format ":date_long" }}{{ $cats = slice $kindName }}{{ $date = $p.Date.Format "2006-01-02" }}
       {{ end }}
       {{ $catKeys := slice }}{{ range $cats }}{{ $catKeys = $catKeys | append (. | urlize) }}{{ end }}
-      <a class="resource-card{{ if eq $i 0 }} feature-card{{ end }}{{ if eq $kind "integrations" }} integration-card{{ else if eq $kind "blog" }} article-card{{ else if or (eq $kind "tutorials") (eq $kind "cookbook") }} technical-card{{ end }}"
+      <a class="resource-card{{ if eq $i 0 }} feature-card{{ end }}{{ if eq $kind "integrations" }} integration-card{{ else if or (eq $kind "blog") (eq $kind "releases") }} article-card{{ else if or (eq $kind "tutorials") (eq $kind "cookbook") }} technical-card{{ end }}"
          href="{{ $p.RelPermalink }}" data-card data-category="{{ delimit $catKeys "|" }}" data-title="{{ $title }}" data-date="{{ $date }}">
         {{ if eq $kind "integrations" }}
           <div class="logo-stage">{{ with $p.Params.logo }}<img src="{{ . }}" alt="{{ $title }} logo" loading="lazy">{{ else }}<img src="/images/logos/haystack.png" alt="" loading="lazy">{{ end }}</div>
         {{ else if eq $kind "blog" }}
           <div class="article-image"><img src="{{ with $p.Params.featured_image }}{{ $p.Permalink }}{{ . }}{{ else }}/images/hero-bg.png{{ end }}" alt="" loading="lazy"></div>
+        {{ else if eq $kind "releases" }}
+          <div class="article-image"><img src="/images/release-notes.png" alt="" loading="lazy"></div>
         {{ else if or (eq $kind "tutorials") (eq $kind "cookbook") }}
           <div class="tech-stage" aria-hidden="true"><span>{{ upper $stage }}</span><i></i><i></i><i></i></div>
         {{ end }}

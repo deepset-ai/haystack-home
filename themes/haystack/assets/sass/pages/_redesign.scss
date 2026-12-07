@@ -257,3 +257,6 @@ body.redesign .blog-post-content>p,body.redesign .blog-post-content>ul,body.rede
 html:has(body.redesign){scrollbar-width:none;-ms-overflow-style:none}
 html:has(body.redesign)::-webkit-scrollbar{display:none}
 @media(max-width:767px){body.redesign .hero h1{margin-bottom:40px}body.redesign .hero-sub{margin:0}body.redesign .hero-actions{margin-top:40px}}
+/* announcement bar: deepset.ai's wrapper leaves 20px each side and caps the box at 1376px (8px sides on phones) */
+body.redesign .announcement{width:calc(100% - 40px);max-width:1376px;margin:8.4px auto 0}
+@media(max-width:767px){body.redesign .announcement{width:calc(100% - 16px);margin:8px auto 0;padding:8px 8px 8px 16px}}

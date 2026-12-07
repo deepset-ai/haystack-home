@@ -369,3 +369,8 @@ body.redesign .js-newsletter-form .button{background:var(--navy);border:0;cursor
 body.redesign .js-newsletter-form .button:disabled{opacity:.6;cursor:not-allowed}
 body.redesign .js-newsletter-form .success-message{flex-basis:100%;font-size:14px}
 @media(max-width:900px){body.redesign .community-more{grid-template-columns:1fr;gap:0}body.redesign .talks{padding-top:32px;padding-bottom:16px}}
+
+/* Blog card authors (restored from old card) */
+body.redesign .card-authors{display:flex;flex-wrap:wrap;gap:6px 14px;margin:14px 0 0;padding:0 20px 14px;font-size:13px;color:rgba(27,29,59,.7)}
+body.redesign .card-author{display:inline-flex;align-items:center;gap:8px}
+body.redesign .card-author img{width:24px;height:24px;border-radius:50%;object-fit:cover}

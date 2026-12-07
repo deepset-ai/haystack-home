@@ -6,7 +6,7 @@
         {{ if .groups }}
           <div class="nav-dropdown">
             <button type="button" aria-haspopup="true" aria-expanded="false">{{ .label }} <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6.5l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-            <div class="mega-menu" style="--cols:{{ len .groups }}">
+            {{ $n := 0 }}{{ range .groups }}{{ $n = add $n (len .links) }}{{ end }}<div class="mega-menu{{ if gt $n 7 }} wide{{ end }}" style="--cols:{{ len .groups }}">
               {{ range .groups }}
                 <section class="mega-column"><h2>{{ .heading }}</h2>{{ range .links }}<a href="{{ .url }}"{{ if hasPrefix .url "http" }} rel="noopener"{{ end }}>{{ .label }}{{ with .tag }} <span class="nav-tag">{{ . }}</span>{{ end }}</a>{{ end }}</section>
               {{ end }}

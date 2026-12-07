@@ -281,3 +281,14 @@ body.redesign .nav-dropdown:hover .mega-menu,body.redesign .nav-dropdown:focus-w
 body.redesign .mega-column a{line-height:21px}
 body.redesign .mega-column h2{line-height:15px;margin-bottom:6px}
 }
+
+/* Component audit: form fields match deepset.ai (1px #c9cce5 border, 4px radius, 12px padding, 45px, #4e5271 text) */
+body.redesign input:not([type=hidden]):not([type=checkbox]):not([type=radio]):not([type=submit]):not([type=button]),body.redesign select,body.redesign textarea{border:1px solid #c9cce5;border-radius:4px;color:#4e5271;font-family:inherit;font-size:16px;padding:12px;background-color:#fff}
+body.redesign input:not([type=hidden]):not([type=checkbox]):not([type=radio]):not([type=submit]):not([type=button]),body.redesign select{height:45.2px;padding-top:0;padding-bottom:0}
+body.redesign input:focus,body.redesign select:focus,body.redesign textarea:focus{outline:0;border-color:#3356f1}
+body.redesign .filters input,body.redesign .filters select{min-height:45.2px;padding:0 12px;border-radius:4px;border-color:#c9cce5;color:#4e5271}
+@media(min-width:992px){
+body.redesign .nav-dropdown:nth-child(3){position:static}
+body.redesign .nav-dropdown:nth-child(3) .mega-menu{left:auto;right:0;top:52.3px;transform:translate(0,6px)}
+body.redesign .nav-dropdown:nth-child(3):hover .mega-menu,body.redesign .nav-dropdown:nth-child(3):focus-within .mega-menu,body.redesign .nav-dropdown:nth-child(3)>button[aria-expanded="true"]+.mega-menu{transform:none}
+}

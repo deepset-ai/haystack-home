@@ -318,3 +318,19 @@ body.redesign .err404-btn{font-size:16px;gap:6px}
 body.redesign .err404-num{line-height:65vw}
 @media(min-width:992px){body.redesign .nav-dropdown:nth-child(3) .mega-menu.wide{width:754px;max-width:100vw}}
 @media(min-width:901px){body.redesign .redesign-footer{padding-bottom:57.2px}}
+
+/* Hero agent card: autonomous loop (agent decides between tools and answering), not a linear pipeline */
+body.redesign .pipeline .node{width:42%}
+body.redesign .pipeline .node-a{top:11%;left:5%;right:auto}
+body.redesign .pipeline .node-c{top:30%;left:20%;right:auto;width:60%;border:2px solid var(--blue)}
+body.redesign .pipeline .node-b{top:55%;left:5%;right:auto}
+body.redesign .pipeline .node-e{top:55%;left:auto;right:5%}
+body.redesign .pipeline .node-d{top:75%;left:25%;right:auto;width:50%}
+body.redesign .pipeline-flow .back{stroke:#3356f1;stroke-dasharray:3 7;animation:agentBack 1.4s linear infinite}
+body.redesign .pipeline-flow .done{stroke:#1f9d6b}
+body.redesign .pipeline .node-b,body.redesign .pipeline .node-e{animation:toolPulse 6s ease-in-out infinite}
+body.redesign .pipeline .node-e{animation-delay:3s}
+@keyframes agentBack{to{stroke-dashoffset:-20}}
+@keyframes toolPulse{0%,45%,100%{box-shadow:0 0 0 4px rgba(107,145,255,.16),0 14px 30px rgba(51,86,241,.12)}15%,30%{box-shadow:0 0 0 6px rgba(51,86,241,.35),0 14px 30px rgba(51,86,241,.2)}}
+@media(prefers-reduced-motion:reduce){body.redesign .pipeline-flow .back,body.redesign .pipeline .node-b,body.redesign .pipeline .node-e{animation:none}}
+@media(max-width:600px){body.redesign .pipeline .node,body.redesign .pipeline .node-a,body.redesign .pipeline .node-b,body.redesign .pipeline .node-c,body.redesign .pipeline .node-d,body.redesign .pipeline .node-e{width:auto;top:auto;left:auto;right:auto;animation:none}}

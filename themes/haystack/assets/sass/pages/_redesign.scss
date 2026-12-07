@@ -346,8 +346,9 @@ body.redesign .eco-grid ul{margin:0;padding-left:18px;flex:1}
 body.redesign .eco-grid li{margin:4px 0;line-height:1.4}
 body.redesign .eco-grid .button,body.redesign .eco-grid .text-link{margin-top:auto}
 body.redesign .redesign-footer small a{color:inherit;text-decoration:underline}
-body.redesign .redesign-footer small .legal{float:right;display:inline-flex;gap:1.25rem}
-@media(max-width:900px){body.redesign .eco-grid{grid-template-columns:1fr}body.redesign .redesign-footer small .legal{float:none;display:flex;margin-top:.5rem}}
+body.redesign .redesign-footer small{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1.5rem}
+body.redesign .redesign-footer small .legal{display:inline-flex;gap:1.25rem}
+@media(max-width:900px){body.redesign .eco-grid{grid-template-columns:1fr}}
 
 /* Community extras: newsletter, talks, hero note */
 body.redesign .hero-note{margin:20px 0 0;font-size:14px;color:rgba(27,29,59,.7)}

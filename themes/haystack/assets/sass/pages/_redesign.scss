@@ -239,3 +239,4 @@ body.redesign .blog-post-content>p,body.redesign .blog-post-content>ul,body.rede
 /* hero vertical rhythm as on deepset.ai: h1 -> 84px -> copy -> 40px -> buttons */
 @media(min-width:768px){body.redesign .hero h1{margin-bottom:84px}body.redesign .hero-sub{max-width:643px}body.redesign .hero-actions{margin-top:40px}}
 @media(max-width:767px){body.redesign .brand{padding-right:0}}
+@media(min-width:1200px){body.redesign .hero-sub{min-height:75.6px}}

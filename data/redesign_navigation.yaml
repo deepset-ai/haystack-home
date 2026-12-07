@@ -1,0 +1,64 @@
+# Single source of truth for the redesigned header (desktop mega menu + mobile menu).
+# Each primary item has either a `url` or `groups` (rendered as a dropdown / accordion).
+primary:
+  - label: "Products & Services"
+    groups:
+      - heading: "Haystack Open Source"
+        links:
+          - { label: "What is Haystack?", url: "/overview/intro/" }
+          - { label: "Get Started", url: "/overview/quick-start/" }
+          - { label: "Demos", url: "/overview/demo/" }
+          - { label: "Roadmap", url: "/overview/roadmap/" }
+          - { label: "Documentation", url: "https://docs.haystack.deepset.ai/docs" }
+          - { label: "Integrations", url: "/integrations/" }
+      - heading: "Haystack Enterprise"
+        links:
+          - { label: "Enterprise Support", url: "https://www.deepset.ai/products-and-services/haystack-enterprise" }
+          - { label: "Enterprise Platform", url: "https://www.deepset.ai/haystack-platform" }
+          - { label: "Enterprise Trial", url: "https://www.deepset.ai/deepset-studio", tag: "Sign up" }
+          - { label: "Enterprise Blog", url: "https://www.deepset.ai/blog" }
+  - label: "Solutions"
+    groups:
+      - heading: "Build with Haystack"
+        links:
+          - { label: "What will you build?", url: "/overview/use-cases/" }
+      - heading: "For organizations"
+        links:
+          - { label: "Enterprise", url: "https://www.deepset.ai/solutions/enterprise" }
+          - { label: "Public Sector", url: "https://www.deepset.ai/solutions/public-sector" }
+          - { label: "Defense & National Security", url: "https://www.deepset.ai/solutions/defense" }
+  - label: "Resources"
+    groups:
+      - heading: "Learn"
+        links:
+          - { label: "Tutorials", url: "/tutorials/" }
+          - { label: "Cookbook", url: "/cookbook/" }
+          - { label: "Haystack 3.0 Launch Week", url: "/launch-week/haystack-3/", tag: "New" }
+          - { label: "Release Notes", url: "/release-notes/" }
+      - heading: "Courses"
+        links:
+          - { label: "DataCamp: Building AI Agents", url: "https://app.datacamp.com/learn/courses/building-ai-agents-with-haystack" }
+          - { label: "DeepLearning.AI: Building AI Applications", url: "https://www.deeplearning.ai/short-courses/building-ai-applications-with-haystack/" }
+      - heading: "Read"
+        links:
+          - { label: "Blog", url: "/blog/" }
+          - { label: "Benchmarks", url: "/benchmarks/" }
+      - heading: "Community"
+        links:
+          - { label: "GitHub", url: "https://github.com/deepset-ai/haystack" }
+          - { label: "Discord", url: "https://discord.com/invite/xYvH6drSmA" }
+          - { label: "Events", url: "https://luma.com/haystack" }
+          - { label: "Ambassadors", url: "/ambassadors/" }
+          - { label: "GitHub Discussions", url: "https://github.com/deepset-ai/haystack/discussions" }
+          - { label: "Hugging Face", url: "https://huggingface.co/deepset" }
+          - { label: "YouTube", url: "https://www.youtube.com/channel/UC5dfn9m310oyt-cbeegfvZw" }
+          - { label: "X / Twitter", url: "https://twitter.com/haystack_ai" }
+          - { label: "LinkedIn", url: "https://www.linkedin.com/company/deepset-ai" }
+  - label: "Company"
+    groups:
+      - heading: "deepset"
+        links:
+          - { label: "About deepset", url: "https://www.deepset.ai/about" }
+          - { label: "Partners", url: "https://www.deepset.ai/partners" }
+          - { label: "News", url: "https://www.deepset.ai/news" }
+          - { label: "Careers", url: "https://www.deepset.ai/careers" }

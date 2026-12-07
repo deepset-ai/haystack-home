@@ -1,0 +1,1 @@
+<section class="trust"><p>{{ with .Params.hero.logos.title }}{{ . | plainify }}{{ else }}The open-source foundation for AI teams at{{ end }}</p><div class="brand-row logos">{{ range .Params.hero.logos.row1 }}<span class="brand-logo"><img src="{{ .image.url }}" alt="{{ .image.alt }}" loading="lazy"></span>{{ end }}</div></section>

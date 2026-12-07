@@ -242,7 +242,7 @@ body.redesign .blog-post-content>p,body.redesign .blog-post-content>ul,body.rede
 
 /* ---- Hero layout cloned from deepset.ai (>=992px): two equal columns inside the 40px gutter, hero height set by the
    right-hand visual (72px + square pane), left column vertically centred: [184px | h1 | 84px | copy | 40px | buttons | 40px] ---- */
-@media(min-width:992px){
+@media(min-width:768px){
   body.redesign .hero{grid-template-columns:1fr 1fr;padding:0 0 0 var(--edge);min-height:calc(72px + ((100vw - var(--edgevw))/2 - 1px)*1.00141)}
   body.redesign .hero:after,body.redesign .hero-grid{inset:0 0 0 calc((100% + var(--edge))/2)}
   body.redesign .hero-copy{display:flex;flex-direction:column;justify-content:center;padding:0 40px 40px 0}
@@ -256,3 +256,4 @@ body.redesign .blog-post-content>p,body.redesign .blog-post-content>ul,body.rede
 /* deepset.ai hides the page scrollbar (html::-webkit-scrollbar{display:none}); do the same so both sites have the same 100% width */
 html:has(body.redesign){scrollbar-width:none;-ms-overflow-style:none}
 html:has(body.redesign)::-webkit-scrollbar{display:none}
+@media(max-width:767px){body.redesign .hero h1{margin-bottom:40px}body.redesign .hero-sub{margin:0}body.redesign .hero-actions{margin-top:40px}}

@@ -4,7 +4,7 @@
   background-color: var(--color-green);
   color: var(--color-white);
   text-decoration: none;
-  padding: 0.6rem 0;
+  padding: 0.25rem 0;
   text-align: center;
   font-size: 1.05rem;
 
@@ -25,20 +25,12 @@
     align-items: center;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 0.6rem 0.9rem;
-  }
-
-  .gift {
-    flex-shrink: 0;
+    gap: 0.3rem;
   }
 
   .announcement-cta {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.3rem;
-    font-weight: 700;
-    border-bottom: 2px solid currentColor;
-    line-height: 1.2;
+    text-decoration: underline;
+    text-underline-offset: 0.2rem;
   }
 
   .arrow {

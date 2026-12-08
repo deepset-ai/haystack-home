@@ -381,3 +381,8 @@ body.redesign .trust .brand-logo{display:flex;align-items:center;justify-content
 body.redesign .trust .brand-logo img{max-width:100%;max-height:100%;object-fit:contain;filter:brightness(0);opacity:.5;transition:opacity .2s,filter .2s}
 body.redesign .trust .brand-logo:hover img{opacity:.85}
 @media(max-width:600px){body.redesign .trust .brand-row.logos{grid-template-columns:repeat(2,1fr);gap:14px 24px}body.redesign .trust .brand-logo{height:52px}}
+
+/* Footer legal links: match deepset.ai (13px, white) */
+body.redesign .redesign-footer small a{font-size:13px;letter-spacing:.13px;line-height:18.2px}
+body.redesign .redesign-footer small .legal a{color:#fff;text-decoration:none}
+body.redesign .redesign-footer small .legal a:hover{color:#cad7f8}

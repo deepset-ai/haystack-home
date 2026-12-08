@@ -437,3 +437,17 @@ body.redesign .section-heading>p:last-child{font-size:18px;line-height:25.2px;co
 body.redesign .redesign-footer small .footer-social{display:inline-flex;gap:12px;margin-right:auto}
 body.redesign .redesign-footer small .footer-social a{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;color:#fff;text-decoration:none;font-size:0}
 body.redesign .redesign-footer small .footer-social a:hover{color:#cad7f8}
+
+/* Footer newsletter form, sized as on deepset.ai (328x45 input, 82x41 button) */
+body.redesign .footer-newsletter{display:flex;flex-direction:column;align-items:flex-start;gap:0;margin-top:20px;max-width:328px}
+body.redesign .footer-newsletter label{font-size:14px;line-height:16.8px;margin-bottom:8px;color:#fff}
+body.redesign .footer-newsletter input{width:328px;max-width:100%;box-sizing:border-box;height:45px;padding:12px;border:1px solid #c9cce5;border-radius:4px;background:#fff;color:var(--navy);font:inherit;font-size:16px}
+body.redesign .footer-newsletter .footer-newsletter-note{margin:12px 0 0;font-size:14px;line-height:19px;color:rgba(255,255,255,.8)}
+body.redesign .footer-newsletter .footer-newsletter-note a{color:#fff;text-decoration:underline}
+body.redesign .footer-newsletter .button{margin-top:20px;padding:13.125px 16.875px;border:0;border-radius:8px;background:#3356f1;color:#fff;font-size:15px;cursor:pointer}
+body.redesign .footer-newsletter .button:disabled{opacity:.6;cursor:not-allowed}
+body.redesign .footer-newsletter .success-message{margin-top:12px;font-size:14px;color:#cad7f8}
+body.redesign .footer-newsletter input{flex:none}
+body.redesign .footer-newsletter .footer-newsletter-note a{font-size:inherit;letter-spacing:inherit}
+body.redesign .footer-newsletter .button{height:41px;padding:0 16.875px;line-height:15px;gap:0}
+body.redesign .footer-newsletter .button{width:82px;justify-content:center;padding:0}

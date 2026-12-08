@@ -1,8 +1,14 @@
 <footer class="redesign-footer">
   <div class="footer-intro">
     <a class="brand footer-brand" href="/" aria-label="Haystack home"><img src="/images/redesign/deepset-logo-icon.png" alt=""><img src="/images/redesign/deepset-logo-text.png" alt="deepset"><span class="logo-div" aria-hidden="true"></span><img src="/images/redesign/haystack-logo-icon.png" alt=""><img src="/images/redesign/haystack-logo-text.png" alt="haystack"></a>
-    <h2>Open-source AI orchestration for production-grade agents.</h2>
-    <a class="button button-light" href="https://www.deepset.ai/request-demo" rel="noopener">Book a Demo</a>
+    <h2>Get Haystack updates in your inbox</h2>
+    <form class="js-newsletter-form footer-newsletter" aria-label="Subscribe to Haystack updates" novalidate>
+      <label for="footer-email">Email<span aria-hidden="true">*</span></label>
+      <input id="footer-email" type="email" name="email" autocomplete="email" required>
+      <p class="footer-newsletter-note">deepset will use your contact information to share product and service updates. You can unsubscribe anytime. Learn more in our <a href="https://www.deepset.ai/privacy-policy" rel="noopener">Privacy Policy</a>.</p>
+      <button class="button button-light" type="submit" disabled>Submit</button>
+      <span class="success-message" role="status" hidden></span>
+    </form>
   </div>
   <nav class="footer-cols" aria-label="Footer">
     {{ range site.Data.redesign_navigation.primary }}

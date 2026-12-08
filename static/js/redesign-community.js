@@ -8,8 +8,7 @@
       .then((d) => { if (d && d.stars) stars.forEach((el) => { el.textContent = fmt(d.stars); }); })
       .catch(() => {});
   }
-  const form = document.querySelector('.js-newsletter-form');
-  if (!form) return;
+  document.querySelectorAll('.js-newsletter-form').forEach((form) => {
   const re = /^[\w.+-]+@[\w.-]+\.[\w]{2,}$/;
   const input = form.querySelector('input[name=email]');
   const btn = form.querySelector('button');
@@ -27,5 +26,6 @@
       if (out.status === 'error') throw new Error('error');
       form.reset(); btn.disabled = true; msg.hidden = false; msg.textContent = "Thanks! You'll soon receive a confirmation email.";
     } catch (_) { msg.hidden = false; msg.textContent = 'Error processing request. Please try again.'; }
+  });
   });
 })();

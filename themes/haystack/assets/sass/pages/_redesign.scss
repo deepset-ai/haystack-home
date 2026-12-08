@@ -507,3 +507,5 @@ body.redesign .resource-card.feature-card>h3{font-size:2rem;line-height:1.2;lett
 
 /* Listing page titles: every deepset.ai listing page (resources, blog, case studies, partners) uses 80px/72px with normal tracking */
 @media(min-width:768px){body.redesign .inner-hero h1{font-size:80px;line-height:72px;letter-spacing:normal}}
+
+@media(max-width:767px){body.redesign .inner-hero h1{font-size:40px;line-height:36px;letter-spacing:normal}}

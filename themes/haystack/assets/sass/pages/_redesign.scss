@@ -488,7 +488,7 @@ body.redesign .resource-card.feature-card>h3{font-size:2rem;line-height:1.2;lett
 
 /* Featured blog post: image left, text right, as the featured card on deepset.ai's blog */
 @media(min-width:901px){
-  body.redesign .resource-card.feature-card.article-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-auto-rows:min-content;align-content:center;padding:0;overflow:hidden}
+  body.redesign .resource-card.feature-card.article-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:repeat(4,min-content) 1fr auto;padding:0;overflow:hidden}
   body.redesign .resource-card.feature-card.article-card>.article-image{grid-column:1;grid-row:1/span 6;height:100%;margin:0}
   body.redesign .resource-card.feature-card.article-card>.article-image img{width:100%;height:100%;object-fit:cover;display:block}
   body.redesign .resource-card.feature-card.article-card>:not(.article-image){grid-column:2}

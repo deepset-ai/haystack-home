@@ -429,3 +429,6 @@ body.redesign .section-heading>p:last-child{font-size:18px;line-height:25.2px;co
 @media(max-width:991px){
   body.redesign .mobile-menu:not([hidden]){box-shadow:0 0 0 100vmax rgba(27,29,59,.45);clip-path:inset(0 -100vmax -100vmax -100vmax)}
 }
+
+/* Banner floats over the page like on deepset.ai: it takes no space, so the hero starts right under the header */
+@media(min-width:901px){body.redesign .announcement{margin-bottom:-44.4px}body.redesign .hero{min-height:calc(4px + ((100vw - var(--edgevw))/2 - 1px)*1.00141)}}

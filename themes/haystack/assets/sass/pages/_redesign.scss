@@ -476,5 +476,9 @@ body.redesign .mega-feature strong,body.redesign .mega-feature-body{white-space:
 body.redesign .blog-post-content .blog-post-title h1{font-size:44px;line-height:48.4px;letter-spacing:normal}
 @media(max-width:767px){body.redesign .blog-post-content .blog-post-title h1{font-size:32px;line-height:35.2px}}
 
+/* Regular blog card titles and excerpts: deepset.ai uses 20px/24px titles and 14px/16.8px excerpts */
+body.redesign .resource-card:not(.feature-card)>h3{font-size:1.25rem;line-height:1.2;letter-spacing:normal}
+body.redesign .resource-card:not(.feature-card)>p{font-size:14px;line-height:1.2}
+
 /* Featured blog card title: deepset.ai uses 32px/38.4px with -0.32px tracking */
 body.redesign .resource-card.feature-card>h3{font-size:2rem;line-height:1.2;letter-spacing:-.01em}

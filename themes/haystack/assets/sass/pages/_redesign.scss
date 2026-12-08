@@ -390,3 +390,14 @@ body.redesign .redesign-footer small .legal a:hover{color:#cad7f8}
 /* Footer columns: 16px links and full-white group headings, as on deepset.ai */
 body.redesign .footer-cols a{font-size:16px;line-height:20.8px;padding:3.2px 0}
 body.redesign .footer-cols h2{color:#fff}
+
+/* Mobile menu: match deepset.ai rows (15px/500, 53px, 16px gutter, full-bleed dividers, chevron) */
+@media(max-width:991px){
+  body.redesign .mobile-menu:not([hidden]){padding:0 0 12px}
+  body.redesign .mobile-group{padding:0 16px}
+  body.redesign .mobile-group summary{padding:16px 0;font-size:15px;font-weight:500;line-height:21px;color:#222}
+  body.redesign .mobile-group summary:after,body.redesign .mobile-group[open] summary:after{content:"";width:7px;height:7px;margin:0 6px;border:solid #4e5271;border-width:0 1.5px 1.5px 0;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+  body.redesign .mobile-group[open] summary:after{transform:rotate(-135deg) translate(-2px,-1px)}
+  body.redesign .mobile-group a{font-size:15px;line-height:21px;min-height:0;padding:13.5px 0}
+  body.redesign .nav-toggle-btn{background:#e8ebf3;border-color:transparent}
+}

@@ -424,3 +424,8 @@ body.redesign .section-heading>p:last-child{font-size:18px;line-height:25.2px;co
   body.redesign .hero-sub{margin-left:calc(-1*var(--edge));margin-right:-40px;padding:40px 40px 0 var(--edge);max-width:none;border-top:1px solid #cad7f8;box-sizing:border-box}
   body.redesign .hero-sub>*{max-width:643px}
 }
+
+/* Dim the page behind the open mobile menu, as deepset.ai does (clipped so the header stays clear) */
+@media(max-width:991px){
+  body.redesign .mobile-menu:not([hidden]){box-shadow:0 0 0 100vmax rgba(27,29,59,.45);clip-path:inset(0 -100vmax -100vmax -100vmax)}
+}

@@ -401,3 +401,6 @@ body.redesign .footer-cols h2{color:#fff}
   body.redesign .mobile-group a{font-size:15px;line-height:21px;min-height:0;padding:13.5px 0}
   body.redesign .nav-toggle-btn{background:#e8ebf3;border-color:transparent}
 }
+
+/* Final CTA heading tracking: same -0.01em as other H2s on deepset.ai */
+body.redesign .final-cta h2{letter-spacing:-.01em}

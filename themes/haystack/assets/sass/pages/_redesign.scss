@@ -509,3 +509,6 @@ body.redesign .resource-card.feature-card>h3{font-size:2rem;line-height:1.2;lett
 @media(min-width:768px){body.redesign .inner-hero h1{font-size:80px;line-height:72px;letter-spacing:normal}}
 
 @media(max-width:767px){body.redesign .inner-hero h1{font-size:40px;line-height:36px;letter-spacing:normal}}
+
+/* deepset.ai blog list cards have no hover state (no style change on any element in the card), so blog cards stay static */
+body.redesign .resource-card.article-card:hover{border-color:#e4e6ed;box-shadow:none}

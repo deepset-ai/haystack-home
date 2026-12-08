@@ -404,3 +404,9 @@ body.redesign .footer-cols h2{color:#fff}
 
 /* Final CTA heading tracking: same -0.01em as other H2s on deepset.ai */
 body.redesign .final-cta h2{letter-spacing:-.01em}
+
+/* Card hover as on deepset.ai: title turns brand blue, card lifts with a soft shadow */
+body.redesign .feature-list article h3,body.redesign .case-grid article h3,body.redesign .eco-grid article h3{transition:color .2s ease}
+body.redesign .feature-list article:hover h3,body.redesign .case-grid article:hover h3,body.redesign .eco-grid article:hover h3{color:#3356f1}
+body.redesign .case-grid article,body.redesign .eco-grid article{transition:box-shadow .2s ease}
+body.redesign .case-grid article:hover,body.redesign .eco-grid article:hover{box-shadow:0 8px 80px rgba(27,29,59,.2)}

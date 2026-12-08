@@ -482,3 +482,6 @@ body.redesign .resource-card:not(.feature-card)>p{font-size:14px;line-height:1.2
 
 /* Featured blog card title: deepset.ai uses 32px/38.4px with -0.32px tracking */
 body.redesign .resource-card.feature-card>h3{font-size:2rem;line-height:1.2;letter-spacing:-.01em}
+
+/* Blog list: two columns of ~576px cards as on deepset.ai (tutorials/cookbook/integrations keep their grids) */
+@media(min-width:901px){body.redesign .resource-grid:has(.article-card){grid-template-columns:repeat(2,minmax(0,1fr))}}

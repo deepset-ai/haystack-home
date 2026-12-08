@@ -432,3 +432,8 @@ body.redesign .section-heading>p:last-child{font-size:18px;line-height:25.2px;co
 
 /* Banner floats over the page like on deepset.ai: it takes no space, so the hero starts right under the header */
 @media(min-width:901px){body.redesign .announcement{margin-bottom:-44.4px}body.redesign .hero{min-height:calc(4px + ((100vw - var(--edgevw))/2 - 1px)*1.00141)}}
+
+/* Footer social icons: 28px hit areas on a 40px pitch with 20px glyphs, as on deepset.ai */
+body.redesign .redesign-footer small .footer-social{display:inline-flex;gap:12px;margin-right:auto}
+body.redesign .redesign-footer small .footer-social a{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;color:#fff;text-decoration:none;font-size:0}
+body.redesign .redesign-footer small .footer-social a:hover{color:#cad7f8}

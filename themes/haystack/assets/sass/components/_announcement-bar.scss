@@ -4,12 +4,12 @@
   background-color: var(--color-green);
   color: var(--color-white);
   text-decoration: none;
-  padding: 0.25rem 0;
+  padding: 0.6rem 0;
   text-align: center;
-  font-size: var(--text-base);
+  font-size: 1.05rem;
 
   @include md {
-    font-size: var(--text-body);
+    font-size: 1.2rem;
   }
 
   .container {
@@ -25,7 +25,20 @@
     align-items: center;
     flex-wrap: wrap;
     justify-content: center;
+    gap: 0.6rem 0.9rem;
+  }
+
+  .gift {
+    flex-shrink: 0;
+  }
+
+  .announcement-cta {
+    display: inline-flex;
+    align-items: center;
     gap: 0.3rem;
+    font-weight: 700;
+    border-bottom: 2px solid currentColor;
+    line-height: 1.2;
   }
 
   .arrow {
@@ -44,7 +57,7 @@
   }
 
   &.blue {
-    background-color: #1947dd;
+    background-color: #2557ff;
   }
 
   &.red {

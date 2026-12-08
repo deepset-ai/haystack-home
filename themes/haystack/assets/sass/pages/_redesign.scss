@@ -406,10 +406,10 @@ body.redesign .footer-cols h2{color:#fff}
 body.redesign .final-cta h2{letter-spacing:-.01em}
 
 /* Card hover as on deepset.ai: title turns brand blue, card lifts with a soft shadow */
-body.redesign .feature-list article h3,body.redesign .case-grid article h3,body.redesign .eco-grid article h3{transition:color .2s ease}
-body.redesign .feature-list article:hover h3,body.redesign .case-grid article:hover h3,body.redesign .eco-grid article:hover h3{color:#3356f1}
-body.redesign .case-grid article,body.redesign .eco-grid article{transition:box-shadow .2s ease}
-body.redesign .case-grid article:hover,body.redesign .eco-grid article:hover{box-shadow:0 8px 80px rgba(27,29,59,.2)}
+body.redesign .feature-list article h3,body.redesign .eco-grid article h3{transition:color .2s ease}
+body.redesign .feature-list article:hover h3,body.redesign .eco-grid article:hover h3{color:#3356f1}
+body.redesign .eco-grid article{transition:box-shadow .2s ease}
+body.redesign .eco-grid article:hover{box-shadow:0 8px 80px rgba(27,29,59,.2)}
 
 /* Card titles: deepset.ai uses 24px/28.8px with normal tracking */
 body.redesign .feature-list h3,body.redesign .case-grid h3,body.redesign .eco-grid h3{font-size:24px;line-height:28.8px;letter-spacing:normal}

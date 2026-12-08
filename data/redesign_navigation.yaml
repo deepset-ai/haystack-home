@@ -12,6 +12,7 @@ primary:
           - { label: "Documentation", url: "https://docs.haystack.deepset.ai/docs" }
           - { label: "Integrations", url: "/integrations/" }
       - heading: "Haystack Enterprise"
+        icons: true
         links:
           - { label: "Enterprise Support", url: "https://www.deepset.ai/products-and-services/haystack-enterprise" }
           - { label: "Enterprise Platform", url: "https://www.deepset.ai/haystack-platform" }

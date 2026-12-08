@@ -504,3 +504,6 @@ body.redesign .resource-card.feature-card>h3{font-size:2rem;line-height:1.2;lett
   body.redesign .resource-card.article-card:not(.feature-card)>:not(.article-image){grid-column:2}
   body.redesign .resource-card.article-card:not(.feature-card)>footer:not(.article-image){grid-column:1/-1;margin-top:16px}
 }
+
+/* Listing page titles: every deepset.ai listing page (resources, blog, case studies, partners) uses 80px/72px with normal tracking */
+@media(min-width:768px){body.redesign .inner-hero h1{font-size:80px;line-height:72px;letter-spacing:normal}}

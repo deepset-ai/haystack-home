@@ -512,3 +512,6 @@ body.redesign .resource-card.feature-card>h3{font-size:2rem;line-height:1.2;lett
 
 /* deepset.ai blog list cards have no hover state (no style change on any element in the card), so blog cards stay static */
 body.redesign .resource-card.article-card:hover{border-color:#e4e6ed;box-shadow:none}
+
+/* Use-case card copy: the earlier card-copy rule lost to this selector, so state it here (15px/21px, 80% navy) */
+body.redesign .case-grid article>p:not(.kicker){font-size:15px;line-height:21px;color:rgba(27,29,59,.8)}

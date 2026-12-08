@@ -471,3 +471,7 @@ body.redesign .mega-feature strong,body.redesign .mega-feature-body{white-space:
 
 /* Pages without a hero start below the floating banner (it no longer takes space in the flow) */
 @media(min-width:901px){body.redesign main:not(:has(.hero)){padding-top:44.4px}}
+
+/* Blog article title: deepset.ai uses 44px/48.4px with normal tracking */
+body.redesign .blog-post-content .blog-post-title h1{font-size:44px;line-height:48.4px;letter-spacing:normal}
+@media(max-width:767px){body.redesign .blog-post-content .blog-post-title h1{font-size:32px;line-height:35.2px}}

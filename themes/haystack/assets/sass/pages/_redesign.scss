@@ -417,3 +417,10 @@ body.redesign .feature-list h3,body.redesign .case-grid h3,body.redesign .eco-gr
 /* Body copy in cards and section intros: deepset.ai sizes and 80% navy */
 body.redesign .feature-list p,body.redesign .case-grid p,body.redesign .eco-grid p{font-size:15px;line-height:21px;color:rgba(27,29,59,.8)}
 body.redesign .section-heading>p:last-child{font-size:18px;line-height:25.2px;color:rgba(27,29,59,.8)}
+
+/* Hero divider between headline and intro, full width of the left column as on deepset.ai */
+@media(min-width:901px){
+  body.redesign .hero h1{margin-bottom:44px}
+  body.redesign .hero-sub{margin-left:calc(-1*var(--edge));margin-right:-40px;padding:40px 40px 0 var(--edge);max-width:none;border-top:1px solid #cad7f8;box-sizing:border-box}
+  body.redesign .hero-sub>*{max-width:643px}
+}

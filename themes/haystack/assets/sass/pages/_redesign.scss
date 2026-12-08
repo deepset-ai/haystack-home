@@ -468,3 +468,6 @@ body.redesign .mega-column.has-icons a{display:flex;align-items:center;gap:12px}
 body.redesign .mega-icon{flex:none;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:8px;background:#3356f1}
 body.redesign .mega-icon img{width:14px;height:auto;filter:brightness(0) invert(1)}
 body.redesign .mega-feature strong,body.redesign .mega-feature-body{white-space:normal;min-width:0;max-width:100%}
+
+/* Pages without a hero start below the floating banner (it no longer takes space in the flow) */
+@media(min-width:901px){body.redesign main:not(:has(.hero)){padding-top:44.4px}}

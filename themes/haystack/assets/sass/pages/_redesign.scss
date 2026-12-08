@@ -515,3 +515,6 @@ body.redesign .resource-card.article-card:hover{border-color:#e4e6ed;box-shadow:
 
 /* Use-case card copy: the earlier card-copy rule lost to this selector, so state it here (15px/21px, 80% navy) */
 body.redesign .case-grid article>p:not(.kicker){font-size:15px;line-height:21px;color:rgba(27,29,59,.8)}
+
+/* Code-story intro: deepset.ai body copy is 18px/25.2px at 80% navy */
+body.redesign .code-copy>p:not(.kicker){font-size:18px;line-height:25.2px;color:rgba(27,29,59,.8)}

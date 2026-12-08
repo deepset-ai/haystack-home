@@ -6,10 +6,10 @@
   text-decoration: none;
   padding: 0.25rem 0;
   text-align: center;
-  font-size: var(--text-base);
+  font-size: 1.05rem;
 
   @include md {
-    font-size: var(--text-body);
+    font-size: 1.2rem;
   }
 
   .container {
@@ -28,6 +28,11 @@
     gap: 0.3rem;
   }
 
+  .announcement-cta {
+    text-decoration: underline;
+    text-underline-offset: 0.2rem;
+  }
+
   .arrow {
     margin-left: 0.25rem;
     transition: transform var(--transition-fast) var(--ease);
@@ -44,7 +49,7 @@
   }
 
   &.blue {
-    background-color: #1947dd;
+    background-color: #2557ff;
   }
 
   &.red {

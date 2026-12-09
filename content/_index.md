@@ -138,9 +138,9 @@ comparison:
         - Secure access controls and auditability
         - Scalable cloud or on-prem deployment
       button:
-        text: Try Haystack Enterprise Platform for free
+        text: Learn more
         color: "deepset-blue"
-        url: "https://www.deepset.ai/deepset-studio"
+        url: "https://www.deepset.ai/products-and-services/deepset-ai-platform"
 
 # Logo garden
 logos:

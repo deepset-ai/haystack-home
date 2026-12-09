@@ -22,4 +22,6 @@ That experience does not come from an agent. It comes from people who have shipp
 
 ## The Haystack Ambassador Program
 
-That is the idea behind the [Haystack Ambassador Program](/ambassadors/). It recognizes people who are already building, teaching, and contributing in the open, and backs them with direct access to the core team, support for talks and meetups, and amplification of their work. It is free, and there is no fixed time commitment. **The second review round is right around the corner**, and we would love to invite you to apply. If you have been active in the Haystack community for a while, share what you learn, and care about getting AI systems into production, [we would like to hear from you](/ambassadors/).
+That is the idea behind the [Haystack Ambassador Program](/ambassadors/). It recognizes people who are already building, teaching, and contributing in the open, and backs them with direct access to the core team, support for talks and meetups, and amplification of their work. It is free, and there is no fixed time commitment. **The second review round starts in mid-January, and applications close on January 10**, so we would love to invite you to apply. If you have been active in the Haystack community for a while, share what you learn, and care about getting AI systems into production, [we would like to hear from you](/ambassadors/).
+
+[![Haystack Ambassador Program: applications close January 10](ambassador-cta.png "*Applications for the second review round close on January 10*")](/ambassadors/)

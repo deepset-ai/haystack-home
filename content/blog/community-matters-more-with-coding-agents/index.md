@@ -5,10 +5,10 @@ description: "AI coding agents changed what it means to be a developer. Here is 
 featured_image: thumbnail.png
 images: ["blog/community-matters-more-with-coding-agents/thumbnail.png"]
 toc: True
-date: 2026-12-07
-last_updated: 2026-12-07
+date: 2026-12-09
+last_updated: 2026-12-09
 authors:
-  - Kacper Lukawski
+  - Kacper Łukawski
 tags: ["Community"]
 ---
 

@@ -193,6 +193,11 @@ community:
     text: Our community on Discord is for everyone interested in NLP, using Haystack or even just getting started!
     ctaText: GET STARTED
     url: https://discord.com/invite/xYvH6drSmA
+  ambassadorNote:
+    title: Love Haystack? Help others build with it.
+    text: Get recognized and supported by the Haystack team as a community Ambassador.
+    buttonText: Become an Ambassador
+    url: /ambassadors/
   newsletter:
     title: Sign up for<br> Haystack updates
     text: Stay tuned for the latest Haystack community news and events.

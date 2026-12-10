@@ -4,7 +4,7 @@
   },
   "devDependencies": {
     "autoprefixer": "10.4.27",
-    "axios": "1.13.6",
+    "axios": "1.22.0",
     "parse-link-header": "2.0.0",
     "postcss-cli": "11.0.1",
     "prettier": "3.8.1",

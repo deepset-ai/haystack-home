@@ -528,3 +528,8 @@ body.redesign .code-copy>p:not(.kicker){font-size:18px;line-height:25.2px;color:
 /* Inline code inside links keeps the link colour */
 .redesign a > code{color:var(--blue)}
 .redesign a:hover > code{color:var(--navy)}
+
+/* Secondary header CTA (Get Started) next to Book a Demo */
+.site-header .nav .nav-cta.nav-cta-secondary{background:transparent;color:var(--navy);border:1px solid var(--navy);padding:13px 19px}
+.site-header .nav .nav-cta.nav-cta-secondary:hover{background:var(--navy);color:#fff}
+@media(max-width:1100px){.site-header .nav .nav-cta.nav-cta-secondary{display:none}}

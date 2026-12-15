@@ -211,3 +211,36 @@ body.redesign {
   #TableOfContents a:hover, #TableOfContents a.active { color: var(--blue); }
   .blog-post-authors .author-info { .name { color: var(--navy); font-weight: 700; } .position { font-size: .85rem; color: #777c98; } }
 }
+
+// ---- Marketing pages (community, ambassadors) + taxonomy index
+body.redesign {
+  --color-medium-grey: #6b708c; // AA contrast on white/cream
+
+  .term-grid { display: flex; flex-wrap: wrap; gap: 10px; }
+  .term-chip {
+    display: inline-flex; align-items: center; gap: 10px; padding: 10px 16px;
+    border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--navy); font-size: .95rem;
+    &:hover { border-color: var(--blue); color: var(--blue); }
+  }
+  .term-count { font-size: .75rem; color: var(--blue); background: #edf1ff; border-radius: 999px; padding: 2px 8px; }
+
+  .community-hero h1, .ambassador-hero h1 {
+    font-size: clamp(2.5rem, 5vw, 4.25rem); line-height: 1.02; letter-spacing: -.02em; font-weight: 500;
+  }
+  .community-hero h1 { color: var(--navy); }
+  .community-hero p, .ambassador-hero p { font-size: 1.15rem; line-height: 1.6; }
+  .upcoming-events h2, .community-livestreams h2, .community-meetup h2,
+  .ambassador-requirements h2, .ambassador-perks h2, .ambassador-process h2,
+  .ambassador-grid-section h2, .ambassador-faq h2, .ambassador-apply h2 {
+    font-size: clamp(2rem, 3.2vw, 2.75rem); line-height: 1.1; letter-spacing: -.01em; font-weight: 500;
+  }
+  .upcoming-events p, .community-livestreams p, .community-meetup p, .ambassador-apply p,
+  .requirements-list li { font-size: 1.05rem; line-height: 1.7; }
+  .requirements-note, .perks-note { font-style: normal; font-size: .95rem; }
+  .ambassador-faq .faq-item h3 { font-size: 1.1rem; letter-spacing: 0; }
+  .ambassador-faq .faq-item p, .ambassador-bio, .process-subtitle { font-size: 1rem; line-height: 1.65; }
+  .process-subtitle { font-size: 1.1rem; }
+}
+
+// The home-page `.eyebrow` rule must not stretch the launch-week hero pill
+body.redesign .launch-week .eyebrow { display: inline-flex; width: auto; color: #cfdcff; }

@@ -1,0 +1,14 @@
+{{/* Taxonomy index, e.g. /tags/ (redesign) */}}
+{{ define "main" }}
+  <div class="inner-page">
+    {{ partial "redesign/inner-hero.html" (dict "crumb" "Resources / Blog" "title" .Title "desc" "Browse Haystack articles by topic.") }}
+    <section class="catalog">
+      <div class="catalog-top"><h2>{{ len .Data.Pages }} {{ lower .Title }}</h2></div>
+      <div class="term-grid">
+        {{ range .Data.Pages.ByTitle }}
+          <a class="term-chip" href="{{ .RelPermalink }}"><span>{{ .Title }}</span><span class="term-count">{{ len .Pages }}</span></a>
+        {{ end }}
+      </div>
+    </section>
+  </div>
+{{ end }}

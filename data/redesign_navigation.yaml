@@ -49,6 +49,4 @@ primary:
       - heading: "deepset"
         links:
           - { label: "About deepset", url: "https://www.deepset.ai/about" }
-          - { label: "Partners", url: "https://www.deepset.ai/partners" }
-          - { label: "News", url: "https://www.deepset.ai/news" }
           - { label: "Careers", url: "https://www.deepset.ai/careers" }

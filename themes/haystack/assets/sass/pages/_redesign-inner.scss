@@ -254,3 +254,23 @@ body.redesign .overview.article .article-title {
   .btn:hover { background: var(--navy); }
   .btn:hover, .btn:hover * { color: #fff; }
 }
+
+// ---- Integration detail pages
+body.redesign {
+  .integration-tags .integration-tag {
+    display: inline-flex; align-items: center; gap: 8px;
+    border: 1px solid var(--line); border-radius: 999px; background: var(--pale);
+    padding: 6px 12px; font-size: .78rem; font-weight: 600; color: var(--navy);
+    svg { width: 16px; height: 16px; }
+  }
+  .integration-logo { width: 64px; height: 64px; object-fit: contain; border: 1px solid var(--line); border-radius: 12px; padding: 8px; background: #fff; margin: 18px 0 22px; display: block; }
+  .integration-description { font-size: 1.15rem; line-height: 1.6; color: #555b78; margin: 14px 0 0; }
+  .integration-authors {
+    margin: 28px 0;
+    .title { display: block; font-size: .7rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #777c98; margin-bottom: 10px; }
+    .authors-container > div > span { font-weight: 600; color: var(--navy); font-size: .95rem; }
+  }
+  .button-container .btn { border: 1px solid var(--navy); border-radius: 7px; font-size: .9rem; font-weight: 600; }
+  .toc-sidebar .sidebar-title { display: block; font-size: .75rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #777c98; margin-bottom: 14px; }
+  .article-content h3#table-of-contents { font-size: .75rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #777c98; margin: 28px 0 10px; }
+}

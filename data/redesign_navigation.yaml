@@ -8,7 +8,6 @@ primary:
           - { label: "What is Haystack?", url: "/overview/intro/" }
           - { label: "Get Started", url: "/overview/quick-start/" }
           - { label: "Demos", url: "/overview/demo/" }
-          - { label: "Roadmap", url: "/overview/roadmap/" }
           - { label: "Documentation", url: "https://docs.haystack.deepset.ai/docs" }
           - { label: "Integrations", url: "/integrations/" }
       - heading: "Haystack Enterprise"

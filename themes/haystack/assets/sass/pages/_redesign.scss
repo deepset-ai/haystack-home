@@ -391,7 +391,7 @@ body.redesign .section-heading>p:last-child{font-size:18px;line-height:25.2px;co
 
 /* Resources panel feature card and Products icon rows, as on deepset.ai */
 @media(min-width:992px){
-  body.redesign .mega-menu.wide:has(.mega-feature){grid-template-columns:repeat(2,minmax(0,1fr)) 300px;width:1060px;max-width:calc(100vw - 2rem)}
+  body.redesign .mega-menu.wide:has(.mega-feature){grid-template-columns:repeat(2,minmax(0,1fr)) 280px;width:940px;max-width:calc(100vw - 2rem)}
   body.redesign .mega-feature{grid-column:3;grid-row:1/span 2;display:flex;flex-direction:column;border:1px solid #cad7f8;border-radius:8px;overflow:hidden;padding:0;background:#fff;color:var(--navy);align-self:start}
   body.redesign .mega-feature:hover{background:#fff;box-shadow:0 8px 40px rgba(27,29,59,.15)}
   body.redesign .mega-feature img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}

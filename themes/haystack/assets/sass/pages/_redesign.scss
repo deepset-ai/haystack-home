@@ -49,7 +49,6 @@
     .mobile-link{display:block;padding:16px 0;font-size:18px;font-weight:700;color:var(--navy);border-bottom:1px solid var(--line)}
   }
   @media(max-width:600px){ .nav-actions{gap:8px} }
-  .footer-links a{font-size:12px}
   .redesign-footer>p{font-size:13px}
 
   /* Match the original template: undo production resets inside redesign sections.
@@ -73,13 +72,6 @@
 html:has(body.redesign){scroll-behavior:smooth}
 
 /* Footer built from nav data */
-.redesign-footer{grid-template-columns:1fr 3fr}
-.footer-intro>p{font-size:13px;color:#6f728d;margin:14px 0 0;max-width:240px}
-.footer-cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:28px 24px}
-.footer-cols h2{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#777c98;margin:0 0 10px;font-weight:700}
-.footer-cols a{display:block;padding:5px 0;font-size:14px;font-weight:500;color:var(--navy)}
-.footer-cols a:hover{color:var(--blue)}
-@media(max-width:900px){.redesign-footer{grid-template-columns:1fr}.footer-cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* Touch targets */
 @media(max-width:900px){.nav-cta{min-height:44px;display:inline-flex;align-items:center}.nav-toggle-btn{width:44px;height:44px}}
@@ -151,24 +143,6 @@ body.redesign .announcement a{color:#fff;font-weight:500}
 body.redesign .mega-column a{white-space:normal}body.redesign .mega-column .nav-tag{white-space:nowrap;display:inline-block;vertical-align:middle}
 body.redesign .button{gap:.5rem}
 
-/* ---- Footer: dark, deepset.ai style ---- */
-body.redesign .redesign-footer{background:#161731;color:#fff;padding:5rem 2.5rem 2rem;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:3rem 4rem;align-items:start}
-body.redesign .footer-intro .footer-brand{display:flex;align-items:center;gap:.9rem}
-body.redesign .footer-intro .footer-brand img{display:block;height:auto;filter:brightness(0) invert(1)}
-body.redesign .footer-intro .footer-brand img[src*=deepset-logo-icon]{width:20px}
-body.redesign .footer-intro .footer-brand img[src*=deepset-logo-text]{width:55px}
-body.redesign .footer-intro .footer-brand img[src*=haystack-logo-icon]{width:14px}
-body.redesign .footer-intro .footer-brand img[src*=haystack-logo-text]{width:62.5px}
-body.redesign .footer-intro .footer-brand .logo-div{width:1px;height:20px;background:rgba(255,255,255,.3)}
-body.redesign .footer-intro h2{font-size:1.5rem;line-height:1.2;font-weight:500;margin:2rem 0 1.5rem;max-width:20rem;color:#fff}
-body.redesign .footer-cols{display:block;column-count:4;column-gap:2rem}
-body.redesign .footer-cols section{break-inside:avoid;margin-bottom:1.75rem}
-body.redesign .footer-cols h2{font-size:13px;letter-spacing:.02em;text-transform:uppercase;color:#9597aa;margin:0 0 .75rem;font-weight:500}
-body.redesign .footer-cols a{display:block;padding:.3rem 0;font-size:15px;font-weight:400;line-height:1.3;color:#fff}
-body.redesign .footer-cols a:hover{color:#cad7f8}
-body.redesign .redesign-footer small{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.14);padding-top:1.25rem;color:#9597aa;font-size:13px}
-@media(max-width:1100px){body.redesign .footer-cols{column-count:3}}
-@media(max-width:900px){body.redesign .redesign-footer{grid-template-columns:1fr;padding:3rem 1rem 1.5rem}body.redesign .footer-cols{column-count:2}}
 
 /* ---- Cards: deepset.ai style (bordered, 8px radius, ruled footer row, uppercase CTA) ---- */
 body.redesign .resource-card{padding:0;min-height:0;border:1px solid #e4e6ed;border-radius:8px;overflow:hidden;background:#fff;transition:box-shadow .2s ease,border-color .2s ease}
@@ -216,7 +190,7 @@ body.redesign .nav-cta{padding:14px 18px;min-height:0}
 body.redesign .hero-actions{gap:12px}
 body.redesign .announcement{display:flex;align-items:center;justify-content:center;gap:10px;height:36px;margin:8.4px 32px 0;padding:4px 16px;border-radius:6px;line-height:21px}
 body.redesign .hero{padding-left:var(--edge);padding-right:var(--edge)}
-body.redesign .trust,body.redesign .section,body.redesign .redesign-footer,body.redesign .inner-hero,body.redesign .catalog,body.redesign .docs-shell{padding-left:var(--edge);padding-right:var(--edge)}
+body.redesign .trust,body.redesign .section,body.redesign .inner-hero,body.redesign .catalog,body.redesign .docs-shell{padding-left:var(--edge);padding-right:var(--edge)}
 body.redesign .section{padding-top:96px;padding-bottom:96px}
 body.redesign .hero h1,body.redesign .inner-hero h1{font-size:78px;line-height:1}
 body.redesign .section-heading h2,body.redesign .code-copy h2,body.redesign .community h2,body.redesign .final-cta h2{font-size:64px;line-height:1.1}
@@ -293,10 +267,6 @@ body.redesign .nav-dropdown:nth-child(3) .mega-menu{left:auto;right:0;top:52.3px
 body.redesign .nav-dropdown:nth-child(3):hover .mega-menu,body.redesign .nav-dropdown:nth-child(3):focus-within .mega-menu,body.redesign .nav-dropdown:nth-child(3)>button[aria-expanded="true"]+.mega-menu{transform:none}
 }
 
-/* Component audit: footer column rhythm (64px top, 18.2px titles at 50% white, 27.4px link rows) */
-body.redesign .redesign-footer{padding-top:64px}
-body.redesign .footer-cols h2{color:rgba(255,255,255,.5);letter-spacing:.13px;line-height:18.2px;margin-bottom:8px}
-body.redesign .footer-cols a{padding:3.2px 0;line-height:21px}
 
 /* 404 clones deepset.ai's full-screen 404 (pale blue field, navy corner blocks, giant 404, pill button) */
 body.redesign .err404{position:fixed;inset:0;z-index:1000;background:#d3deff;overflow:hidden;color:#fff}
@@ -317,7 +287,6 @@ body.redesign .err404-btn{font-size:15px;gap:10px}
 body.redesign .err404-btn{font-size:16px;gap:6px}
 body.redesign .err404-num{line-height:65vw}
 @media(min-width:992px){body.redesign .nav-dropdown:nth-child(3) .mega-menu.wide{width:754px;max-width:100vw}}
-@media(min-width:901px){body.redesign .redesign-footer{padding-bottom:57.2px}}
 
 /* Hero agent card: autonomous loop (agent decides between tools and answering), not a linear pipeline */
 body.redesign .pipeline .node{width:42%}
@@ -345,9 +314,6 @@ body.redesign .eco-grid p{margin:0}
 body.redesign .eco-grid ul{margin:0;padding-left:18px;flex:1}
 body.redesign .eco-grid li{margin:4px 0;line-height:1.4}
 body.redesign .eco-grid .button,body.redesign .eco-grid .text-link{margin-top:auto}
-body.redesign .redesign-footer small a{color:inherit;text-decoration:underline}
-body.redesign .redesign-footer small{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1.5rem}
-body.redesign .redesign-footer small .legal{display:inline-flex;gap:1.25rem}
 @media(max-width:900px){body.redesign .eco-grid{grid-template-columns:1fr}}
 
 /* Community extras: newsletter, talks, hero note */
@@ -383,13 +349,7 @@ body.redesign .trust .brand-logo:hover img{opacity:.85}
 @media(max-width:600px){body.redesign .trust .brand-row.logos{grid-template-columns:repeat(2,1fr);gap:14px 24px}body.redesign .trust .brand-logo{height:52px}}
 
 /* Footer legal links: match deepset.ai (13px, white) */
-body.redesign .redesign-footer small a{font-size:13px;letter-spacing:.13px;line-height:18.2px}
-body.redesign .redesign-footer small .legal a{color:#fff;text-decoration:none}
-body.redesign .redesign-footer small .legal a:hover{color:#cad7f8}
 
-/* Footer columns: 16px links and full-white group headings, as on deepset.ai */
-body.redesign .footer-cols a{font-size:16px;line-height:20.8px;padding:3.2px 0}
-body.redesign .footer-cols h2{color:#fff}
 
 /* Mobile menu: match deepset.ai rows (15px/500, 53px, 16px gutter, full-bleed dividers, chevron) */
 @media(max-width:991px){
@@ -433,24 +393,7 @@ body.redesign .section-heading>p:last-child{font-size:18px;line-height:25.2px;co
 /* Banner floats over the page like on deepset.ai: it takes no space, so the hero starts right under the header */
 @media(min-width:901px){body.redesign .announcement{margin-bottom:-44.4px}body.redesign .hero{min-height:calc(4px + ((100vw - var(--edgevw))/2 - 1px)*1.00141)}}
 
-/* Footer social icons: 28px hit areas on a 40px pitch with 20px glyphs, as on deepset.ai */
-body.redesign .redesign-footer small .footer-social{display:inline-flex;gap:12px;margin-right:auto}
-body.redesign .redesign-footer small .footer-social a{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;color:#fff;text-decoration:none;font-size:0}
-body.redesign .redesign-footer small .footer-social a:hover{color:#cad7f8}
 
-/* Footer newsletter form, sized as on deepset.ai (328x45 input, 82x41 button) */
-body.redesign .footer-newsletter{display:flex;flex-direction:column;align-items:flex-start;gap:0;margin-top:20px;max-width:328px}
-body.redesign .footer-newsletter label{font-size:14px;line-height:16.8px;margin-bottom:8px;color:#fff}
-body.redesign .footer-newsletter input{width:328px;max-width:100%;box-sizing:border-box;height:45px;padding:12px;border:1px solid #c9cce5;border-radius:4px;background:#fff;color:var(--navy);font:inherit;font-size:16px}
-body.redesign .footer-newsletter .footer-newsletter-note{margin:12px 0 0;font-size:14px;line-height:19px;color:rgba(255,255,255,.8)}
-body.redesign .footer-newsletter .footer-newsletter-note a{color:#fff;text-decoration:underline}
-body.redesign .footer-newsletter .button{margin-top:20px;padding:13.125px 16.875px;border:0;border-radius:8px;background:#3356f1;color:#fff;font-size:15px;cursor:pointer}
-body.redesign .footer-newsletter .button:disabled{opacity:.6;cursor:not-allowed}
-body.redesign .footer-newsletter .success-message{margin-top:12px;font-size:14px;color:#cad7f8}
-body.redesign .footer-newsletter input{flex:none}
-body.redesign .footer-newsletter .footer-newsletter-note a{font-size:inherit;letter-spacing:inherit}
-body.redesign .footer-newsletter .button{height:41px;padding:0 16.875px;line-height:15px;gap:0}
-body.redesign .footer-newsletter .button{width:82px;justify-content:center;padding:0}
 
 /* Resources panel feature card and Products icon rows, as on deepset.ai */
 @media(min-width:992px){
@@ -538,3 +481,54 @@ body.redesign .code-copy>p:not(.kicker){font-size:18px;line-height:25.2px;color:
 .hero-badges{display:flex;gap:22px;margin:18px 0 0;font-size:13px;font-weight:700}.hero-badges a{color:var(--navy)}.hero-badges a:hover{color:var(--blue)}
 .events{background:#fff}.events h3{font-size:clamp(1.6rem,2.4vw,2.2rem);margin:6px 0 28px}.events .luma-embed{border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .hero .hero-badges{font-size:13px}.hero .hero-badges a{font-size:13px;line-height:1.4}
+
+/* ---- Footer: one-to-one with deepset.ai's dark footer (extra Haystack links aside) ---- */
+body.redesign .ds-footer{--ds-on:#fff;position:relative;overflow:clip;background:#161731;color:var(--ds-on);padding:4rem var(--edge) 0;font-size:.9375rem;line-height:1.4}
+body.redesign .ds-footer a{color:var(--ds-on);text-decoration:none}
+body.redesign .ds-footer-bg{position:absolute;top:44%;width:75rem;max-width:none;object-fit:contain;transform:rotate(-60deg);display:block;pointer-events:none}
+body.redesign .ds-footer-blur{position:absolute;aspect-ratio:1;width:50%;bottom:-25%;left:-25%;border-radius:100vw;background:#161731;filter:blur(60px);pointer-events:none}
+body.redesign .ds-footer-blur.right{width:100%;bottom:-50%;left:auto;right:-50%}
+body.redesign .ds-footer-inner{position:relative}
+body.redesign .ds-footer-top{display:flex;flex-flow:wrap;justify-content:space-between;gap:2.5rem;margin-bottom:7.5rem}
+body.redesign .ds-footer-newsletter{display:flex;flex-direction:column;gap:1.5rem;max-width:20.5rem}
+body.redesign .ds-footer-title{font-size:1.5rem;font-weight:500;line-height:1.2;color:#fff}
+body.redesign .ds-footer-cols{display:flex;flex-flow:wrap;gap:1.5rem;flex:1;max-width:56.25rem}
+body.redesign .ds-footer-col{display:flex;flex-direction:column;gap:2.5rem;flex:1;min-width:8.5rem}
+body.redesign .ds-footer-group{display:flex;flex-direction:column;align-items:flex-start;gap:.5rem}
+body.redesign .ds-footer-group h3{margin:0;color:#fff;font-size:.8125rem;font-weight:500;line-height:1.4;letter-spacing:.01em;text-transform:uppercase;opacity:.5}
+body.redesign .ds-footer-group ul{margin:0;padding:0;list-style:none}
+body.redesign .ds-footer-group a,body.redesign .ds-footer-group summary{display:inline-block;padding:.2rem 0;font-size:.9375rem;font-weight:400;line-height:1.4;opacity:.8;transition:opacity .3s}
+body.redesign .ds-footer-group a:hover{opacity:.6}
+body.redesign .ds-footer-group details{opacity:.8}
+body.redesign .ds-footer-group summary{display:block;opacity:1;cursor:pointer;color:#fff}
+body.redesign .ds-footer-group details>div{opacity:.6;padding-bottom:.4rem;font-size:.8125rem;letter-spacing:.01em;line-height:1.4}
+body.redesign .ds-footer-bottom{position:relative;display:flex;flex-flow:wrap;justify-content:space-between;align-items:center;gap:2.5rem;padding:.75rem 0}
+body.redesign .ds-footer-bottom:before{content:"";position:absolute;top:0;left:-400vw;width:800vw;height:.05rem;background:#26369e}
+body.redesign .ds-footer-socials{display:flex;gap:.75rem}
+body.redesign .ds-footer-socials a{display:block;width:1.75rem;height:1.75rem;padding:.25rem}
+body.redesign .ds-footer-socials svg{display:block;width:100%;height:100%}
+body.redesign .ds-footer-legal{display:flex;flex-flow:wrap;gap:.75rem;align-items:center}
+body.redesign .ds-footer-legal a{font-size:.8125rem;letter-spacing:.01em;line-height:1.4;opacity:.8}
+body.redesign .ds-footer-legal a:hover{opacity:.6}
+/* newsletter form, as HubSpot renders it on deepset.ai */
+body.redesign .footer-newsletter{display:flex;flex-direction:column;align-items:flex-start}
+body.redesign .footer-newsletter label{font-size:.875rem;line-height:1.2;margin-bottom:.75rem;color:#fff}
+body.redesign .footer-newsletter label span{margin-left:.1em}
+body.redesign .footer-newsletter input{flex:none;width:100%;height:2.8125rem;min-height:0;box-sizing:border-box;padding:.75rem;border:1px solid #c9cce5;border-radius:.25rem;background:#fff;color:var(--navy);font:inherit;font-size:1rem;line-height:1.2}
+body.redesign .footer-newsletter-note{margin:.75rem 0 0;font-size:.875rem;line-height:1.34;letter-spacing:-.01875em;color:#fff}
+body.redesign .footer-newsletter-note a{text-decoration:underline;color:#fff;font-size:inherit;letter-spacing:inherit}
+body.redesign .footer-submit{margin-top:1.5rem;padding:.875rem 1.125rem;border:0;border-radius:.5rem;background:#3356f1;color:#fff;font:inherit;font-size:.9375rem;font-weight:400;line-height:1;cursor:pointer;transition:background-color .25s ease-in-out}
+body.redesign .footer-submit:hover:not(:disabled){background:#1f49d4}
+body.redesign .footer-submit:disabled{opacity:.6;cursor:not-allowed}
+body.redesign .footer-newsletter .success-message{margin-top:1rem;font-size:.9375rem;color:#fff}
+body.redesign .footer-newsletter.success>label,body.redesign .footer-newsletter.success>.footer-newsletter-note{display:none}
+@media(max-width:991px){
+  body.redesign .ds-footer-top{flex-direction:column;margin-bottom:4.5rem}
+  body.redesign .ds-footer-bg{top:70%;left:-20%}
+}
+@media(max-width:767px){
+  body.redesign .ds-footer{padding-left:1rem;padding-right:1rem}
+  body.redesign .ds-footer-col{gap:1.25rem}
+  body.redesign .ds-footer-group{gap:.35rem}
+  body.redesign .ds-footer-bg{width:140vw;left:-40%;top:80%}
+}

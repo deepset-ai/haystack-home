@@ -17,16 +17,6 @@ primary:
           - { label: "Enterprise Platform", url: "https://www.deepset.ai/haystack-platform" }
           - { label: "Enterprise Trial", url: "https://www.deepset.ai/deepset-studio", tag: "Sign up" }
           - { label: "Enterprise Blog", url: "https://www.deepset.ai/blog" }
-  - label: "Solutions"
-    groups:
-      - heading: "Build with Haystack"
-        links:
-          - { label: "What will you build?", url: "/overview/use-cases/" }
-      - heading: "For organizations"
-        links:
-          - { label: "Enterprise", url: "https://www.deepset.ai/solutions/enterprise" }
-          - { label: "Public Sector", url: "https://www.deepset.ai/solutions/public-sector" }
-          - { label: "Defense & National Security", url: "https://www.deepset.ai/solutions/defense" }
   - label: "Resources"
     groups:
       - heading: "Learn"

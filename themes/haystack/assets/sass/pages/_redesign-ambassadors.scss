@@ -1,5 +1,5 @@
 // Ambassador program page (redesign). Markup lives in partials/ambassador-*.html
-body.redesign .amb-page {
+body.redesign :is(.amb-page, .com-page) {
   --amb-pad: var(--edge, 4vw);
   background: #fff;
   color: var(--navy);
@@ -103,5 +103,29 @@ body.redesign .amb-page {
     .amb-hero-copy, .amb-requirements { grid-template-columns: 1fr; gap: 28px; }
     .amb-section { padding: 72px var(--amb-pad); gap: 36px; }
     .amb-steps, .amb-faq-list, .amb-grid, .amb-perk-grid { grid-template-columns: 1fr; }
+  }
+}
+
+// ---- Community page (reuses the .amb-* sections)
+body.redesign .com-page {
+  .com-hero .amb-hero-copy { padding-bottom: 48px; }
+  .com-socials { list-style: none; display: flex; gap: 18px; margin: 28px 0 0; padding: 0;
+    a { display: inline-flex; opacity: .8; &:hover { opacity: 1; } }
+    img { width: 22px; height: 22px; margin: 0; object-fit: contain; } }
+  .com-stats { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); margin: 0 calc(var(--amb-pad) * -1); padding: 0 var(--amb-pad);
+    > div { padding: 28px 0; display: flex; flex-direction: column; gap: 6px; border-right: 1px solid var(--line); padding-left: 28px; &:first-child { padding-left: 0; } &:last-child { border-right: 0; } }
+    strong { font-size: clamp(1.8rem, 3vw, 2.6rem); font-weight: 500; letter-spacing: -.02em; color: var(--navy); line-height: 1; }
+    span { font-size: .85rem; color: #6b708c; } }
+  .com-head { display: flex; justify-content: space-between; align-items: end; gap: 40px; flex-wrap: wrap; }
+  .com-embed { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; min-height: 450px; }
+  .com-videos { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; &:has(.video:nth-child(5)) { grid-template-columns: repeat(3, 1fr); } }
+  .com-videos .video { border-radius: 10px; overflow: hidden; border: 1px solid var(--line); aspect-ratio: 16 / 9; background: #f5f7ff;
+    iframe { width: 100%; height: 100%; display: block; border: 0; } }
+  .consent-embed__placeholder { background: #f5f7ff; border-radius: 0; p { color: #555b78; font-size: .95rem; line-height: 1.55; } }
+  .consent-embed__button { background: var(--blue); border-radius: 7px; font-size: .85rem; font-weight: 600; &:hover, &:focus-visible { background: var(--navy); } }
+  .com-embed .consent-embed__placeholder { min-height: 450px; }
+    @media (max-width: 800px) {
+    .com-stats { grid-template-columns: repeat(2, 1fr); > div { padding-left: 0; &:nth-child(2n) { border-right: 0; padding-left: 20px; } } }
+    .com-videos, .com-videos:has(.video:nth-child(5)) { grid-template-columns: 1fr; }
   }
 }

@@ -37,3 +37,18 @@
 @media(max-width:700px){.filters:has([data-maintainer]){grid-template-columns:1fr}}
 .catalog-more{display:flex;margin:36px auto 0}
 .resource-card[hidden],.catalog-more[hidden]{display:none!important}
+
+/* Benchmarks */
+.bench-version{display:inline-flex;align-items:center;gap:12px;margin-top:26px;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#777c98}
+.bench-version select{appearance:none;-webkit-appearance:none;min-height:46px;padding:0 44px 0 16px;border:1px solid #ccd5ef;border-radius:7px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none'%3E%3Cpath d='M1 1.5l5 5 5-5' stroke='%231b1d3b' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 16px center;color:var(--navy);font:inherit;font-size:.95rem;font-weight:500;letter-spacing:0;text-transform:none;cursor:pointer}
+.bench-version select:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.bench-body{padding:20px 4vw 110px}
+.bench-section{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:5vw;padding:64px 0;border-bottom:1px solid var(--line);align-items:start}
+.bench-section:last-child{border-bottom:0}
+.bench-copy h2{font-size:clamp(1.8rem,2.8vw,2.4rem);line-height:1.1;letter-spacing:-.01em;font-weight:500;margin:6px 0 18px}
+.bench-copy p:not(.kicker){font-size:.98rem;line-height:1.7;color:#555b78;margin:0}
+.bench-copy .kicker{margin:0;font-family:monospace}
+.bench-section .google-chart{min-height:400px;border:1px solid var(--line);border-radius:12px;padding:16px;background:#fff;overflow:hidden}
+@media(max-width:1000px){.bench-section{grid-template-columns:1fr;gap:28px}}
+.bench-version select{min-width:120px}
+.bench-copy a{font-size:inherit;color:var(--blue);text-underline-offset:3px}

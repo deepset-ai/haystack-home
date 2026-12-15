@@ -1,27 +1,20 @@
-{{/* Application process steps */}}
+{{/* Application process steps (redesign) */}}
 {{ with .Params.process }}
-<section class="ambassador-process"{{ with .anchor }} id="{{ . }}"{{ end }}>
-  <div class="container container-padded">
-    <div class="inner">
-      <h2>{{ .title }}</h2>
-      {{ with .subtitle }}<p class="process-subtitle">{{ . }}</p>{{ end }}
-      <div class="ambassador-process-steps">
-        {{ range .steps }}
-        <div class="process-step">
-          <div class="process-step-number">{{ .number }}</div>
-          <div class="process-step-content">
-            <h3>{{ .title }}</h3>
-            <p>{{ .text }}</p>
-          </div>
-        </div>
-        {{ end }}
-      </div>
-      {{ with .button }}
-      <div class="process-cta">
-        {{ partial "arrow-button" (dict "context" . "type" "link" "text" .text "url" .url "color" "deepset-blue") }}
-      </div>
-      {{ end }}
-    </div>
+<section class="amb-section amb-process"{{ with .anchor }} id="{{ . }}"{{ end }}>
+  <div class="amb-head">
+    <p class="kicker">The process</p>
+    <h2>{{ .title }}</h2>
+    {{ with .subtitle }}<p class="amb-sub">{{ . }}</p>{{ end }}
   </div>
+  <ol class="amb-steps">
+    {{ range .steps }}
+    <li>
+      <span class="amb-index">{{ printf "%02d" .number }}</span>
+      <h3>{{ .title }}</h3>
+      <p>{{ .text }}</p>
+    </li>
+    {{ end }}
+  </ol>
+  {{ with .button }}<div class="amb-foot"><a class="button button-light" href="{{ .url }}">{{ .text }} <span aria-hidden="true">→</span></a></div>{{ end }}
 </section>
 {{ end }}

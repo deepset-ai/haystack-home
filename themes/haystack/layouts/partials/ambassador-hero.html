@@ -1,22 +1,18 @@
-{{/* Ambassador program hero */}}
+{{/* Ambassador program hero (redesign) */}}
 {{ with .Params.hero }}
-<section class="ambassador-hero">
-  <div class="container container-padded">
-    <div class="inner inner-top">
-      <div class="ambassador-hero-content">
-        <h1>{{ .headline }}</h1>
-        <p>{{ .text }}</p>
-        {{ with .button }}
-          {{ partial "arrow-button" (dict "context" . "type" "link" "text" .text "url" .url "color" "deepset-blue") }}
-        {{ end }}
-        {{ with .secondaryButton }}
-        <a href="{{ .url }}" class="hero-secondary-link">{{ .text }} ↓</a>
-        {{ end }}
-        {{ with .note }}
-        <p class="hero-note">{{ . }}</p>
-        {{ end }}
+<header class="amb-hero">
+  <p class="breadcrumb">Community / Ambassadors</p>
+  <div class="amb-hero-copy">
+    <h1>{{ .headline }}</h1>
+    <div>
+      <p class="amb-lede">{{ .text }}</p>
+      <div class="amb-actions">
+        {{ with .button }}<a class="button button-light" href="{{ .url }}">{{ .text }} <span aria-hidden="true">→</span></a>{{ end }}
+        {{ with .secondaryButton }}<a class="text-link" href="{{ .url }}">{{ .text }} <span aria-hidden="true">↓</span></a>{{ end }}
       </div>
+      {{ with .note }}<p class="amb-note">{{ . }}</p>{{ end }}
     </div>
   </div>
-</section>
+  <div class="amb-photo" role="img" aria-label="Haystack community meetup"></div>
+</header>
 {{ end }}

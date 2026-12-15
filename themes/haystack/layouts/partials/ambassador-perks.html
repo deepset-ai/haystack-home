@@ -1,33 +1,27 @@
-{{/* Perks grid - reads from content/ambassador-perks/ */}}
+{{/* Perks grid - reads from content/ambassador-perks/ (redesign) */}}
 {{ $perks := where site.RegularPages "Section" "ambassador-perks" }}
 {{ $perks = sort $perks ".Params.weight" }}
 {{ if $perks }}
-<section class="ambassador-perks">
-  <div class="container container-padded">
-    <div class="inner">
-      <h2>{{ with $.Params.perks }}{{ with .title }}{{ . }}{{ else }}Ambassador Perks{{ end }}{{ else }}Ambassador Perks{{ end }}</h2>
-      <div class="ambassador-perks-grid grid-page-grid">
-        {{ range $perks }}
-        <div class="grid-page-card ambassador-perk-card">
-          {{ with .Params.icon }}
-          <div class="perk-icon">
-            <img src="{{ . }}" alt="" />
-          </div>
-          {{ end }}
-          <h3>{{ .Params.title }}</h3>
-          <p>{{ .Params.description }}</p>
-        </div>
-        {{ end }}
-      </div>
-      {{ with $.Params.perks }}{{ with .note }}
-      <p class="perks-note">{{ . }}</p>
-      {{ end }}
-      {{ with .button }}
-      <div class="perks-cta">
-        {{ partial "arrow-button" (dict "context" . "type" "link" "text" .text "url" .url "color" "deepset-blue") }}
-      </div>
-      {{ end }}{{ end }}
-    </div>
+<section class="amb-section amb-perks">
+  <div class="amb-head">
+    <p class="kicker">Benefits</p>
+    <h2>{{ with $.Params.perks }}{{ with .title }}{{ . }}{{ else }}Ambassador Perks{{ end }}{{ else }}Ambassador Perks{{ end }}</h2>
   </div>
+  <div class="amb-perk-grid">
+    {{ range $i, $p := $perks }}
+    <article class="amb-perk">
+      <span class="amb-index">{{ printf "%02d" (add $i 1) }}</span>
+      {{ with .Params.icon }}<img class="amb-perk-icon" src="{{ . }}" alt="" width="28" height="28">{{ end }}
+      <h3>{{ .Params.title }}</h3>
+      <p>{{ .Params.description }}</p>
+    </article>
+    {{ end }}
+  </div>
+  {{ with $.Params.perks }}
+  <div class="amb-foot">
+    {{ with .note }}<p class="amb-fine">{{ . }}</p>{{ end }}
+    {{ with .button }}<a class="button button-light" href="{{ .url }}">{{ .text }} <span aria-hidden="true">→</span></a>{{ end }}
+  </div>
+  {{ end }}
 </section>
 {{ end }}

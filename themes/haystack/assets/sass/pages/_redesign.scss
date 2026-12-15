@@ -518,3 +518,9 @@ body.redesign .case-grid article>p:not(.kicker){font-size:15px;line-height:21px;
 
 /* Code-story intro: deepset.ai body copy is 18px/25.2px at 80% navy */
 body.redesign .code-copy>p:not(.kicker){font-size:18px;line-height:25.2px;color:rgba(27,29,59,.8)}
+
+/* Ambassador banner (ported from main) */
+.redesign .ambassador-note{display:flex;align-items:center;justify-content:space-between;gap:32px;padding:32px 4vw;background:var(--pale);border-top:1px solid var(--line)}
+.redesign .ambassador-note h3{margin:0 0 6px;font-size:22px}
+.redesign .ambassador-note p{margin:0;color:rgba(27,29,59,.72)}
+@media(max-width:700px){.redesign .ambassador-note{flex-direction:column;align-items:flex-start}}

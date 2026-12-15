@@ -533,3 +533,8 @@ body.redesign .code-copy>p:not(.kicker){font-size:18px;line-height:25.2px;color:
 .site-header .nav .nav-cta.nav-cta-secondary{background:transparent;color:var(--navy);border:1px solid var(--navy);padding:13px 19px}
 .site-header .nav .nav-cta.nav-cta-secondary:hover{background:var(--navy);color:#fff}
 @media(max-width:1100px){.site-header .nav .nav-cta.nav-cta-secondary{display:none}}
+
+/* Home: hero badges + events embed */
+.hero-badges{display:flex;gap:22px;margin:18px 0 0;font-size:13px;font-weight:700}.hero-badges a{color:var(--navy)}.hero-badges a:hover{color:var(--blue)}
+.events{background:#fff}.events h3{font-size:clamp(1.6rem,2.4vw,2.2rem);margin:6px 0 28px}.events .luma-embed{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.hero .hero-badges{font-size:13px}.hero .hero-badges a{font-size:13px;line-height:1.4}

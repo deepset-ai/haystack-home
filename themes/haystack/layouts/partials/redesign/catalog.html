@@ -28,9 +28,11 @@
       {{ $maintKey := "" }}{{ $stage := "" }}{{ $tag := "" }}{{ $meta := "" }}{{ $cats := slice }}{{ $date := "" }}
       {{ if eq $kind "tutorials" }}
         {{ $tag = cond ($p.Params.guide) "Full walkthrough" (cond ($p.Params.featured) "Featured" (($p.Params.level | default "tutorial") | title)) }}
-        {{ $meta = or $p.Params.completion_time (cond ($p.Params.guide) "Walkthrough" "Tutorial") }}
+        {{ $lvl := "" }}{{ with $p.Params.level }}{{ if ne (string .) "False" }}{{ $lvl = . | title }}{{ end }}{{ end }}
+        {{ $time := "" }}{{ with $p.Params.completion_time }}{{ if ne (string .) "false" }}{{ $time = . }}{{ end }}{{ end }}
+        {{ $meta = delimit (slice $lvl $time | complement (slice "")) " · " }}{{ if not $meta }}{{ $meta = cond ($p.Params.guide) "Walkthrough" "Tutorial" }}{{ end }}
         {{ $cats = slice ($p.Params.level | default "guide") }}
-        {{ $stage = $p.Params.category | default $p.Params.level | default "Guide" }}
+        {{ $stage = or $lvl "Walkthrough" }}
         {{ $date = or $p.Params.created_at "" }}
       {{ else if eq $kind "cookbook" }}
         {{ $topics := $p.Params.topics | default slice }}

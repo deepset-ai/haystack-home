@@ -59,7 +59,7 @@
         {{ else if eq $kind "blog" }}
           <div class="article-image"><img src="{{ with $p.Params.featured_image }}{{ $p.Permalink }}{{ . }}{{ else }}/images/hero-bg.png{{ end }}" alt="" loading="lazy"></div>
         {{ else if eq $kind "releases" }}
-          <div class="article-image"><img src="/images/release-notes.png" alt="" loading="lazy"></div>
+          <div class="article-image release-image" aria-hidden="true"><span class="release-label">Haystack</span><span class="release-version">{{ replaceRE `[^0-9.]` "" $title }}</span><span class="release-kind">{{ index $catKeys 0 | humanize | title }} release</span></div>
         {{ else if or (eq $kind "tutorials") (eq $kind "cookbook") }}
           <div class="tech-stage" aria-hidden="true"><span>{{ upper $stage }}</span><i></i><i></i><i></i></div>
         {{ end }}

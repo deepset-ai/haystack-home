@@ -244,3 +244,13 @@ body.redesign {
 
 // The home-page `.eyebrow` rule must not stretch the launch-week hero pill
 body.redesign .launch-week .eyebrow { display: inline-flex; width: auto; color: #cfdcff; }
+
+// Release-note detail pages (single.html): same title scale and quiet GitHub link as other detail pages
+body.redesign .overview.article .article-title {
+  h1 { font-size: clamp(2rem, 3.4vw, 3.1rem); line-height: 1.02; margin-bottom: 0; }
+  .btn, .btn * { color: var(--navy); }
+  .btn { background: transparent; border: 1px solid var(--navy); border-radius: 7px; font-size: .85rem; font-weight: 600; }
+  .btn svg path { fill: currentColor; }
+  .btn:hover { background: var(--navy); }
+  .btn:hover, .btn:hover * { color: #fff; }
+}

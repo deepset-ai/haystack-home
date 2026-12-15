@@ -52,3 +52,12 @@
 @media(max-width:1000px){.bench-section{grid-template-columns:1fr;gap:28px}}
 .bench-version select{min-width:120px}
 .bench-copy a{font-size:inherit;color:var(--blue);text-underline-offset:3px}
+
+/* Release cards: typographic version badge instead of the old-brand banner */
+body.redesign .article-card .article-image.release-image{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;position:relative;background:linear-gradient(135deg,#1b1d3b,#344aa2);color:#fff;aspect-ratio:auto;height:190px;overflow:hidden}
+.article-image.release-image:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.28) 1px,transparent 1px);background-size:12px 12px;opacity:.3}
+.release-image>span{position:relative}
+.release-label{font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#a2bcff}
+.release-version{font-size:clamp(2.2rem,3.4vw,3.2rem);font-weight:500;letter-spacing:-.02em;line-height:1}
+.release-kind{font-size:.75rem;color:#cfdcff}
+.feature-card .article-image.release-image{height:100%;min-height:300px}

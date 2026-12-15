@@ -2,10 +2,15 @@
 (() => {
   const fmt = (n) => (n > 999 ? (n / 1000).toFixed(1) + 'k' : String(n));
   const stars = document.querySelectorAll('.github-stars-js');
-  if (stars.length) {
+  const contributors = document.querySelectorAll('.github-contributors-js');
+  if (stars.length || contributors.length) {
     fetch('/api/github-stats')
       .then((r) => (r.ok ? r.json() : null))
-      .then((d) => { if (d && d.stars) stars.forEach((el) => { el.textContent = fmt(d.stars); }); })
+      .then((d) => {
+        if (!d) return;
+        if (d.stars) stars.forEach((el) => { el.textContent = fmt(d.stars); });
+        if (d.contributors) contributors.forEach((el) => { el.textContent = d.contributors; });
+      })
       .catch(() => {});
   }
   document.querySelectorAll('.js-newsletter-form').forEach((form) => {

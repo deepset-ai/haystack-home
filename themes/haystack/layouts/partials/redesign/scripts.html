@@ -1,0 +1,31 @@
+{{/* Main script */}}
+{{ $javascript := resources.Get "/js/redesign-main.js" | js.Build | resources.Minify | resources.Fingerprint }}
+<script src="{{ $javascript.RelPermalink }}" defer></script>
+
+{{/* Tutorials listing filters are replaced by redesign-catalog.js */}}
+
+{{/* Codeblock copy buttons */}}
+{{ if (findRE "<pre" .Content 1) }}
+  {{ $codeCopyBtns := resources.Get "/js/code-copy-buttons.js" | resources.Minify | resources.Fingerprint }}
+  <script src="{{ $codeCopyBtns.RelPermalink }}" defer></script>
+{{ end }}
+
+{{/* Table of contents */}}
+{{ if eq .Params.toc true }}
+  {{ $toc := resources.Get "/js/table-of-contents.js" | resources.Minify | resources.Fingerprint }}
+  <script src="{{ $toc.RelPermalink }}" defer></script>
+{{ end }}
+
+{{/* Tabbed content */}}
+{{ if .HasShortcode "tabs" }}
+  {{ $tabs := resources.Get "/js/tabs.js" | resources.Minify | resources.Fingerprint }}
+  <script src="{{ $tabs.RelPermalink }}" defer></script>
+{{ end }}
+
+{{/* Launch Week page extras */}}
+{{ if eq .Params.layout "launch-week" }}
+  {{ $launchWeekDayFocus := resources.Get "/js/launch-week-day-focus.js" | resources.Minify | resources.Fingerprint }}
+  <script src="{{ $launchWeekDayFocus.RelPermalink }}" defer></script>
+  {{ $launchWeekCodeCopy := resources.Get "/js/launch-week-code-copy.js" | resources.Minify | resources.Fingerprint }}
+  <script src="{{ $launchWeekCodeCopy.RelPermalink }}" defer></script>
+{{ end }}

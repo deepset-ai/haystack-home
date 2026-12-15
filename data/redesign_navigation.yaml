@@ -14,7 +14,6 @@ primary:
         icons: true
         links:
           - { label: "Enterprise Platform", url: "https://www.deepset.ai/products-and-services/deepset-ai-platform" }
-          - { label: "Enterprise Trial", url: "https://www.deepset.ai/deepset-studio", tag: "Sign up" }
           - { label: "Enterprise Blog", url: "https://www.deepset.ai/blog" }
   - label: "Resources"
     groups:

@@ -32,3 +32,6 @@
   .on-page ul ul{margin-top:0}
   .docs-content h2{font-size:2rem}
 }
+
+.filters:has([data-maintainer]){grid-template-columns:minmax(220px,1fr) auto auto auto}
+@media(max-width:700px){.filters:has([data-maintainer]){grid-template-columns:1fr}}

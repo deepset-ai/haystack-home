@@ -1,6 +1,7 @@
 document.querySelectorAll('[data-catalog]').forEach((catalog) => {
   const input = catalog.querySelector('[data-search]');
   const select = catalog.querySelector('[data-filter]');
+  const maint = catalog.querySelector('[data-maintainer]');
   const sort = catalog.querySelector('[data-sort]');
   const grid = catalog.querySelector('.resource-grid');
   const cards = [...catalog.querySelectorAll('[data-card]')];
@@ -8,10 +9,11 @@ document.querySelectorAll('[data-catalog]').forEach((catalog) => {
   const apply = () => {
     const query = (input?.value || '').trim().toLowerCase();
     const filter = select?.value || 'all';
+    const maintainer = maint?.value || 'all';
     let visible = 0;
     cards.forEach((card) => {
       const cats = (card.dataset.category || '').split('|');
-      const match = (!query || card.textContent.toLowerCase().includes(query)) && (filter === 'all' || cats.includes(filter));
+      const match = (!query || card.textContent.toLowerCase().includes(query)) && (filter === 'all' || cats.includes(filter)) && (maintainer === 'all' || card.dataset.maintainer === maintainer);
       card.hidden = !match;
       if (match) visible += 1;
     });
@@ -25,5 +27,6 @@ document.querySelectorAll('[data-catalog]').forEach((catalog) => {
   };
   input?.addEventListener('input', apply);
   select?.addEventListener('change', apply);
+  maint?.addEventListener('change', apply);
   sort?.addEventListener('change', order);
 });

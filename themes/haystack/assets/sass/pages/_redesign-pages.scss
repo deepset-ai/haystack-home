@@ -501,6 +501,13 @@
     grid-template-columns: 1fr;
   }
 }
+.catalog-empty {
+  padding: 56px 24px;
+  text-align: center;
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  color: var(--ink-muted);
+}
 .catalog-more {
   display: flex;
   margin: 36px auto 0;

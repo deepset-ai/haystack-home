@@ -6,6 +6,7 @@ document.querySelectorAll('[data-catalog]').forEach((catalog) => {
   const grid = catalog.querySelector('.resource-grid');
   const cards = [...catalog.querySelectorAll('[data-card]')];
   const count = catalog.querySelector('[data-count]');
+  const empty = catalog.querySelector('[data-empty]');
   const PAGE = 24;
   let limit = PAGE;
   const more = document.createElement('button');
@@ -29,6 +30,7 @@ document.querySelectorAll('[data-catalog]').forEach((catalog) => {
       if (show) shown += 1;
     });
     if (count) count.textContent = matches > shown ? `${shown} of ${matches} shown` : `${matches} shown`;
+    if (empty) empty.hidden = matches > 0;
     more.hidden = matches <= shown;
     more.textContent = `Show more (${Math.min(PAGE, matches - shown)} of ${matches - shown} remaining)`;
   };

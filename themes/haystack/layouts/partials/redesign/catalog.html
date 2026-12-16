@@ -4,7 +4,7 @@
 */}}
 {{ $kind := .kind }}
 <section class="catalog" data-catalog>
-  <div class="catalog-top"><h2>{{ len .items }} {{ if eq (len .items) 1 }}{{ strings.TrimSuffix "s" .noun }}{{ else }}{{ .noun }}{{ end }}</h2><span data-count>{{ len .items }} shown</span></div>
+  <div class="catalog-top"><h2>{{ len .items }} {{ if eq (len .items) 1 }}{{ strings.TrimSuffix "s" .noun }}{{ else }}{{ .noun }}{{ end }}</h2><span data-count aria-live="polite">{{ len .items }} shown</span></div>
   <div class="filters">
     <input data-search type="search" aria-label="Search {{ .searchLabel }}" placeholder="Search {{ .searchLabel }}">
     {{ if .cats }}<select data-filter aria-label="Filter">
@@ -73,4 +73,5 @@
       </a>
     {{ end }}
   </div>
+  <p class="catalog-empty" data-empty hidden>No {{ .noun }} match your search. Clear the search or choose another filter.</p>
 </section>

@@ -1933,6 +1933,7 @@ body.redesign .eco-grid article {
   flex-direction: column;
   align-items: flex-start;
   gap: 12px;
+  transition: box-shadow 0.2s ease;
 }
 body.redesign .eco-grid article.eco-oss {
   border: 2px solid var(--blue);
@@ -2161,6 +2162,7 @@ body.redesign .trust .brand-logo:hover img {
 /* Final CTA heading tracking: same -0.01em as other H2s on deepset.ai */
 body.redesign .final-cta h2 {
   letter-spacing: -0.01em;
+  color: #161731;
 }
 /* Card hover as on deepset.ai: title turns brand blue, card lifts with a soft shadow */
 body.redesign .feature-list article h3,
@@ -2170,9 +2172,6 @@ body.redesign .eco-grid article h3 {
 body.redesign .feature-list article:hover h3,
 body.redesign .eco-grid article:hover h3 {
   color: var(--blue);
-}
-body.redesign .eco-grid article {
-  transition: box-shadow 0.2s ease;
 }
 body.redesign .eco-grid article:hover {
   box-shadow: 0 8px 80px rgba(27, 29, 59, 0.2);
@@ -2814,9 +2813,6 @@ body.redesign .footer-newsletter.success > .footer-newsletter-note {
 /* Final CTA: pale blue with navy text (deepset.ai uses light sections ahead of its dark footer; navy sat too close to the footer) */
 body.redesign .final-cta {
   background: var(--pale);
-  color: #161731;
-}
-body.redesign .final-cta h2 {
   color: #161731;
 }
 body.redesign .final-cta .text-link.light {

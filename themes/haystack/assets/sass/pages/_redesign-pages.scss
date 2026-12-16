@@ -114,6 +114,10 @@
     display: flex;
     justify-content: space-between;
     font-size: 0.76rem;
+    border: 0;
+    background: transparent;
+    padding-left: 0;
+    padding-right: 0;
   }
   .resource-card footer span:last-child {
     color: var(--blue);
@@ -167,6 +171,7 @@
   }
   .docs-content h2 {
     margin: 64px 0 16px;
+    font-size: 2rem;
   }
   .docs-content h3 {
     font-size: 1.25rem;
@@ -385,12 +390,6 @@
     color: inherit;
     text-decoration: none;
   }
-  .resource-card footer {
-    border: 0;
-    background: transparent;
-    padding-left: 0;
-    padding-right: 0;
-  }
   .hero-actions-inline {
     display: flex;
     gap: 12px;
@@ -471,9 +470,6 @@
   }
   .on-page ul ul {
     margin-top: 0;
-  }
-  .docs-content h2 {
-    font-size: 2rem;
   }
 }
 .filters:has([data-maintainer]) {

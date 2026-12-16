@@ -541,7 +541,11 @@ body.redesign .resource-card.article-card:not(.feature-card):has(.article-image 
 @media(min-width:1100px){body.redesign .resource-grid:has(.article-image img){grid-template-columns:repeat(3,minmax(0,1fr))}body.redesign .resource-grid:has(.article-image img)>.feature-card{grid-column:1/-1}}
 body.redesign .blog-post-header{flex-direction:column;gap:1.5rem}
 body.redesign .blog-post-header .blog-post-title{order:1}
-body.redesign .blog-post-header .featured-image-wrapper{order:2;max-width:776px}
+body.redesign .blog-post-header .featured-image-wrapper{order:2}
 body.redesign .blog-post-header .featured-image{height:auto;aspect-ratio:auto}
 body.redesign .blog-post-header .featured-image>img{height:auto;max-height:34rem;object-fit:cover}
-body.redesign .blog-post-header{max-width:776px}
+@media(min-width:992px){
+  body.redesign .blog-post-header{flex-direction:row;align-items:flex-start;gap:3rem}
+  body.redesign .blog-post-header .blog-post-title{flex:1 1 0;min-width:0}
+  body.redesign .blog-post-header .featured-image-wrapper{flex:0 0 52%;max-width:600px}
+}

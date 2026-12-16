@@ -532,3 +532,15 @@ body.redesign .final-cta .kicker{color:#3356f1}
 body.redesign .final-cta h2{color:#161731}
 body.redesign .final-cta h2 em{color:#3356f1}
 body.redesign .final-cta .text-link.light{color:#161731}
+
+/* Blog thumbnails: most are 16:9 banners with baked-in text, so show them full-bleed and uncropped.
+   List cards stack the image on top (3 columns on wide screens); the post page puts the image under the title at the article column's width. */
+body.redesign .resource-card.article-card:not(.feature-card):has(.article-image img){display:flex;flex-direction:column;padding:0}
+body.redesign .resource-card.article-card:not(.feature-card):has(.article-image img)>.article-image{width:100%;height:auto;aspect-ratio:16/9;margin:0;border-radius:0;flex:none}
+body.redesign .resource-card.article-card:not(.feature-card):has(.article-image img)>footer{margin-top:auto}
+@media(min-width:1100px){body.redesign .resource-grid:has(.article-image img){grid-template-columns:repeat(3,minmax(0,1fr))}body.redesign .resource-grid:has(.article-image img)>.feature-card{grid-column:1/-1}}
+body.redesign .blog-post-header{flex-direction:column;gap:1.5rem}
+body.redesign .blog-post-header .blog-post-title{order:1}
+body.redesign .blog-post-header .featured-image-wrapper{order:2;max-width:776px}
+body.redesign .blog-post-header .featured-image{height:auto;aspect-ratio:auto}
+body.redesign .blog-post-header .featured-image>img{height:auto;max-height:34rem;object-fit:cover}

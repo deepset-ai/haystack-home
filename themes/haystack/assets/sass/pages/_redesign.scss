@@ -122,7 +122,6 @@
   }
   .hero h1 em,
   .final-cta h2 em {
-    color: var(--blue);
     font-style: normal;
     font-family: inherit;
     font-weight: 500;
@@ -310,7 +309,6 @@
   .section-heading h2 span,
   .compact h2 span {
     font-style: normal;
-    color: var(--blue);
   }
   .section-heading > p:last-child {
     margin: 0;
@@ -325,7 +323,7 @@
   }
   .feature-list article {
     display: grid;
-    grid-template-columns: 0.4fr 1.1fr 1.4fr 30px;
+    grid-template-columns: 1.1fr 1.4fr 30px;
     gap: 4vw;
     align-items: center;
     padding: 31px 0;
@@ -402,7 +400,6 @@
   .code-copy h2 em {
     font-style: normal;
     font-weight: 500;
-    color: var(--blue);
   }
   .text-link {
     display: inline-flex;
@@ -633,10 +630,7 @@
       gap: 28px;
     }
     .feature-list article {
-      grid-template-columns: 40px 1fr;
-    }
-    .feature-list article p {
-      grid-column: 2;
+      grid-template-columns: 1fr;
     }
     .feature-list article > span:last-child {
       display: none;
@@ -1948,19 +1942,11 @@ body.redesign .pipeline .node-e {
   body.redesign .pipeline .node-e {
     animation: none;
   }
-  // Hover lifts and image zooms are decoration: keep the colour change, drop the movement
   body.redesign *,
   body.redesign *::before,
   body.redesign *::after {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
-  }
-  body.redesign .resource-card:hover,
-  body.redesign .grid-page-card:hover,
-  body.redesign .blog-card:hover,
-  body.redesign .release-notes-card:hover,
-  body.redesign .article-card:hover .article-image img {
-    transform: none;
   }
 }
 @media (max-width: 600px) {
@@ -2884,9 +2870,6 @@ body.redesign .final-cta .kicker {
 }
 body.redesign .final-cta h2 {
   color: #161731;
-}
-body.redesign .final-cta h2 em {
-  color: var(--blue);
 }
 body.redesign .final-cta .text-link.light {
   color: #161731;

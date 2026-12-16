@@ -21,7 +21,7 @@ body.redesign :is(.amb-page, .com-page) {
   // ---- Hero
   .amb-hero {
     padding: 72px var(--amb-pad) 0;
-    background: linear-gradient(135deg, #fff 45%, #eef3ff);
+    background: var(--ice);
     border-bottom: 1px solid var(--line);
     .breadcrumb {
       font-size: 0.78rem;
@@ -215,12 +215,9 @@ body.redesign :is(.amb-page, .com-page) {
     overflow: hidden;
     display: flex;
     flex-direction: column;
-    transition:
-      box-shadow 0.18s ease,
-      transform 0.18s ease;
+    transition: border-color 0.18s ease;
     &:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 16px 36px rgba(27, 29, 59, 0.09);
+      border-color: var(--blue);
     }
   }
   .amb-cover {

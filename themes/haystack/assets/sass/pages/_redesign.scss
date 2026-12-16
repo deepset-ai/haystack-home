@@ -1028,7 +1028,6 @@ body.redesign .brand .logo-div {
   flex: none;
 }
 body.redesign .brand .hs {
-  display: flex;
   align-items: center;
   gap: 0.4rem;
 }
@@ -1049,9 +1048,13 @@ body.redesign .nav-links > a {
   padding: 0.5rem 0.75rem 0.5rem 1.125rem;
   gap: 0.5rem;
   color: var(--navy);
+  line-height: 21px;
+  min-height: 37px;
+  align-items: center;
 }
 body.redesign .nav-links > a {
   padding-right: 1.125rem;
+  display: inline-flex;
 }
 body.redesign .nav-dropdown > button svg {
   width: 16px;
@@ -1190,6 +1193,9 @@ body.redesign .announcement {
   padding: 4px 16px;
   border-radius: 6px;
   line-height: 21px;
+  width: calc(100% - 40px);
+  max-width: 1376px;
+  margin: 8.4px auto 0;
 }
 body.redesign .announcement span:first-child {
   color: #cad7f8;
@@ -1392,15 +1398,6 @@ body.redesign .nav-actions {
   align-items: center;
   gap: 12px;
 }
-body.redesign .nav-dropdown > button,
-body.redesign .nav-links > a {
-  line-height: 21px;
-  min-height: 37px;
-  align-items: center;
-}
-body.redesign .nav-links > a {
-  display: inline-flex;
-}
 body.redesign .nav-cta,
 body.redesign .button,
 body.redesign .install {
@@ -1587,11 +1584,6 @@ html:has(body.redesign)::-webkit-scrollbar {
   }
 }
 /* announcement bar: deepset.ai's wrapper leaves 20px each side and caps the box at 1376px (8px sides on phones) */
-body.redesign .announcement {
-  width: calc(100% - 40px);
-  max-width: 1376px;
-  margin: 8.4px auto 0;
-}
 @media (max-width: 767px) {
   body.redesign .announcement {
     width: calc(100% - 16px);
@@ -1939,8 +1931,6 @@ body.redesign .eco-grid article.eco-oss {
   border: 2px solid var(--blue);
 }
 body.redesign .eco-grid h3 {
-  font-size: 28px;
-  line-height: 1.2;
   margin: 0;
 }
 body.redesign .eco-grid p {

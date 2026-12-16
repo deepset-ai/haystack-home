@@ -2,8 +2,7 @@
 // All rules scoped to body.redesign.
 body.redesign {
   --color-bg-light-grey: #fff;
-  --color-dark-grey: var(--ink-muted);
-  // darker for contrast on white
+  --color-dark-grey: var(--ink-muted); // darker for contrast on white
   --color-dark-grey-rgb: 107, 112, 140;
   main {
     background: #fff;
@@ -252,9 +251,7 @@ body.redesign {
     background: var(--navy);
     color: #fff;
   }
-}
-// ---- Detail page prose (cookbook, tutorials, integrations, blog, release notes)
-body.redesign {
+  // ---- Detail page prose (cookbook, tutorials, integrations, blog, release notes)
   .article-content,
   .blog-post-content {
     h2 {
@@ -381,9 +378,7 @@ body.redesign {
       color: var(--navy);
     }
   }
-}
-// Sticky sidebars sit below the sticky header (76px) and announcement (38px)
-body.redesign {
+  // Sticky sidebars sit below the sticky header (76px) and announcement (38px)
   @media (min-width: 768px) {
     .toc-sidebar {
       top: 124px;
@@ -415,9 +410,7 @@ body.redesign {
     font-size: 0.8rem;
     color: var(--ink-muted);
   }
-}
-// Links inside prose follow the surrounding text size; blog sidebar matches the docs sidebar
-body.redesign {
+  // Links inside prose follow the surrounding text size; blog sidebar matches the docs sidebar
   .article-content,
   .blog-post-content {
     p a,
@@ -450,9 +443,7 @@ body.redesign {
       color: var(--ink-muted);
     }
   }
-}
-// ---- Marketing pages (community, ambassadors) + taxonomy index
-body.redesign {
+  // ---- Marketing pages (community, ambassadors) + taxonomy index
   --color-medium-grey: var(--ink-muted);
   // AA contrast on white/cream
   .term-grid {
@@ -522,44 +513,7 @@ body.redesign {
     font-size: 1rem;
     line-height: 1.65;
   }
-}
-// The home-page `.eyebrow` rule must not stretch the launch-week hero pill
-body.redesign .launch-week .eyebrow {
-  display: inline-flex;
-  width: auto;
-  color: #cfdcff;
-}
-// Release-note detail pages (single.html): same title scale and quiet GitHub link as other detail pages
-body.redesign .overview.article .article-title {
-  h1 {
-    font-size: clamp(2rem, 3.4vw, 3.1rem);
-    line-height: 1.02;
-    margin-bottom: 0;
-  }
-  .btn,
-  .btn * {
-    color: var(--navy);
-  }
-  .btn {
-    background: transparent;
-    border: 1px solid var(--navy);
-    border-radius: 7px;
-    font-size: 0.85rem;
-    font-weight: 600;
-  }
-  .btn svg path {
-    fill: currentColor;
-  }
-  .btn:hover {
-    background: var(--navy);
-  }
-  .btn:hover,
-  .btn:hover * {
-    color: #fff;
-  }
-}
-// ---- Integration detail pages
-body.redesign {
+  // ---- Integration detail pages
   .integration-tags .integration-tag {
     display: inline-flex;
     align-items: center;
@@ -620,6 +574,41 @@ body.redesign {
   .article-content h3#table-of-contents {
     @include group-label;
     margin: 28px 0 10px;
+  }
+}
+// The home-page `.eyebrow` rule must not stretch the launch-week hero pill
+body.redesign .launch-week .eyebrow {
+  display: inline-flex;
+  width: auto;
+  color: #cfdcff;
+}
+// Release-note detail pages (single.html): same title scale and quiet GitHub link as other detail pages
+body.redesign .overview.article .article-title {
+  h1 {
+    font-size: clamp(2rem, 3.4vw, 3.1rem);
+    line-height: 1.02;
+    margin-bottom: 0;
+  }
+  .btn,
+  .btn * {
+    color: var(--navy);
+  }
+  .btn {
+    background: transparent;
+    border: 1px solid var(--navy);
+    border-radius: 7px;
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+  .btn svg path {
+    fill: currentColor;
+  }
+  .btn:hover {
+    background: var(--navy);
+  }
+  .btn:hover,
+  .btn:hover * {
+    color: #fff;
   }
 }
 // Body figures use the full article column, like the text and the header

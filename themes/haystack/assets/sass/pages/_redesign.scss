@@ -655,7 +655,7 @@
   .nav-dropdown:focus-within > button span {
     transform: rotate(180deg);
   }
-  .mega-column h2 {
+  .mega-column .nav-group-title {
     font-size: 15px;
     margin: 0 0 20px;
     padding-bottom: 16px;
@@ -926,7 +926,7 @@
     .mobile-group[open] {
       padding-bottom: 14px;
     }
-    .mobile-group h2 {
+    .mobile-group .nav-group-title {
       font-size: 12px;
       letter-spacing: 0.1em;
       text-transform: uppercase;
@@ -1243,7 +1243,7 @@ body.redesign .nav-dropdown:last-child:focus-within .mega-menu,
 body.redesign .nav-dropdown:last-child > button[aria-expanded="true"] + .mega-menu {
   transform: none;
 }
-body.redesign .mega-column h2 {
+body.redesign .mega-column .nav-group-title {
   font-size: 13px;
   font-weight: 500;
   letter-spacing: 0.01em;
@@ -1852,7 +1852,7 @@ body.redesign .announcement {
   body.redesign .mega-column a {
     line-height: 21px;
   }
-  body.redesign .mega-column h2 {
+  body.redesign .mega-column .nav-group-title {
     line-height: 15px;
     margin-bottom: 6px;
   }

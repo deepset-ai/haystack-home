@@ -9,7 +9,7 @@
             <button type="button" aria-haspopup="true" aria-expanded="false">{{ .label }} <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6.5l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
             {{ $n := 0 }}{{ range .groups }}{{ $n = add $n (len .links) }}{{ end }}<div class="mega-menu{{ if gt $n 7 }} wide{{ end }}" style="--cols:{{ len .groups }}">
               {{ range .groups }}
-                {{ $icons := .icons }}<section class="mega-column{{ if $icons }} has-icons{{ end }}"><h2>{{ .heading }}</h2>{{ range .links }}<a href="{{ .url }}"{{ if hasPrefix .url "http" }} rel="noopener"{{ end }}>{{ if $icons }}<span class="mega-icon" aria-hidden="true"><img src="/images/redesign/haystack-logo-icon.png" alt=""></span>{{ end }}{{ .label }}{{ with .tag }} <span class="nav-tag">{{ . }}</span>{{ end }}</a>{{ end }}</section>
+                {{ $icons := .icons }}<section class="mega-column{{ if $icons }} has-icons{{ end }}"><p class="nav-group-title">{{ .heading }}</p>{{ range .links }}<a href="{{ .url }}"{{ if hasPrefix .url "http" }} rel="noopener"{{ end }}>{{ if $icons }}<span class="mega-icon" aria-hidden="true"><img src="/images/redesign/haystack-logo-icon.png" alt=""></span>{{ end }}{{ .label }}{{ with .tag }} <span class="nav-tag">{{ . }}</span>{{ end }}</a>{{ end }}</section>
               {{ end }}
               {{ if eq $item.label "Resources" }}{{ with index (where (where site.RegularPages "Section" "blog") "Params.featured_image" "ne" nil).ByDate.Reverse 0 }}<a class="mega-feature" href="{{ .RelPermalink }}"><img src="{{ .RelPermalink }}{{ .Params.featured_image }}" alt="" loading="lazy"><span class="mega-feature-body"><span class="mega-feature-tag">Blog</span><strong>{{ .Title }}</strong></span><span class="mega-feature-more">Learn more <span aria-hidden="true">→</span></span></a>{{ end }}{{ end }}
             </div>
@@ -31,7 +31,7 @@
         <details class="mobile-group">
           <summary>{{ .label }}</summary>
           {{ range .groups }}
-            <h2>{{ .heading }}</h2>
+            <p class="nav-group-title">{{ .heading }}</p>
             {{ range .links }}<a href="{{ .url }}"{{ if hasPrefix .url "http" }} rel="noopener"{{ end }}>{{ .label }}{{ with .tag }} <span class="nav-tag">{{ . }}</span>{{ end }}</a>{{ end }}
           {{ end }}
         </details>

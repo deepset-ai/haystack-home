@@ -336,7 +336,7 @@
     display: grid;
     place-items: center;
     overflow: hidden;
-    background: linear-gradient(135deg, #1b1d3b, #344aa2);
+    background: linear-gradient(135deg, var(--navy), #344aa2);
     color: #fff;
     border-bottom: 1px solid #4057b1;
   }
@@ -379,10 +379,10 @@
     bottom: 18%;
   }
   .technical-card:nth-child(3n + 2) .tech-stage {
-    background: linear-gradient(135deg, #3356f1, #7a91f7);
+    background: linear-gradient(135deg, var(--blue), #7a91f7);
   }
   .technical-card:nth-child(3n) .tech-stage {
-    background: linear-gradient(135deg, #272b57, #3356f1);
+    background: linear-gradient(135deg, #272b57, var(--blue));
   }
   .article-image {
     width: 100%;
@@ -600,7 +600,7 @@ body.redesign .article-card .article-image.release-image {
   justify-content: center;
   gap: 8px;
   position: relative;
-  background: linear-gradient(135deg, #1b1d3b, #344aa2);
+  background: linear-gradient(135deg, var(--navy), #344aa2);
   color: #fff;
   aspect-ratio: auto;
   height: 190px;

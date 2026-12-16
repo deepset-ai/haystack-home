@@ -1053,6 +1053,7 @@ body.redesign .nav-links {
   gap: 0;
   font-size: 15px;
   font-weight: 500;
+  margin: 0;
 }
 body.redesign .nav-dropdown {
   height: auto;
@@ -1408,9 +1409,6 @@ body.redesign .nav-actions {
   align-items: center;
   gap: 12px;
 }
-body.redesign .nav-links {
-  margin: 0;
-}
 body.redesign .nav-dropdown > button,
 body.redesign .nav-links > a {
   line-height: 21px;
@@ -1756,6 +1754,7 @@ body.redesign .err404-num {
   color: rgba(255, 255, 255, 0.5);
   user-select: none;
   letter-spacing: 0;
+  line-height: 65vw;
 }
 body.redesign .err404 i {
   position: absolute;
@@ -1802,6 +1801,8 @@ body.redesign .err404-btn {
   transition:
     color 0.3s,
     background-color 0.5s;
+  font-size: 16px;
+  gap: 6px;
 }
 body.redesign .err404-btn:hover {
   background: #26369e;
@@ -1833,13 +1834,6 @@ body.redesign .err404 .err404-text {
   color: #fff;
   padding-bottom: 19px;
 }
-body.redesign .err404-btn {
-  font-size: 16px;
-  gap: 6px;
-}
-body.redesign .err404-num {
-  line-height: 65vw;
-}
 /* Hero agent card: autonomous loop (agent decides between tools and answering), not a linear pipeline */
 body.redesign .pipeline .node {
   padding: 0;
@@ -1869,11 +1863,6 @@ body.redesign .pipeline .node-b {
   left: 5%;
   right: auto;
 }
-body.redesign .pipeline .node-e {
-  top: 55%;
-  left: auto;
-  right: 5%;
-}
 body.redesign .pipeline .node-d {
   top: 75%;
   left: 25%;
@@ -1893,6 +1882,9 @@ body.redesign .pipeline .node-e {
   animation: toolPulse 6s ease-in-out infinite;
 }
 body.redesign .pipeline .node-e {
+  top: 55%;
+  left: auto;
+  right: 5%;
   animation-delay: 3s;
 }
 @keyframes agentBack {

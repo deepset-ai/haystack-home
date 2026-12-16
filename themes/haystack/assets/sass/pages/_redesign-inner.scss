@@ -275,5 +275,5 @@ body.redesign {
   .article-content h3#table-of-contents { font-size: .75rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #777c98; margin: 28px 0 10px; }
 }
 
-// Body figures align with the reading column instead of spilling past it
-body.redesign .blog-post-content > figure { max-width: 776px; }
+// Body figures use the full article column, like the text and the header
+body.redesign .blog-post-content > figure { max-width: none; }

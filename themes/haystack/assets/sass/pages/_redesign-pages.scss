@@ -439,14 +439,12 @@
   .docs-content table {
     display: block;
     overflow-x: auto;
+    border-collapse: collapse;
+    width: 100%;
   }
   .docs-content img {
     max-width: 100%;
     height: auto;
-  }
-  .docs-content table {
-    border-collapse: collapse;
-    width: 100%;
   }
   .inner-hero-copy > div {
     align-self: end;

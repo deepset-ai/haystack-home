@@ -4,13 +4,13 @@
 */}}
 {{ $kind := .kind }}
 <section class="catalog" data-catalog>
-  <div class="catalog-top"><h2>{{ len .items }} {{ .noun }}</h2><span data-count>{{ len .items }} shown</span></div>
+  <div class="catalog-top"><h2>{{ len .items }} {{ if eq (len .items) 1 }}{{ strings.TrimSuffix "s" .noun }}{{ else }}{{ .noun }}{{ end }}</h2><span data-count>{{ len .items }} shown</span></div>
   <div class="filters">
     <input data-search type="search" aria-label="Search {{ .searchLabel }}" placeholder="Search {{ .searchLabel }}">
-    <select data-filter aria-label="Filter">
+    {{ if .cats }}<select data-filter aria-label="Filter">
       <option value="all">{{ .allLabel }}</option>
       {{ range .cats }}<option value="{{ . | urlize }}">{{ . | humanize | title }}</option>{{ end }}
-    </select>
+    </select>{{ end }}
     {{ if eq $kind "integrations" }}<select data-maintainer aria-label="Maintainer">
       <option value="all">All maintainers</option>
       <option value="deepset">Maintained by deepset</option>

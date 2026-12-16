@@ -146,8 +146,8 @@
   .docs-nav strong {
     display: block;
     font-size: 0.75rem;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
+    text-transform: none;
+    letter-spacing: 0;
     color: var(--ink-muted);
     margin-bottom: 18px;
   }
@@ -191,8 +191,8 @@
   }
   .on-page span {
     display: block;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
+    text-transform: none;
+    letter-spacing: 0;
     margin-bottom: 15px;
   }
   .on-page a {
@@ -617,8 +617,8 @@ body.redesign .article-card .article-image.release-image {
 .release-label {
   font-size: 0.7rem;
   font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
   color: #a2bcff;
 }
 .release-version {

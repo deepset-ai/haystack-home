@@ -275,7 +275,7 @@ body.redesign :is(.amb-page, .com-page) {
     margin-top: 6px;
   }
   .amb-label {
-    @include group-label(0.7rem);
+    @include group-label;
   }
   .amb-contribs ul {
     list-style: none;

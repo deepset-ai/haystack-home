@@ -363,7 +363,7 @@ body.redesign {
       margin: 48px 0;
     }
   }
-  // left sidebar: small uppercase group labels, quiet links
+  // left sidebar: small group labels, quiet links
   .toc-sidebar {
     .accordion-title {
       @include group-label;
@@ -601,7 +601,7 @@ body.redesign {
     margin: 28px 0;
     .title {
       display: block;
-      @include group-label(0.7rem);
+      @include group-label;
       margin-bottom: 10px;
     }
     .authors-container > div > span {

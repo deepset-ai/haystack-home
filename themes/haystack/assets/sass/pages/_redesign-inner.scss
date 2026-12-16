@@ -24,24 +24,20 @@ body.redesign {
     }
     .hero-heading {
       max-width: 960px;
-      h1 {
-        font-family: inherit;
-        @include display-title;
-        margin: 0 0 24px;
-      }
-      p {
-        font-size: 1.15rem;
-        line-height: 1.6;
-        max-width: 620px;
-      }
       h1,
       p {
         color: inherit;
       }
       h1 {
+        font-family: inherit;
+        @include display-title;
+        margin: 0 0 24px;
         color: var(--navy);
       }
       p {
+        font-size: 1.15rem;
+        line-height: 1.6;
+        max-width: 620px;
         color: var(--ink-muted);
       }
       a {

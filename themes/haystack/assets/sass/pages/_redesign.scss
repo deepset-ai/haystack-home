@@ -36,10 +36,6 @@
     outline: 3px solid var(--blue);
     outline-offset: 3px;
   }
-  .announcement a {
-    text-decoration: underline;
-    text-underline-offset: 3px;
-  }
   .nav {
     grid-template-columns: 1fr auto 1fr;
     background: #fff;
@@ -725,6 +721,8 @@
     font-size: 14px;
   }
   .announcement a {
+    text-decoration: underline;
+    text-underline-offset: 3px;
     font-size: inherit;
   }
   .brand,
@@ -1053,9 +1051,6 @@ body.redesign :where(code, pre, kbd, samp) {
   }
 }
 /* ---- deepset.ai header + buttons (measured from deepset.ai's stylesheet) ---- */
-body.redesign .nav {
-  column-gap: 1.25rem;
-}
 body.redesign .brand .logo-div {
   background: #cad7f8;
 }
@@ -1210,6 +1205,9 @@ body.redesign .announcement {
   color: #fff;
   font-size: 15px;
   font-weight: 500;
+  position: sticky;
+  top: 76px;
+  z-index: 800;
 }
 body.redesign .announcement span:first-child {
   color: #cad7f8;
@@ -1355,9 +1353,6 @@ body.redesign .brand:hover .ds,
 body.redesign .brand:hover img[src*="deepset-logo"] {
   opacity: 1;
 }
-body.redesign .brand .logo-div {
-  opacity: 0.6;
-}
 /* ================= Geometry aligned 1:1 with deepset.ai (measured in-browser at 1440px) =================
    gutter 40px (16px <=767px), max container 1440px, nav 12px padding / 67.6px tall, 43px buttons */
 @media (max-width: 767px) {
@@ -1366,6 +1361,7 @@ body.redesign .brand .logo-div {
   }
 }
 body.redesign .nav {
+  column-gap: 1.25rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -1399,6 +1395,7 @@ body.redesign .brand img[src*="deepset-logo-text"] {
   width: 54.7px;
 }
 body.redesign .brand .logo-div {
+  opacity: 0.6;
   width: 1px;
   height: 20px;
   margin: 0 20px;
@@ -1460,6 +1457,7 @@ body.redesign .announcement {
 body.redesign .hero {
   padding-left: var(--edge);
   padding-right: var(--edge);
+  padding-top: 61px;
 }
 body.redesign .trust,
 body.redesign .section,
@@ -1519,9 +1517,6 @@ body.redesign .nav-cta {
 body.redesign .brand,
 body.redesign .nav-actions {
   flex: none;
-}
-body.redesign .hero {
-  padding-top: 61px;
 }
 @media (max-width: 900px) {
   body.redesign .hero {
@@ -1676,11 +1671,6 @@ body.redesign .site-header .nav {
   -webkit-backdrop-filter: blur(20px);
   backdrop-filter: blur(20px);
   border-bottom: 0;
-}
-body.redesign .announcement {
-  position: sticky;
-  top: 76px;
-  z-index: 800;
 }
 @media (max-width: 767px) {
   body.redesign .announcement {

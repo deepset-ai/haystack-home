@@ -531,6 +531,7 @@
   letter-spacing: 0;
   text-transform: none;
   cursor: pointer;
+  min-width: 120px;
 }
 .bench-version select:focus-visible {
   outline: 2px solid var(--blue);
@@ -580,9 +581,6 @@
     grid-template-columns: 1fr;
     gap: 28px;
   }
-}
-.bench-version select {
-  min-width: 120px;
 }
 .bench-copy a {
   font-size: inherit;

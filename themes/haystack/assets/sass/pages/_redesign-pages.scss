@@ -121,7 +121,6 @@
     display: flex;
     justify-content: space-between;
     font-size: 0.76rem;
-    border: 0;
   }
   .resource-card footer span:last-child {
     color: var(--blue);
@@ -174,7 +173,6 @@
     margin: 0 0 35px;
   }
   .docs-content h2 {
-    font-size: 2rem;
     margin: 64px 0 16px;
   }
   .docs-content h3 {
@@ -302,14 +300,12 @@
     background: #fff;
   }
   .article-image {
-    height: 190px;
     overflow: hidden;
     background: #e9efff;
   }
   .article-image img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
     transition: transform 0.3s ease;
   }
   .article-card:hover .article-image img {

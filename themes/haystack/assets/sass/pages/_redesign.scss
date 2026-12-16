@@ -71,7 +71,6 @@
   }
   .nav-links {
     display: flex;
-    gap: 34px;
     font-size: 14px;
   }
   .nav-links a:hover {
@@ -1072,7 +1071,6 @@ body.redesign .pipeline-flow path {
   vector-effect: non-scaling-stroke;
 }
 body.redesign .pipeline .node {
-  width: 50%;
   padding: 0;
   overflow: hidden;
   border: 1px solid #5b7cf0;
@@ -1097,27 +1095,6 @@ body.redesign .pipeline .node b {
 body.redesign .pipeline .node span {
   padding: 0 14px 13px;
   margin-top: 5px;
-}
-body.redesign .pipeline .node-a {
-  top: 15%;
-  left: 5%;
-  right: auto;
-}
-body.redesign .pipeline .node-b {
-  top: 34%;
-  left: auto;
-  right: 5%;
-}
-body.redesign .pipeline .node-c {
-  top: 53%;
-  left: 5%;
-  right: auto;
-  border: 2px solid var(--blue);
-}
-body.redesign .pipeline .node-d {
-  top: 72%;
-  left: auto;
-  right: 5%;
 }
 @media (max-width: 600px) {
   body.redesign .pipeline {
@@ -1186,37 +1163,9 @@ body.redesign :where(code, pre, kbd, samp) {
 }
 /* ---- deepset.ai header + buttons (measured from deepset.ai's stylesheet) ---- */
 body.redesign .nav {
-  height: auto;
-  min-height: 67px;
-  padding: 0.75rem 2.5rem;
-  border-bottom: 0;
   column-gap: 1.25rem;
 }
-body.redesign .brand {
-  display: flex;
-  align-items: center;
-  gap: 0.9rem;
-  font-size: 15px;
-}
-body.redesign .brand img {
-  display: block;
-  height: auto;
-}
-body.redesign .brand img[src*="deepset-logo-icon"] {
-  width: 20px;
-}
-body.redesign .brand img[src*="deepset-logo-text"] {
-  width: 55px;
-}
-body.redesign .brand img[src*="haystack-logo-icon"] {
-  width: 14px;
-}
-body.redesign .brand img[src*="haystack-logo-text"] {
-  width: 62.5px;
-}
 body.redesign .brand .logo-div {
-  width: 1px;
-  height: 20px;
   background: #cad7f8;
 }
 body.redesign .brand .hs {
@@ -1237,7 +1186,6 @@ body.redesign .nav-dropdown > button,
 body.redesign .nav-links > a {
   font-size: 15px;
   font-weight: 500;
-  line-height: 1;
   padding: 0.5rem 0.75rem 0.5rem 1.125rem;
   gap: 0.5rem;
   color: var(--navy);
@@ -1348,9 +1296,6 @@ body.redesign .button-dark {
   background: #e4e6ed;
   color: var(--navy);
 }
-body.redesign .button-dark:hover {
-  background: #cfd2e1;
-}
 body.redesign .install {
   padding: 0.875rem 1.125rem;
   border-radius: 8px;
@@ -1358,9 +1303,6 @@ body.redesign .install {
   gap: 1rem;
   align-items: center;
   background: #e4e6ed;
-}
-body.redesign .hero-actions {
-  gap: 0.625rem;
 }
 body.redesign .btn,
 body.redesign .docs-content a.btn {
@@ -1372,15 +1314,10 @@ body.redesign .docs-content a.btn {
 }
 /* floating announcement bar under the nav, as on deepset.ai */
 body.redesign .announcement {
-  height: auto;
-  margin: 0.5rem 2rem 0;
-  padding: 0.625rem 1rem;
-  border-radius: 8px;
   background: #161731;
   color: #fff;
   font-size: 15px;
   font-weight: 500;
-  line-height: 1.3;
 }
 body.redesign .announcement span:first-child {
   color: #cad7f8;
@@ -1451,9 +1388,6 @@ body.redesign .resource-card > h3 {
   margin-top: 1rem;
   margin-bottom: 0.5rem;
   color: var(--navy);
-}
-body.redesign .resource-card.feature-card > h3 {
-  font-size: 1.75rem;
 }
 body.redesign .resource-card > p {
   font-size: 15px;
@@ -1635,7 +1569,6 @@ body.redesign .announcement {
   justify-content: center;
   gap: 10px;
   height: 36px;
-  margin: 8.4px 32px 0;
   padding: 4px 16px;
   border-radius: 6px;
   line-height: 21px;
@@ -1750,15 +1683,6 @@ body.redesign .container {
   padding-right: var(--edge);
 }
 /* article reading column = deepset.ai article body (776px) */
-body.redesign .blog-post-content > p,
-body.redesign .blog-post-content > ul,
-body.redesign .blog-post-content > ol,
-body.redesign .blog-post-content > h2,
-body.redesign .blog-post-content > h3,
-body.redesign .blog-post-content > h4,
-body.redesign .blog-post-content > blockquote {
-  max-width: 776px;
-}
 /* hero vertical rhythm as on deepset.ai: h1 -> 84px -> copy -> 40px -> buttons */
 @media (min-width: 768px) {
   body.redesign .hero h1 {
@@ -1983,10 +1907,8 @@ body.redesign .err404-num {
   align-items: center;
   justify-content: center;
   font-size: 50vw;
-  line-height: 1;
   font-weight: 500;
   color: rgba(255, 255, 255, 0.5);
-  letter-spacing: -0.02em;
   user-select: none;
 }
 body.redesign .err404 i {
@@ -2024,12 +1946,10 @@ body.redesign .err404-btn {
   transform: translate(-50%, -50%);
   display: inline-flex;
   align-items: center;
-  gap: 12px;
   background: #3356f1;
   color: #fff;
   padding: 14px 18px;
   border-radius: 8px;
-  font-size: 16px;
   font-weight: 500;
   line-height: 16px;
   white-space: nowrap;
@@ -2069,13 +1989,6 @@ body.redesign .err404 .err404-text {
 }
 body.redesign .err404-num {
   letter-spacing: 0;
-}
-body.redesign .err404-btn {
-  gap: 9px;
-}
-body.redesign .err404-btn {
-  font-size: 15px;
-  gap: 10px;
 }
 body.redesign .err404-btn {
   font-size: 16px;

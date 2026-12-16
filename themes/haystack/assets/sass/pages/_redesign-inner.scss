@@ -27,13 +27,11 @@ body.redesign {
       h1 {
         font-family: inherit;
         @include display-title;
-        color: var(--navy);
         margin: 0 0 24px;
       }
       p {
         font-size: 1.15rem;
         line-height: 1.6;
-        color: var(--ink-muted);
         max-width: 620px;
       }
       h1,

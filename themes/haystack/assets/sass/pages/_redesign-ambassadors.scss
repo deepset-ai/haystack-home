@@ -25,7 +25,7 @@ body.redesign :is(.amb-page, .com-page) {
     border-bottom: 1px solid var(--line);
     .breadcrumb {
       font-size: 0.78rem;
-      color: #6e7394;
+      color: var(--ink-muted);
       margin: 0 0 40px;
     }
   }
@@ -37,17 +37,14 @@ body.redesign :is(.amb-page, .com-page) {
     padding-bottom: 56px;
   }
   .amb-hero h1 {
-    font-size: clamp(2.75rem, 5.4vw, 4.875rem);
-    line-height: 1;
-    letter-spacing: -0.02em;
-    font-weight: 500;
+    @include display-title;
     margin: 0;
     max-width: 820px;
   }
   .amb-lede {
     font-size: 1.12rem;
     line-height: 1.6;
-    color: #616681;
+    color: var(--ink-muted);
   }
   .amb-actions {
     display: flex;
@@ -58,7 +55,7 @@ body.redesign :is(.amb-page, .com-page) {
   }
   .amb-note {
     font-size: 0.82rem;
-    color: #777c98;
+    color: var(--ink-muted);
     margin-top: 18px;
   }
   .amb-photo {
@@ -85,14 +82,14 @@ body.redesign :is(.amb-page, .com-page) {
   .amb-sub {
     font-size: 1.1rem;
     line-height: 1.6;
-    color: #616681;
+    color: var(--ink-muted);
     margin-top: 18px;
     max-width: 620px;
   }
   .amb-fine {
     font-size: 0.92rem;
     line-height: 1.65;
-    color: #6b708c;
+    color: var(--ink-muted);
     max-width: 680px;
   }
   .amb-foot {
@@ -167,7 +164,7 @@ body.redesign :is(.amb-page, .com-page) {
     p {
       font-size: 0.98rem;
       line-height: 1.6;
-      color: #6b708c;
+      color: var(--ink-muted);
     }
   }
   .amb-perk-icon {
@@ -202,7 +199,7 @@ body.redesign :is(.amb-page, .com-page) {
     p {
       font-size: 1rem;
       line-height: 1.65;
-      color: #555b78;
+      color: var(--ink-body);
     }
   }
   // ---- Ambassadors
@@ -262,7 +259,7 @@ body.redesign :is(.amb-page, .com-page) {
   }
   .amb-status-alumni {
     background: #eef0f6;
-    color: #6b708c;
+    color: var(--ink-muted);
   }
   .amb-card h3 {
     font-size: 1.35rem;
@@ -272,20 +269,16 @@ body.redesign :is(.amb-page, .com-page) {
   }
   .amb-location {
     font-size: 0.85rem;
-    color: #777c98;
+    color: var(--ink-muted);
   }
   .amb-bio {
     font-size: 0.95rem;
     line-height: 1.6;
-    color: #555b78;
+    color: var(--ink-body);
     margin-top: 6px;
   }
   .amb-label {
-    font-size: 0.7rem;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: #777c98;
+    @include group-label(0.7rem);
   }
   .amb-contribs ul {
     list-style: none;
@@ -299,7 +292,7 @@ body.redesign :is(.amb-page, .com-page) {
       color: var(--blue);
     }
     span {
-      color: #777c98;
+      color: var(--ink-muted);
       font-size: 0.8rem;
     }
   }
@@ -343,7 +336,7 @@ body.redesign :is(.amb-page, .com-page) {
     p {
       font-size: 1rem;
       line-height: 1.7;
-      color: #555b78;
+      color: var(--ink-body);
     }
   }
   // ---- Apply
@@ -361,10 +354,7 @@ body.redesign :is(.amb-page, .com-page) {
     }
     h2 {
       color: #fff;
-      font-size: clamp(2.5rem, 5vw, 4.25rem);
-      line-height: 1.02;
-      letter-spacing: -0.02em;
-      font-weight: 500;
+      @include page-title;
       margin: 0;
     }
     p {
@@ -465,7 +455,7 @@ body.redesign .com-page {
     }
     span {
       font-size: 0.85rem;
-      color: #6b708c;
+      color: var(--ink-muted);
     }
   }
   .com-head {
@@ -506,7 +496,7 @@ body.redesign .com-page {
     background: #f5f7ff;
     border-radius: 0;
     p {
-      color: #555b78;
+      color: var(--ink-body);
       font-size: 0.95rem;
       line-height: 1.55;
     }

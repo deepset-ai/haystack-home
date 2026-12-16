@@ -11,14 +11,11 @@
   }
   .inner-hero .breadcrumb {
     font-size: 0.78rem;
-    color: #6e7394;
+    color: var(--ink-muted);
     margin: 0 0 40px;
   }
   .inner-hero h1 {
-    font-size: clamp(2.75rem, 5.4vw, 4.875rem);
-    line-height: 1;
-    letter-spacing: -0.02em;
-    font-weight: 500;
+    @include display-title;
     margin: 0;
     max-width: 960px;
   }
@@ -35,7 +32,7 @@
   .inner-hero-copy > p {
     font-size: 1.12rem;
     line-height: 1.6;
-    color: #616681;
+    color: var(--ink-muted);
     margin: 0;
   }
   .catalog {
@@ -53,7 +50,7 @@
   }
   .catalog-top span {
     font-size: 0.8rem;
-    color: #6e7394;
+    color: var(--ink-muted);
   }
   .filters {
     display: grid;
@@ -114,7 +111,7 @@
     margin: 28px 0 12px;
   }
   .resource-card p {
-    color: #686d89;
+    color: var(--ink-muted);
     line-height: 1.55;
     margin: 0;
   }
@@ -156,14 +153,14 @@
     font-size: 0.75rem;
     text-transform: uppercase;
     letter-spacing: 0.1em;
-    color: #777c98;
+    color: var(--ink-muted);
     margin-bottom: 18px;
   }
   .docs-nav a {
     display: block;
     padding: 9px 0;
     font-size: 0.9rem;
-    color: #666b88;
+    color: var(--ink-muted);
   }
   .docs-nav a.active {
     color: var(--blue);
@@ -188,7 +185,7 @@
   .docs-content li {
     font-size: 1.05rem;
     line-height: 1.75;
-    color: #555b78;
+    color: var(--ink-body);
   }
   .docs-content .lede {
     font-size: 1.28rem;
@@ -196,7 +193,7 @@
   }
   .on-page {
     font-size: 0.78rem;
-    color: #777c98;
+    color: var(--ink-muted);
   }
   .on-page span {
     display: block;
@@ -206,7 +203,7 @@
   }
   .on-page a {
     display: block;
-    color: #6a6f8b;
+    color: var(--ink-muted);
     padding: 5px 0;
   }
   @media (max-width: 900px) {
@@ -461,7 +458,7 @@
   .inner-hero-copy > div > p {
     font-size: 1.12rem;
     line-height: 1.6;
-    color: #616681;
+    color: var(--ink-muted);
     margin: 0;
   }
   .docs-content a:not(.btn) {
@@ -491,7 +488,7 @@
   .on-page li a {
     font-size: inherit;
     padding: 5px 0;
-    color: #6a6f8b;
+    color: var(--ink-muted);
   }
   .on-page ul ul {
     margin-top: 0;
@@ -522,11 +519,7 @@
   align-items: center;
   gap: 12px;
   margin-top: 26px;
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: #777c98;
+  @include group-label(0.78rem);
 }
 .bench-version select {
   appearance: none;
@@ -574,7 +567,7 @@
 .bench-copy p:not(.kicker) {
   font-size: 0.98rem;
   line-height: 1.7;
-  color: #555b78;
+  color: var(--ink-body);
   margin: 0;
 }
 .bench-copy .kicker {

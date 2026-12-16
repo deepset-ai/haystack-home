@@ -2,7 +2,7 @@
 // All rules scoped to body.redesign.
 body.redesign {
   --color-bg-light-grey: #fff;
-  --color-dark-grey: #6b708c;
+  --color-dark-grey: var(--ink-muted);
   // darker for contrast on white
   --color-dark-grey-rgb: 107, 112, 140;
   main {
@@ -26,17 +26,14 @@ body.redesign {
       max-width: 960px;
       h1 {
         font-family: inherit;
-        font-size: clamp(2.75rem, 5.4vw, 4.875rem);
-        line-height: 1;
-        letter-spacing: -0.02em;
-        font-weight: 500;
+        @include display-title;
         color: var(--navy);
         margin: 0 0 24px;
       }
       p {
         font-size: 1.15rem;
         line-height: 1.6;
-        color: #616681;
+        color: var(--ink-muted);
         max-width: 620px;
       }
       h1,
@@ -47,7 +44,7 @@ body.redesign {
         color: var(--navy);
       }
       p {
-        color: #616681;
+        color: var(--ink-muted);
       }
       a {
         color: var(--blue);
@@ -117,12 +114,12 @@ body.redesign {
   .grid-page-card p,
   .blog-card p,
   .release-notes-card p {
-    color: #686d89;
+    color: var(--ink-muted);
     line-height: 1.55;
   }
   .blog-card .date,
   .release-notes-card .date {
-    color: #747994;
+    color: var(--ink-muted);
     font-size: 0.78rem;
   }
   .blog-card-featured,
@@ -141,7 +138,7 @@ body.redesign {
       text-align: left;
     }
     p {
-      color: #686d89;
+      color: var(--ink-muted);
       font-size: 0.95rem;
     }
     .integration-card-logo {
@@ -192,16 +189,13 @@ body.redesign {
       padding-right: 28px;
       a,
       summary {
-        color: #666b88;
+        color: var(--ink-muted);
       }
     }
     .article-content {
       h1 {
         font-family: inherit;
-        font-size: clamp(2.5rem, 5vw, 4.25rem);
-        line-height: 1;
-        letter-spacing: -0.02em;
-        font-weight: 500;
+        @include page-title(1);
         margin-bottom: 35px;
         color: var(--navy);
       }
@@ -214,7 +208,7 @@ body.redesign {
       li {
         font-size: 1.05rem;
         line-height: 1.75;
-        color: #555b78;
+        color: var(--ink-body);
       }
       a {
         color: var(--blue);
@@ -299,7 +293,7 @@ body.redesign {
     li {
       font-size: 1.05rem;
       line-height: 1.75;
-      color: #555b78;
+      color: var(--ink-body);
     }
     li {
       margin: 0.35em 0;
@@ -377,17 +371,13 @@ body.redesign {
   // left sidebar: small uppercase group labels, quiet links
   .toc-sidebar {
     .accordion-title {
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: #777c98;
+      @include group-label;
     }
     a,
     .tutorial-card {
       font-size: 0.9rem;
       line-height: 1.45;
-      color: #666b88;
+      color: var(--ink-muted);
     }
     a:hover {
       color: var(--blue);
@@ -432,7 +422,7 @@ body.redesign {
   }
   .article-date {
     font-size: 0.8rem;
-    color: #777c98;
+    color: var(--ink-muted);
   }
 }
 // Links inside prose follow the surrounding text size; blog sidebar matches the docs sidebar
@@ -447,17 +437,13 @@ body.redesign {
     }
   }
   .toc-heading {
-    font-size: 0.75rem;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: #777c98;
+    @include group-label;
     margin: 8px 0 14px;
   }
   #TableOfContents a {
     font-size: 0.9rem;
     line-height: 1.45;
-    color: #666b88;
+    color: var(--ink-muted);
   }
   #TableOfContents a:hover,
   #TableOfContents a.active {
@@ -470,13 +456,13 @@ body.redesign {
     }
     .position {
       font-size: 0.85rem;
-      color: #777c98;
+      color: var(--ink-muted);
     }
   }
 }
 // ---- Marketing pages (community, ambassadors) + taxonomy index
 body.redesign {
-  --color-medium-grey: #6b708c;
+  --color-medium-grey: var(--ink-muted);
   // AA contrast on white/cream
   .term-grid {
     display: flex;
@@ -507,10 +493,7 @@ body.redesign {
   }
   .community-hero h1,
   .ambassador-hero h1 {
-    font-size: clamp(2.5rem, 5vw, 4.25rem);
-    line-height: 1.02;
-    letter-spacing: -0.02em;
-    font-weight: 500;
+    @include page-title;
   }
   .community-hero h1 {
     color: var(--navy);
@@ -616,18 +599,14 @@ body.redesign {
   .integration-description {
     font-size: 1.15rem;
     line-height: 1.6;
-    color: #555b78;
+    color: var(--ink-body);
     margin: 14px 0 0;
   }
   .integration-authors {
     margin: 28px 0;
     .title {
       display: block;
-      font-size: 0.7rem;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: #777c98;
+      @include group-label(0.7rem);
       margin-bottom: 10px;
     }
     .authors-container > div > span {
@@ -644,19 +623,11 @@ body.redesign {
   }
   .toc-sidebar .sidebar-title {
     display: block;
-    font-size: 0.75rem;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: #777c98;
+    @include group-label;
     margin-bottom: 14px;
   }
   .article-content h3#table-of-contents {
-    font-size: 0.75rem;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: #777c98;
+    @include group-label;
     margin: 28px 0 10px;
   }
 }

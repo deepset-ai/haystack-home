@@ -23,3 +23,32 @@ $bp-lg: 72em; // 1152px
     @content;
   }
 }
+
+/**
+ * Redesign typography
+ */
+
+// Largest page title: listing heroes, inner heroes, ambassador hero
+@mixin display-title {
+  font-size: clamp(2.75rem, 5.4vw, 4.875rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  font-weight: 500;
+}
+
+// Page title one step down: docs h1, community/ambassador heroes, closing CTA
+@mixin page-title($line-height: 1.02) {
+  font-size: clamp(2.5rem, 5vw, 4.25rem);
+  line-height: $line-height;
+  letter-spacing: -0.02em;
+  font-weight: 500;
+}
+
+// Small bold caps used to name a group of links or a field
+@mixin group-label($size: 0.75rem) {
+  font-size: $size;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}

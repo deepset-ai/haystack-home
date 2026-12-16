@@ -117,12 +117,6 @@
     font-weight: 500;
     max-width: 700px;
   }
-  .hero h1 em,
-  .final-cta h2 em {
-    font-style: normal;
-    font-family: inherit;
-    font-weight: 500;
-  }
   .hero-sub {
     font-size: 18px;
     line-height: 1.4;
@@ -290,7 +284,7 @@
   }
   .section-heading {
     display: grid;
-    grid-template-columns: 1fr 2fr 1.05fr;
+    grid-template-columns: 2fr 1.05fr;
     gap: 6vw;
     align-items: start;
   }
@@ -302,10 +296,6 @@
     letter-spacing: -0.01em;
     font-weight: 500;
     margin: 0;
-  }
-  .section-heading h2 span,
-  .compact h2 span {
-    font-style: normal;
   }
   .section-heading > p:last-child {
     margin: 0;
@@ -394,16 +384,12 @@
   .code-copy h2 {
     margin: 25px 0 35px;
   }
-  .code-copy h2 em {
-    font-style: normal;
-    font-weight: 500;
-  }
   .text-link {
     display: inline-flex;
     border-bottom: 1px solid;
   }
   .compact {
-    grid-template-columns: 1fr 3fr;
+    grid-template-columns: 1fr;
   }
   .use-cases {
     background: #fff;
@@ -472,9 +458,6 @@
     display: grid;
     grid-template-columns: 1.5fr 1fr;
     gap: 50px;
-  }
-  .community .kicker {
-    color: #cad7ff;
   }
   .community-stats {
     display: grid;
@@ -1569,11 +1552,8 @@ body.redesign .container {
     justify-content: center;
     padding: 0 40px 40px 0;
   }
-  body.redesign .hero .eyebrow {
-    margin: 147px 0 24px;
-  }
   body.redesign .hero h1 {
-    margin: 0 0 84px;
+    margin: 187px 0 84px;
     max-width: none;
   }
   body.redesign .hero-sub {
@@ -2464,13 +2444,13 @@ body.redesign .resource-card.article-card:hover {
   box-shadow: none;
 }
 /* Use-case card copy: the earlier card-copy rule lost to this selector, so state it here (15px/21px, 80% navy) */
-body.redesign .case-grid article > p:not(.kicker) {
+body.redesign .case-grid article > p {
   font-size: 15px;
   line-height: 21px;
   color: rgba(27, 29, 59, 0.8);
 }
 /* Code-story intro: deepset.ai body copy is 18px/25.2px at 80% navy */
-body.redesign .code-copy > p:not(.kicker) {
+body.redesign .code-copy > p {
   font-size: 18px;
   line-height: 25.2px;
   color: rgba(27, 29, 59, 0.8);
@@ -2835,9 +2815,6 @@ body.redesign .footer-newsletter.success > .footer-newsletter-note {
 body.redesign .final-cta {
   background: var(--pale);
   color: #161731;
-}
-body.redesign .final-cta .kicker {
-  color: var(--blue);
 }
 body.redesign .final-cta h2 {
   color: #161731;

@@ -36,14 +36,13 @@
     </header>
 
     <div class="bench-body">
-      {{ range $i, $s := (slice
+      {{ range $s := (slice
         (dict "id" "reader-performance" "d" $readerPerformance)
         (dict "id" "retriever-performance" "d" $retrieverPerformance)
         (dict "id" "retriever-accuracy" "d" $retrieverAccuracy)
         (dict "id" "retriever-speed" "d" $retrieverSpeed)) }}
       <section class="bench-section">
         <div class="bench-copy">
-          <p class="kicker">{{ printf "%02d" (add $i 1) }}</p>
           <h2>{{ $s.d.title }}</h2>
           <p>{{ $s.d.description | safeHTML }}</p>
         </div>

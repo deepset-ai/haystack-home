@@ -19,9 +19,6 @@
     margin: 0;
     max-width: 960px;
   }
-  .inner-hero h1 em {
-    font-style: normal;
-  }
   .inner-hero-copy {
     display: grid;
     grid-template-columns: 1.5fr 1fr;
@@ -554,15 +551,11 @@
   font-weight: 500;
   margin: 6px 0 18px;
 }
-.bench-copy p:not(.kicker) {
+.bench-copy p {
   font-size: 0.98rem;
   line-height: 1.7;
   color: var(--ink-body);
   margin: 0;
-}
-.bench-copy .kicker {
-  margin: 0;
-  font-family: monospace;
 }
 .bench-section .google-chart {
   min-height: 400px;

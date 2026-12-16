@@ -12,9 +12,6 @@ body.redesign :is(.amb-page, .com-page) {
   p {
     margin: 0;
   }
-  .kicker {
-    margin: 0 0 14px;
-  }
   .text-link {
     margin-top: 0;
   }
@@ -346,9 +343,6 @@ body.redesign :is(.amb-page, .com-page) {
     flex-direction: column;
     align-items: center;
     gap: 22px;
-    .kicker {
-      color: #a2bcff;
-    }
     h2 {
       color: #fff;
       @include page-title;

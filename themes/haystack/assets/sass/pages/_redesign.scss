@@ -525,3 +525,10 @@ body.redesign .footer-newsletter.success>label,body.redesign .footer-newsletter.
   body.redesign .ds-footer-group{gap:.35rem}
   body.redesign .ds-footer-bg{width:140vw;left:-40%;top:80%}
 }
+
+/* Final CTA: pale blue with navy text (deepset.ai uses light sections ahead of its dark footer; navy sat too close to the footer) */
+body.redesign .final-cta{background:#e5edff;color:#161731}
+body.redesign .final-cta .kicker{color:#3356f1}
+body.redesign .final-cta h2{color:#161731}
+body.redesign .final-cta h2 em{color:#3356f1}
+body.redesign .final-cta .text-link.light{color:#161731}

@@ -1882,6 +1882,7 @@ body.redesign select:focus,
 body.redesign textarea:focus {
   outline: 0;
   border-color: var(--blue);
+  box-shadow: 0 0 0 3px rgba(51, 86, 241, 0.25);
 }
 body.redesign .filters input,
 body.redesign .filters select {
@@ -2069,6 +2070,20 @@ body.redesign .pipeline .node-e {
   body.redesign .pipeline .node-b,
   body.redesign .pipeline .node-e {
     animation: none;
+  }
+  // Hover lifts and image zooms are decoration: keep the colour change, drop the movement
+  body.redesign *,
+  body.redesign *::before,
+  body.redesign *::after {
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  body.redesign .resource-card:hover,
+  body.redesign .grid-page-card:hover,
+  body.redesign .blog-card:hover,
+  body.redesign .release-notes-card:hover,
+  body.redesign .article-card:hover .article-image img {
+    transform: none;
   }
 }
 @media (max-width: 600px) {

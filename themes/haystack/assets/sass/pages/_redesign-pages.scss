@@ -138,32 +138,6 @@
     font-size: 2.2rem;
     max-width: 560px;
   }
-  .timeline {
-    max-width: 980px;
-  }
-  .release-row {
-    display: grid;
-    grid-template-columns: 180px 1fr 38px;
-    gap: 40px;
-    padding: 30px 0;
-    border-top: 1px solid var(--line);
-    align-items: start;
-  }
-  .release-row time {
-    font-size: 0.78rem;
-    color: #747994;
-  }
-  .release-row h3 {
-    font-size: 1.55rem;
-    margin: 0 0 8px;
-  }
-  .release-row p {
-    margin: 0;
-    color: #6b708c;
-  }
-  .release-row > a {
-    color: var(--blue);
-  }
   .docs-shell {
     display: grid;
     grid-template-columns: 250px minmax(0, 760px) 1fr;
@@ -220,43 +194,6 @@
     font-size: 1.28rem;
     color: var(--navy);
   }
-  .code-block {
-    background: var(--navy);
-    color: #eaf0ff;
-    border-radius: 10px;
-    padding: 25px;
-    overflow: auto;
-    font: 14px/1.65 monospace;
-    margin: 22px 0;
-  }
-  .copy-line {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background: #eef2ff;
-    border: 1px solid #d7e0fa;
-    padding: 15px 18px;
-    border-radius: 8px;
-    font: 14px monospace;
-  }
-  .principle-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 12px;
-    margin-top: 28px;
-  }
-  .principle {
-    background: var(--pale);
-    padding: 24px;
-    border-radius: 9px;
-  }
-  .principle h3 {
-    margin: 0 0 8px;
-  }
-  .principle p {
-    font-size: 0.95rem;
-    margin: 0;
-  }
   .on-page {
     font-size: 0.78rem;
     color: #777c98;
@@ -271,38 +208,6 @@
     display: block;
     color: #6a6f8b;
     padding: 5px 0;
-  }
-  .page-cta {
-    margin-top: 75px;
-    background: var(--blue);
-    color: #fff;
-    border-radius: 12px;
-    padding: 36px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-  }
-  .page-cta h2 {
-    font-size: 1.8rem;
-    margin: 0;
-  }
-  .page-cta a {
-    background: #fff;
-    color: var(--blue);
-    padding: 13px 17px;
-    border-radius: 7px;
-    font-weight: 700;
-    font-size: 0.82rem;
-  }
-  .empty-filter {
-    grid-column: 1/-1;
-    padding: 70px;
-    text-align: center;
-    border: 1px dashed #bfc9e6;
-    color: #737894;
-  }
-  .inner-footer {
-    border-top: 1px solid var(--line);
   }
   @media (max-width: 900px) {
     .inner-hero-copy {
@@ -349,21 +254,6 @@
       border-right: 0;
       border-bottom: 1px solid var(--line);
       padding: 0 0 22px;
-    }
-    .principle-grid {
-      grid-template-columns: 1fr;
-    }
-    .page-cta {
-      align-items: flex-start;
-      gap: 22px;
-      flex-direction: column;
-    }
-    .release-row {
-      grid-template-columns: 1fr 30px;
-      gap: 10px;
-    }
-    .release-row time {
-      grid-column: 1/-1;
     }
   }
   .integration-card {
@@ -510,7 +400,6 @@
     display: block;
     object-fit: contain;
   }
-
   .resource-card[hidden] {
     display: none;
   }
@@ -611,7 +500,6 @@
     font-size: 2rem;
   }
 }
-
 .filters:has([data-maintainer]) {
   grid-template-columns: minmax(220px, 1fr) auto auto auto;
 }
@@ -628,7 +516,6 @@
 .catalog-more[hidden] {
   display: none !important;
 }
-
 /* Benchmarks */
 .bench-version {
   display: inline-flex;
@@ -716,7 +603,6 @@
   color: var(--blue);
   text-underline-offset: 3px;
 }
-
 /* Release cards: typographic version badge instead of the old-brand banner */
 body.redesign .article-card .article-image.release-image {
   display: flex;

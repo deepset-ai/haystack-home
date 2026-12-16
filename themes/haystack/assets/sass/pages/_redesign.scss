@@ -67,35 +67,6 @@
     gap: 10px;
     font-size: 18px;
   }
-  .brand-mark {
-    display: block;
-    width: 25px;
-    height: 25px;
-    position: relative;
-    border-left: 3px solid var(--navy);
-    border-bottom: 3px solid var(--navy);
-  }
-  .brand-mark:before {
-    content: "";
-    position: absolute;
-    width: 14px;
-    height: 3px;
-    background: var(--navy);
-    left: 0;
-    top: 10px;
-  }
-  .brand-mark:after {
-    content: "";
-    position: absolute;
-    width: 3px;
-    height: 12px;
-    background: var(--navy);
-    right: 5px;
-    bottom: 0;
-  }
-  .brand-mark i {
-    display: none;
-  }
   .nav-links {
     display: flex;
     gap: 34px;
@@ -537,16 +508,6 @@
     color: var(--blue);
     padding: 13px;
   }
-  .visual-2 {
-    background: #dfe7ff;
-  }
-  .visual-2 span {
-    background: var(--blue);
-    color: #fff;
-  }
-  .visual-3 {
-    background: #eef1ff;
-  }
   .case-grid h3 {
     font-size: 27px;
     margin: 18px 0 12px;
@@ -619,31 +580,6 @@
   }
   .text-link.light {
     color: #fff;
-  }
-  .redesign-footer {
-    padding: 55px 4vw 30px;
-    display: grid;
-    grid-template-columns: 1.2fr 1fr 1.5fr;
-    gap: 30px;
-    align-items: start;
-  }
-  .redesign-footer > p {
-    font-size: 13px;
-    color: #6f728d;
-  }
-  .footer-links {
-    display: flex;
-    justify-content: flex-end;
-    gap: 25px;
-    font-size: 12px;
-    font-weight: 700;
-  }
-  .redesign-footer small {
-    grid-column: 1/-1;
-    border-top: 1px solid var(--line);
-    padding-top: 20px;
-    color: #888ba3;
-    font-size: 10px;
   }
   /* Community mega menu */
   .nav-links {
@@ -792,15 +728,6 @@
     .feature-list article > span:last-child {
       display: none;
     }
-    .redesign-footer {
-      grid-template-columns: 1fr;
-    }
-    .footer-links {
-      justify-content: flex-start;
-    }
-    .redesign-footer small {
-      grid-column: auto;
-    }
   }
   @media (max-width: 600px) {
     .announcement {
@@ -881,14 +808,7 @@
     .final-cta h2 {
       font-size: 55px;
     }
-    .redesign-footer {
-      padding: 45px 20px;
-    }
-    .footer-links {
-      flex-wrap: wrap;
-    }
   }
-
   /* Overrides for prod global element styles */
   .code-card pre,
   .code-card code {
@@ -1035,10 +955,6 @@
       gap: 8px;
     }
   }
-  .redesign-footer > p {
-    font-size: 13px;
-  }
-
   /* Match the original template: undo production resets inside redesign sections.
      :where() keeps specificity low so the template's explicit rules still win. */
   :where(h1, h2, h3, h4, h5, h6, p, li, a, button, input, select, textarea, span, div, small, strong, em, label) {
@@ -1110,13 +1026,10 @@
     box-sizing: content-box;
   }
 }
-
 html:has(body.redesign) {
   scroll-behavior: smooth;
 }
-
 /* Footer built from nav data */
-
 /* Touch targets */
 @media (max-width: 900px) {
   .nav-cta {
@@ -1129,7 +1042,6 @@ html:has(body.redesign) {
     height: 44px;
   }
 }
-
 /* Hero pipeline card: zig-zag layout with dotted connectors (deepset.ai hero style) */
 body.redesign .pipeline {
   height: auto;
@@ -1238,7 +1150,6 @@ body.redesign .pipeline .node-d {
     min-height: 0;
   }
 }
-
 /* Typography aligned with deepset.ai: Haffer, weights 400/500, tight tracking, 1.0-1.2 heading leading */
 body.redesign {
   font-family: var(--font-primary);
@@ -1271,7 +1182,6 @@ body.redesign :where(code, pre, kbd, samp) {
     font-size: 42px;
   }
 }
-
 /* ---- deepset.ai header + buttons (measured from deepset.ai's stylesheet) ---- */
 body.redesign .nav {
   height: auto;
@@ -1289,9 +1199,6 @@ body.redesign .brand {
 body.redesign .brand img {
   display: block;
   height: auto;
-}
-body.redesign .brand .ds img,
-body.redesign .brand img.ds {
 }
 body.redesign .brand img[src*="deepset-logo-icon"] {
   width: 20px;
@@ -1314,9 +1221,6 @@ body.redesign .brand .hs {
   display: flex;
   align-items: center;
   gap: 0.4rem;
-}
-body.redesign .brand-mark {
-  display: none;
 }
 body.redesign .nav-links {
   gap: 0;
@@ -1501,7 +1405,6 @@ body.redesign .mega-column .nav-tag {
 body.redesign .button {
   gap: 0.5rem;
 }
-
 /* ---- Cards: deepset.ai style (bordered, 8px radius, ruled footer row, uppercase CTA) ---- */
 body.redesign .resource-card {
   padding: 0;
@@ -1630,7 +1533,6 @@ body.redesign .brand:hover img[src*="deepset-logo"] {
 body.redesign .brand .logo-div {
   opacity: 0.6;
 }
-
 /* ================= Geometry aligned 1:1 with deepset.ai (measured in-browser at 1440px) =================
    gutter 40px (16px <=767px), max container 1440px, nav 12px padding / 67.6px tall, 43px buttons */
 body.redesign {
@@ -1816,7 +1718,6 @@ body.redesign .hero {
     padding-left: 0;
   }
 }
-
 /* deepset.ai: both wordmarks drop out <=479px, leaving icon | icon */
 @media (max-width: 479px) {
   body.redesign .brand img[src*="logo-text"] {
@@ -1873,7 +1774,6 @@ body.redesign .blog-post-content > blockquote {
     padding-right: 0;
   }
 }
-
 /* ---- Hero layout cloned from deepset.ai (>=992px): two equal columns inside the 40px gutter, hero height set by the
    right-hand visual (72px + square pane), left column vertically centred: [184px | h1 | 84px | copy | 40px | buttons | 40px] ---- */
 @media (min-width: 768px) {
@@ -1914,7 +1814,6 @@ body.redesign .blog-post-content > blockquote {
     z-index: 2;
   }
 }
-
 /* deepset.ai hides the page scrollbar (html::-webkit-scrollbar{display:none}); do the same so both sites have the same 100% width */
 html:has(body.redesign) {
   scrollbar-width: none;
@@ -1947,7 +1846,6 @@ body.redesign .announcement {
     padding: 8px 8px 8px 16px;
   }
 }
-
 /* Component audit: button hover states match deepset.ai (primary #26369e, 0.5s bg / 0.3s colour) */
 body.redesign .nav-cta,
 body.redesign .button-light,
@@ -1968,7 +1866,6 @@ body.redesign .button-dark:hover {
   background: #cfd2e1;
   color: #1b1d3b;
 }
-
 /* Component audit: deepset.ai keeps nav (translucent white + 20px blur, no border) and announcement bar fixed while scrolling */
 body.redesign .site-header {
   position: sticky;
@@ -1991,7 +1888,6 @@ body.redesign .announcement {
     top: 75.6px;
   }
 }
-
 /* Component audit: dropdown panels follow deepset.ai's narrow, centred list panels (16px 14px padding, 37px rows) */
 @media (min-width: 992px) {
   body.redesign .mega-menu {
@@ -2035,7 +1931,6 @@ body.redesign .announcement {
     margin-bottom: 6px;
   }
 }
-
 /* Component audit: form fields match deepset.ai (1px #c9cce5 border, 4px radius, 12px padding, 45px, #4e5271 text) */
 body.redesign
   input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="button"]),
@@ -2070,7 +1965,6 @@ body.redesign .filters select {
   border-color: #c9cce5;
   color: #4e5271;
 }
-
 /* 404 clones deepset.ai's full-screen 404 (pale blue field, navy corner blocks, giant 404, pill button) */
 body.redesign .err404 {
   position: fixed;
@@ -2188,7 +2082,6 @@ body.redesign .err404-btn {
 body.redesign .err404-num {
   line-height: 65vw;
 }
-
 /* Hero agent card: autonomous loop (agent decides between tools and answering), not a linear pipeline */
 body.redesign .pipeline .node {
   width: 42%;
@@ -2277,7 +2170,6 @@ body.redesign .pipeline .node-e {
     animation: none;
   }
 }
-
 /* Ecosystem section + footer legal (restores old-site content) */
 body.redesign .ecosystem {
   background: var(--pale);
@@ -2327,7 +2219,6 @@ body.redesign .eco-grid .text-link {
     grid-template-columns: 1fr;
   }
 }
-
 /* Community extras: newsletter, talks, hero note */
 body.redesign .hero-note {
   margin: 20px 0 0;
@@ -2421,7 +2312,6 @@ body.redesign .js-newsletter-form .success-message {
     padding-bottom: 16px;
   }
 }
-
 /* Blog card authors (restored from old card) */
 body.redesign .card-authors {
   display: flex;
@@ -2443,7 +2333,6 @@ body.redesign .card-author img {
   border-radius: 50%;
   object-fit: cover;
 }
-
 /* Customer logos (migrated from previous site) */
 body.redesign .trust .brand-row.logos {
   display: grid;
@@ -2484,9 +2373,7 @@ body.redesign .trust .brand-logo:hover img {
     height: 52px;
   }
 }
-
 /* Footer legal links: match deepset.ai (13px, white) */
-
 /* Mobile menu: match deepset.ai rows (15px/500, 53px, 16px gutter, full-bleed dividers, chevron) */
 @media (max-width: 991px) {
   body.redesign .mobile-menu:not([hidden]) {
@@ -2527,12 +2414,10 @@ body.redesign .trust .brand-logo:hover img {
     border-color: transparent;
   }
 }
-
 /* Final CTA heading tracking: same -0.01em as other H2s on deepset.ai */
 body.redesign .final-cta h2 {
   letter-spacing: -0.01em;
 }
-
 /* Card hover as on deepset.ai: title turns brand blue, card lifts with a soft shadow */
 body.redesign .feature-list article h3,
 body.redesign .eco-grid article h3 {
@@ -2548,7 +2433,6 @@ body.redesign .eco-grid article {
 body.redesign .eco-grid article:hover {
   box-shadow: 0 8px 80px rgba(27, 29, 59, 0.2);
 }
-
 /* Card titles: deepset.ai uses 24px/28.8px with normal tracking */
 body.redesign .feature-list h3,
 body.redesign .case-grid h3,
@@ -2557,7 +2441,6 @@ body.redesign .eco-grid h3 {
   line-height: 28.8px;
   letter-spacing: normal;
 }
-
 /* Body copy in cards and section intros: deepset.ai sizes and 80% navy */
 body.redesign .feature-list p,
 body.redesign .case-grid p,
@@ -2571,7 +2454,6 @@ body.redesign .section-heading > p:last-child {
   line-height: 25.2px;
   color: rgba(27, 29, 59, 0.8);
 }
-
 /* Hero divider between headline and intro, full width of the left column as on deepset.ai */
 @media (min-width: 901px) {
   body.redesign .hero h1 {
@@ -2589,7 +2471,6 @@ body.redesign .section-heading > p:last-child {
     max-width: 643px;
   }
 }
-
 /* Dim the page behind the open mobile menu, as deepset.ai does (clipped so the header stays clear) */
 @media (max-width: 991px) {
   body.redesign .mobile-menu:not([hidden]) {
@@ -2597,7 +2478,6 @@ body.redesign .section-heading > p:last-child {
     clip-path: inset(0 -100vmax -100vmax -100vmax);
   }
 }
-
 /* Banner floats over the page like on deepset.ai: it takes no space, so the hero starts right under the header */
 @media (min-width: 901px) {
   body.redesign .announcement {
@@ -2607,7 +2487,6 @@ body.redesign .section-heading > p:last-child {
     min-height: calc(4px + ((100vw - var(--edgevw)) / 2 - 1px) * 1.00141);
   }
 }
-
 /* Resources panel feature card and Products icon rows, as on deepset.ai */
 @media (min-width: 992px) {
   body.redesign .mega-menu.wide:has(.mega-feature) {
@@ -2697,14 +2576,12 @@ body.redesign .mega-feature-body {
   min-width: 0;
   max-width: 100%;
 }
-
 /* Pages without a hero start below the floating banner (it no longer takes space in the flow) */
 @media (min-width: 901px) {
   body.redesign main:not(:has(.hero)) {
     padding-top: 44.4px;
   }
 }
-
 /* Blog article title: deepset.ai uses 44px/48.4px with normal tracking */
 body.redesign .blog-post-content .blog-post-title h1 {
   font-size: 44px;
@@ -2717,7 +2594,6 @@ body.redesign .blog-post-content .blog-post-title h1 {
     line-height: 35.2px;
   }
 }
-
 /* Regular blog card titles and excerpts: deepset.ai uses 20px/24px titles and 14px/16.8px excerpts */
 body.redesign .resource-card:not(.feature-card) > h3 {
   font-size: 1.25rem;
@@ -2728,21 +2604,18 @@ body.redesign .resource-card:not(.feature-card) > p {
   font-size: 14px;
   line-height: 1.2;
 }
-
 /* Featured blog card title: deepset.ai uses 32px/38.4px with -0.32px tracking */
 body.redesign .resource-card.feature-card > h3 {
   font-size: 2rem;
   line-height: 1.2;
   letter-spacing: -0.01em;
 }
-
 /* Blog list: two columns of ~576px cards as on deepset.ai (tutorials/cookbook/integrations keep their grids) */
 @media (min-width: 901px) {
   body.redesign .resource-grid:has(.article-card) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
-
 /* Featured blog post: image left, text right, as the featured card on deepset.ai's blog */
 @media (min-width: 901px) {
   body.redesign .resource-card.feature-card.article-card {
@@ -2774,7 +2647,6 @@ body.redesign .resource-card.feature-card > h3 {
     margin-top: auto;
   }
 }
-
 /* Regular blog cards: 217x112 thumbnail on the left with text beside it, as on deepset.ai's list */
 @media (min-width: 901px) {
   body.redesign .resource-card.article-card:not(.feature-card) {
@@ -2807,7 +2679,6 @@ body.redesign .resource-card.feature-card > h3 {
     margin-top: 16px;
   }
 }
-
 /* Listing page titles: every deepset.ai listing page (resources, blog, case studies, partners) uses 80px/72px with normal tracking */
 @media (min-width: 768px) {
   body.redesign .inner-hero h1 {
@@ -2816,7 +2687,6 @@ body.redesign .resource-card.feature-card > h3 {
     letter-spacing: normal;
   }
 }
-
 @media (max-width: 767px) {
   body.redesign .inner-hero h1 {
     font-size: 40px;
@@ -2824,27 +2694,23 @@ body.redesign .resource-card.feature-card > h3 {
     letter-spacing: normal;
   }
 }
-
 /* deepset.ai blog list cards have no hover state (no style change on any element in the card), so blog cards stay static */
 body.redesign .resource-card.article-card:hover {
   border-color: #e4e6ed;
   box-shadow: none;
 }
-
 /* Use-case card copy: the earlier card-copy rule lost to this selector, so state it here (15px/21px, 80% navy) */
 body.redesign .case-grid article > p:not(.kicker) {
   font-size: 15px;
   line-height: 21px;
   color: rgba(27, 29, 59, 0.8);
 }
-
 /* Code-story intro: deepset.ai body copy is 18px/25.2px at 80% navy */
 body.redesign .code-copy > p:not(.kicker) {
   font-size: 18px;
   line-height: 25.2px;
   color: rgba(27, 29, 59, 0.8);
 }
-
 /* Ambassador banner (ported from main) */
 .redesign .ambassador-note {
   display: flex;
@@ -2869,7 +2735,6 @@ body.redesign .code-copy > p:not(.kicker) {
     align-items: flex-start;
   }
 }
-
 /* Inline code inside links keeps the link colour */
 .redesign a > code {
   color: var(--blue);
@@ -2877,7 +2742,6 @@ body.redesign .code-copy > p:not(.kicker) {
 .redesign a:hover > code {
   color: var(--navy);
 }
-
 /* Secondary header CTA (Get Started) next to Book a Demo */
 .site-header .nav .nav-cta.nav-cta-secondary {
   background: transparent;
@@ -2894,7 +2758,6 @@ body.redesign .code-copy > p:not(.kicker) {
     display: none;
   }
 }
-
 /* Home: hero badges + events embed */
 .hero-badges {
   display: flex;
@@ -2928,7 +2791,6 @@ body.redesign .code-copy > p:not(.kicker) {
   font-size: 13px;
   line-height: 1.4;
 }
-
 /* ---- Footer: one-to-one with deepset.ai's dark footer (extra Haystack links aside) ---- */
 body.redesign .ds-footer {
   --ds-on: #fff;
@@ -3205,7 +3067,6 @@ body.redesign .footer-newsletter.success > .footer-newsletter-note {
     top: 80%;
   }
 }
-
 /* Final CTA: pale blue with navy text (deepset.ai uses light sections ahead of its dark footer; navy sat too close to the footer) */
 body.redesign .final-cta {
   background: #e5edff;
@@ -3223,7 +3084,6 @@ body.redesign .final-cta h2 em {
 body.redesign .final-cta .text-link.light {
   color: #161731;
 }
-
 /* Blog thumbnails: most are 16:9 banners with baked-in text, so show them full-bleed and uncropped.
    List cards stack the image on top (3 columns on wide screens); the post page puts the image under the title at the article column's width. */
 body.redesign .resource-card.article-card:not(.feature-card):has(.article-image img) {

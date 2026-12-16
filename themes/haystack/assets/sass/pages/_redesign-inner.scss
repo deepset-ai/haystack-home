@@ -2,16 +2,15 @@
 // All rules scoped to body.redesign.
 body.redesign {
   --color-bg-light-grey: #fff;
-  --color-dark-grey: #6b708c; // darker for contrast on white
+  --color-dark-grey: #6b708c;
+  // darker for contrast on white
   --color-dark-grey-rgb: 107, 112, 140;
-
   main {
     background: #fff;
   }
   .site-header {
     padding: 0;
   }
-
   // ---- Page hero (tutorials, cookbook, integrations, blog, release notes)
   .page-hero {
     padding: 72px var(--edge, 4vw) 62px;
@@ -55,16 +54,13 @@ body.redesign {
       }
     }
   }
-
   .container.container-padded,
-  .grid-page-content .container,
   .blog-list .container,
   #release-notes .container {
     max-width: none;
     padding-left: var(--edge, 4vw);
     padding-right: var(--edge, 4vw);
   }
-  .grid-page-content,
   .blog-list-content,
   #release-notes {
     background: #fff;
@@ -76,7 +72,6 @@ body.redesign {
     font-size: 1.25rem;
     font-weight: 700;
   }
-
   // ---- Filters
   .grid-page-options .filters,
   .blog-sidebar {
@@ -94,7 +89,6 @@ body.redesign {
     background: #fff;
     color: var(--navy);
   }
-
   // ---- Cards
   .grid-page-card,
   .blog-card,
@@ -138,7 +132,6 @@ body.redesign {
   .blog-card-image img {
     object-fit: cover;
   }
-
   // Integration cards: light card, tinted logo stage
   .grid-page-card.integration-card {
     background: #fff;
@@ -167,7 +160,6 @@ body.redesign {
       color: var(--navy);
     }
   }
-
   .tag,
   .tag.featured,
   .tag.new,
@@ -183,7 +175,6 @@ body.redesign {
     background: var(--blue);
     color: #fff;
   }
-
   // ---- Pagination / buttons
   .blog-pagination a,
   .btn {
@@ -194,7 +185,6 @@ body.redesign {
   a.btn-primary {
     background: var(--blue);
   }
-
   // ---- Overview / docs pages
   .overview.article {
     .toc-sidebar {
@@ -231,7 +221,6 @@ body.redesign {
       }
     }
   }
-
   // ---- Detail pages
   .article-title h1,
   .article-content > h1,
@@ -248,7 +237,6 @@ body.redesign {
   .btn.btn-grey:hover {
     background: var(--blue);
   }
-
   // ---- Card header chips (tutorials, cookbook): same pill language as .tag
   .grid-page-card .grid-page-card-header > div {
     font-size: 0.7rem;
@@ -280,7 +268,6 @@ body.redesign {
     color: #fff;
   }
 }
-
 // ---- Detail page prose (cookbook, tutorials, integrations, blog, release notes)
 body.redesign {
   .article-content,
@@ -331,7 +318,6 @@ body.redesign {
     li a:hover {
       color: var(--navy);
     }
-
     // inline code: sized relative to the prose, pale chip
     :not(pre) > code {
       font-size: 0.86em;
@@ -347,7 +333,6 @@ body.redesign {
       padding: 0.12em 0.4em;
       background: #eef2ff;
     }
-
     // code blocks: pale card, same language as the listing cards
     .highlight {
       margin: 24px 0;
@@ -389,7 +374,6 @@ body.redesign {
       margin: 48px 0;
     }
   }
-
   // left sidebar: small uppercase group labels, quiet links
   .toc-sidebar {
     .accordion-title {
@@ -400,8 +384,7 @@ body.redesign {
       color: #777c98;
     }
     a,
-    .tutorial-card,
-    .cookbook-card {
+    .tutorial-card {
       font-size: 0.9rem;
       line-height: 1.45;
       color: #666b88;
@@ -418,7 +401,6 @@ body.redesign {
     }
   }
 }
-
 // Sticky sidebars sit below the sticky header (76px) and announcement (38px)
 body.redesign {
   @media (min-width: 768px) {
@@ -453,7 +435,6 @@ body.redesign {
     color: #777c98;
   }
 }
-
 // Links inside prose follow the surrounding text size; blog sidebar matches the docs sidebar
 body.redesign {
   .article-content,
@@ -493,11 +474,10 @@ body.redesign {
     }
   }
 }
-
 // ---- Marketing pages (community, ambassadors) + taxonomy index
 body.redesign {
-  --color-medium-grey: #6b708c; // AA contrast on white/cream
-
+  --color-medium-grey: #6b708c;
+  // AA contrast on white/cream
   .term-grid {
     display: flex;
     flex-wrap: wrap;
@@ -525,7 +505,6 @@ body.redesign {
     border-radius: 999px;
     padding: 2px 8px;
   }
-
   .community-hero h1,
   .ambassador-hero h1 {
     font-size: clamp(2.5rem, 5vw, 4.25rem);
@@ -547,7 +526,6 @@ body.redesign {
   .ambassador-requirements h2,
   .ambassador-perks h2,
   .ambassador-process h2,
-  .ambassador-grid-section h2,
   .ambassador-faq h2,
   .ambassador-apply h2 {
     font-size: clamp(2rem, 3.2vw, 2.75rem);
@@ -558,38 +536,25 @@ body.redesign {
   .upcoming-events p,
   .community-livestreams p,
   .community-meetup p,
-  .ambassador-apply p,
-  .requirements-list li {
+  .ambassador-apply p {
     font-size: 1.05rem;
     line-height: 1.7;
-  }
-  .requirements-note,
-  .perks-note {
-    font-style: normal;
-    font-size: 0.95rem;
   }
   .ambassador-faq .faq-item h3 {
     font-size: 1.1rem;
     letter-spacing: 0;
   }
-  .ambassador-faq .faq-item p,
-  .ambassador-bio,
-  .process-subtitle {
+  .ambassador-faq .faq-item p {
     font-size: 1rem;
     line-height: 1.65;
   }
-  .process-subtitle {
-    font-size: 1.1rem;
-  }
 }
-
 // The home-page `.eyebrow` rule must not stretch the launch-week hero pill
 body.redesign .launch-week .eyebrow {
   display: inline-flex;
   width: auto;
   color: #cfdcff;
 }
-
 // Release-note detail pages (single.html): same title scale and quiet GitHub link as other detail pages
 body.redesign .overview.article .article-title {
   h1 {
@@ -619,7 +584,6 @@ body.redesign .overview.article .article-title {
     color: #fff;
   }
 }
-
 // ---- Integration detail pages
 body.redesign {
   .integration-tags .integration-tag {
@@ -696,7 +660,6 @@ body.redesign {
     margin: 28px 0 10px;
   }
 }
-
 // Body figures use the full article column, like the text and the header
 body.redesign .blog-post-content > figure {
   max-width: none;

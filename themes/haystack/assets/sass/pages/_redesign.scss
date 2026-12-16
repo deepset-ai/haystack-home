@@ -44,6 +44,7 @@
   }
   .nav-links {
     display: flex;
+    align-items: center;
   }
   .nav-links a:hover {
     color: var(--blue);
@@ -432,6 +433,7 @@
     position: absolute;
     border: 1px solid #8da7ee;
     border-radius: 10px;
+    box-sizing: content-box;
   }
   .case-visual:before {
     width: 210px;
@@ -514,9 +516,6 @@
     color: #fff;
   }
   /* Community mega menu */
-  .nav-links {
-    align-items: center;
-  }
   .nav-dropdown {
     display: flex;
     align-items: center;
@@ -906,10 +905,6 @@
   :where(a) {
     transition: initial;
   }
-  .case-visual:before,
-  .case-visual:after {
-    box-sizing: content-box;
-  }
 }
 html:has(body.redesign) {
   scroll-behavior: smooth;
@@ -955,16 +950,6 @@ body.redesign .pipeline-flow path {
   stroke-linecap: round;
   stroke-dasharray: 0.1 6;
   vector-effect: non-scaling-stroke;
-}
-body.redesign .pipeline .node {
-  padding: 0;
-  overflow: hidden;
-  border: 1px solid #5b7cf0;
-  border-radius: 11px;
-  background: #fff;
-  box-shadow:
-    0 0 0 4px rgba(107, 145, 255, 0.16),
-    0 14px 30px rgba(51, 86, 241, 0.12);
 }
 body.redesign .pipeline .node small {
   margin: 0;
@@ -1053,6 +1038,11 @@ body.redesign :where(code, pre, kbd, samp) {
 /* ---- deepset.ai header + buttons (measured from deepset.ai's stylesheet) ---- */
 body.redesign .brand .logo-div {
   background: #cad7f8;
+  opacity: 0.6;
+  width: 1px;
+  height: 20px;
+  margin: 0 20px;
+  flex: none;
 }
 body.redesign .brand .hs {
   display: flex;
@@ -1208,6 +1198,14 @@ body.redesign .announcement {
   position: sticky;
   top: 76px;
   z-index: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  height: 36px;
+  padding: 4px 16px;
+  border-radius: 6px;
+  line-height: 21px;
 }
 body.redesign .announcement span:first-child {
   color: #cad7f8;
@@ -1394,13 +1392,6 @@ body.redesign .brand img[src*="deepset-logo-icon"] {
 body.redesign .brand img[src*="deepset-logo-text"] {
   width: 54.7px;
 }
-body.redesign .brand .logo-div {
-  opacity: 0.6;
-  width: 1px;
-  height: 20px;
-  margin: 0 20px;
-  flex: none;
-}
 body.redesign .brand img[src*="haystack-logo-icon"] {
   width: 13.6px;
   margin-right: 8px;
@@ -1443,16 +1434,6 @@ body.redesign .nav-cta {
 }
 body.redesign .hero-actions {
   gap: 12px;
-}
-body.redesign .announcement {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  height: 36px;
-  padding: 4px 16px;
-  border-radius: 6px;
-  line-height: 21px;
 }
 body.redesign .hero {
   padding-left: var(--edge);
@@ -1861,6 +1842,14 @@ body.redesign .err404-num {
 }
 /* Hero agent card: autonomous loop (agent decides between tools and answering), not a linear pipeline */
 body.redesign .pipeline .node {
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid #5b7cf0;
+  border-radius: 11px;
+  background: #fff;
+  box-shadow:
+    0 0 0 4px rgba(107, 145, 255, 0.16),
+    0 14px 30px rgba(51, 86, 241, 0.12);
   width: 42%;
 }
 body.redesign .pipeline .node-a {

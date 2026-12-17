@@ -187,6 +187,8 @@ useCases:
 # Community
 community:
   anchor: community
+  # Set to true only while the Luma calendar has upcoming events; an empty calendar reads as an inactive project.
+  showEvents: false
   title: Join the community
   discord:
     title: Join our Discord

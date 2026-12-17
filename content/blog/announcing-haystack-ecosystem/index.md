@@ -83,7 +83,7 @@ Key capabilities include:
 
 Built on Haystack’s open-source foundation and shaped by real-world production use, Haystack Enterprise Platform helps teams elevate Haystack pipelines into enterprise systems they can operate, share, and scale across the organization.
 
-👉 Try [**Haystack Enterprise Platform for free**](https://www.deepset.ai/deepset-studio) or [**learn more**](https://www.deepset.ai/products-and-services/deepset-ai-platform).
+👉 Try [**Haystack Enterprise Platform for free**](https://www.deepset.ai/haystack-platform) or [**learn more**](https://www.deepset.ai/products-and-services/deepset-ai-platform).
 
 ## Looking Ahead
 

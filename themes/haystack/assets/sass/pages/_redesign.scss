@@ -2877,3 +2877,115 @@ body.redesign .blog-post-content > h4,
 body.redesign .blog-post-content > blockquote {
   max-width: none;
 }
+
+/* ---- Review feedback (Dec 2026) ---- */
+/* "Why" list: larger titles in a tighter list; a code/diff peek opens on hover or focus. */
+body.redesign .feature-list {
+  margin-top: 56px;
+}
+body.redesign .feature-list article {
+  grid-template-columns: 1.1fr 1.4fr 30px;
+  padding: 24px 0;
+  row-gap: 0;
+}
+body.redesign .feature-list h3 {
+  font-size: 36px;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+body.redesign .feature-list p {
+  font-size: 17px;
+  line-height: 1.5;
+}
+body.redesign .feature-list article > span {
+  font-size: 16px;
+}
+body.redesign .feature-list .peek {
+  display: none;
+}
+@media (hover: hover) and (min-width: 992px) {
+  body.redesign .feature-list .peek {
+    display: block;
+    grid-column: 2;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease, opacity 0.25s ease, margin-top 0.35s ease;
+  }
+  body.redesign .feature-list article:hover .peek,
+  body.redesign .feature-list article:focus-within .peek,
+  body.redesign .feature-list article:focus .peek {
+    max-height: 260px;
+    opacity: 1;
+    margin-top: 20px;
+  }
+  body.redesign .feature-list article:focus {
+    outline: none;
+  }
+  body.redesign .feature-list article:focus-visible h3 {
+    color: var(--blue);
+  }
+}
+body.redesign .feature-list .peek-file {
+  background: #232652;
+  color: #cfd6ff;
+  font: 12px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+  padding: 10px 16px;
+  border-radius: 8px 8px 0 0;
+}
+body.redesign .feature-list .peek pre {
+  margin: 0;
+  padding: 16px;
+  background: var(--navy);
+  color: #e8ebff;
+  border-radius: 0 0 8px 8px;
+  font: 13px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace;
+  overflow-x: auto;
+}
+body.redesign .feature-list .peek code span {
+  display: block;
+  white-space: pre;
+  min-height: 1.6em;
+}
+body.redesign .feature-list .peek .add {
+  background: rgba(46, 160, 67, 0.22);
+  color: #b6f2c2;
+}
+body.redesign .feature-list .peek .del {
+  background: rgba(248, 81, 73, 0.2);
+  color: #ffc1bd;
+}
+/* Contrast: newsletter blurb on the blue band and office addresses in the footer */
+body.redesign .community-more .newsletter p {
+  color: rgba(255, 255, 255, 0.92);
+}
+body.redesign .ds-footer-group h3 {
+  opacity: 0.7;
+}
+body.redesign .ds-footer-group details > div {
+  opacity: 1;
+  color: rgba(255, 255, 255, 0.8);
+}
+/* Tutorials / Cookbook listings keep the Overview sidebar */
+body.redesign .docs-shell--catalog {
+  grid-template-columns: 250px minmax(0, 1fr);
+  padding-top: 0;
+}
+body.redesign .docs-shell--catalog .docs-nav {
+  margin-top: 60px;
+}
+body.redesign .docs-shell--catalog .catalog {
+  padding-left: 0;
+  padding-right: 0;
+}
+@media (max-width: 900px) {
+  body.redesign .docs-shell--catalog {
+    grid-template-columns: 1fr;
+  }
+  body.redesign .docs-shell--catalog .docs-nav {
+    position: static;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+    padding: 0 0 22px;
+  }
+}

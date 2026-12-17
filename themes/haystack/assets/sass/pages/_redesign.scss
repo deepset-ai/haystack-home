@@ -355,8 +355,27 @@
     font: 10px monospace;
     color: #9ca3ca;
   }
-  .code-tabs span {
+  .code-tabs [role="tab"] {
+    appearance: none;
+    background: none;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    margin: 0;
     padding: 17px 20px;
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+    height: 100%;
+  }
+  .code-tabs [role="tab"]:hover {
+    color: #fff;
+  }
+  .code-tabs [role="tab"]:focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: -2px;
+  }
+  .code-card pre[hidden] {
+    display: none;
   }
   .code-tabs .active {
     color: #fff;

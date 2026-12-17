@@ -1,0 +1,17 @@
+{{/*
+  Returns true when the Luma calendar lists an event that has not started yet.
+  Reads the public iCal feed at build time. Fails open (returns true) if the feed
+  cannot be fetched or has no parsable dates, so the section never vanishes by accident.
+*/}}
+{{ $has := true }}
+{{ with try (resources.GetRemote "https://api.lu.ma/ics/get?entity=calendar&id=cal-O155CdRencJk5U2" (dict "key" (now.Format "2006-01-02"))) }}
+  {{ if and (not .Err) .Value }}
+    {{ $starts := findRE `(?m)^DTSTART[^:]*:(\d{8})` .Value.Content }}
+    {{ if $starts }}
+      {{ $today := now.UTC.Format "20060102" }}
+      {{ $has = false }}
+      {{ range $starts }}{{ if ge (replaceRE `^DTSTART[^:]*:` "" .) $today }}{{ $has = true }}{{ end }}{{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ return $has }}

@@ -3,14 +3,7 @@
   {{ $current := . }}
   <div class="inner-page">
     <div class="docs-shell">
-      <aside class="docs-nav">
-        <strong>Overview</strong>
-        {{ range where (where .Site.Pages "Section" "overview") "Params.hidden" "!=" true }}
-          {{ if not .IsSection }}<a href="{{ .RelPermalink }}"{{ if eq $current.RelPermalink .RelPermalink }} class="active" aria-current="page"{{ end }}>{{ .Params.title }}</a>{{ end }}
-        {{ end }}
-        <a href="/tutorials/">Tutorials</a>
-        <a href="/cookbook/">Cookbook</a>
-      </aside>
+      {{ partial "redesign/docs-nav.html" . }}
       <article class="docs-content">
         <p class="kicker">Overview</p>
         <h1>{{ .Params.title }}</h1>

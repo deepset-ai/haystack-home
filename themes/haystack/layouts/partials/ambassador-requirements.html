@@ -1,33 +1,17 @@
-{{/* Requirements and status legend */}}
+{{/* Who the program is for (redesign) */}}
 {{ with .Params.requirements }}
-<section class="ambassador-requirements">
-  <div class="container container-padded">
-    <div class="inner">
-      <div class="ambassador-requirements-grid">
-
-        <div class="requirements-column">
-          <h2>{{ .title }}</h2>
-          <ul class="requirements-list">
-            {{ range .items }}
-            <li>
-              <img src="/images/icons/check.svg" alt="" />
-              <span>{{ . }}</span>
-            </li>
-            {{ end }}
-          </ul>
-          {{ with .note }}
-          <p class="requirements-note">{{ . }}</p>
-          {{ end }}
-          {{ with .button }}
-          <div class="requirements-cta">
-            {{ partial "arrow-button" (dict "context" . "type" "link" "text" .text "url" .url "color" "deepset-blue") }}
-          </div>
-          {{ end }}
-        </div>
-
-
-      </div>
-    </div>
+<section class="amb-section amb-requirements">
+  <div class="amb-head">
+    <h2>{{ .title }}</h2>
+  </div>
+  <div class="amb-body">
+    <ul class="amb-checks">
+      {{ range $i, $item := .items }}
+      <li><span class="amb-check" aria-hidden="true">✓</span><span>{{ . }}</span></li>
+      {{ end }}
+    </ul>
+    {{ with .note }}<p class="amb-fine">{{ . }}</p>{{ end }}
+    {{ with .button }}<a class="button button-light" href="{{ .url }}">{{ .text }} <span aria-hidden="true">→</span></a>{{ end }}
   </div>
 </section>
 {{ end }}

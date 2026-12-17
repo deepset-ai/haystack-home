@@ -1,22 +1,15 @@
-{{/* Open NLP Meetup section on the Community page */}}
+{{/* Open NLP Meetup section (redesign) */}}
 {{ with .Params.MeetupSection }}
-  <section class="community-meetup" {{ if .anchor }} id="{{ .anchor }}" {{ end }}>
-    <div class="container container-padded">
-      <div class="inner">
-        <h2>{{ .title }}</h2>
-        <p>{{ .text }}</p>
-        {{ partial "arrow-button" (dict "context" . "type" "link" "text" .buttonText "url" .url) }}
-
-
-        <div class="video-grid">
-          {{ range .videos }}
-            <div class="video">
-              {{ partial "consent-embed" (dict "service" "youtube" "id" .) }}
-            </div>
-          {{ end }}
-         
-        </div>
-      </div>
+<section class="amb-section amb-process com-videos-section"{{ if .anchor }} id="{{ .anchor }}"{{ end }}>
+  <div class="com-head">
+    <div class="amb-head">
+      <h2>{{ .title }}</h2>
+      <p class="amb-sub">{{ .text }}</p>
     </div>
-  </section>
+    <a class="button button-light" href="{{ .url }}" rel="noopener">{{ .buttonText }} <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="com-videos">
+    {{ range .videos }}<div class="video">{{ partial "consent-embed" (dict "service" "youtube" "id" .) }}</div>{{ end }}
+  </div>
+</section>
 {{ end }}

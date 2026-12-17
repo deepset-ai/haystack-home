@@ -206,12 +206,12 @@ community:
     successMessage: Thanks! You'll soon receive a confirmation email 📧
 
   communityTalks:
-    - title: "Breaking Down DeepSeek-R1"
-      videoId: 4HvosulBp7I
+    - title: "AI With Purpose: Solving What Matters"
+      videoId: 5VOgCMw1TVA
 
-    - title: "Evaluating AI with Haystack"
-      videoId: Dy-n_yC3Cto
+    - title: "Open NLP Meetup 15: Web Data Extraction with Trafilatura & Hayhooks"
+      videoId: g4UJG6eIF4I
 
-    - title: "Adding Tools to Agentic Pipelines & Other Experimental Features"
-      videoId: QWx3OzW2Pvo
+    - title: "Accelerating Business Operations with Intelligent Document Processing"
+      videoId: A-M9ZRj_YL4
 ---

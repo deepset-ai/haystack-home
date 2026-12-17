@@ -1,19 +1,9 @@
-{{/* Apply CTA section */}}
+{{/* Apply CTA section (redesign) */}}
 {{ with .Params.apply }}
-<section class="ambassador-apply" {{ with .anchor }}id="{{ . }}"{{ end }}>
-  <div class="container container-padded">
-    <div class="inner">
-      <div class="ambassador-apply-content">
-        <h2>{{ .title }}</h2>
-        <p>{{ .text }}</p>
-        {{ with .note }}
-        <p class="apply-note">{{ . }}</p>
-        {{ end }}
-        {{ with .button }}
-          {{ partial "arrow-button" (dict "context" . "type" "link" "text" .text "url" .url "color" "deepset-blue") }}
-        {{ end }}
-      </div>
-    </div>
-  </div>
+<section class="amb-apply" {{ with .anchor }}id="{{ . }}"{{ end }}>
+  <h2>{{ .title }}</h2>
+  <p>{{ .text }}</p>
+  {{ with .note }}<p class="amb-fine">{{ . }}</p>{{ end }}
+  {{ with .button }}<a class="button button-light" href="{{ .url }}">{{ .text }} <span aria-hidden="true">→</span></a>{{ end }}
 </section>
 {{ end }}

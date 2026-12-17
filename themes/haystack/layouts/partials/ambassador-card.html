@@ -1,42 +1,29 @@
-{{/* Single ambassador card */}}
-<div class="ambassador-card">
-  <div class="ambassador-cover">
+{{/* Single ambassador card (redesign) */}}
+<article class="amb-card">
+  <div class="amb-cover">
     {{ with .Params.image }}
-      <img src="{{ . }}" alt="{{ $.Params.title }}" />
+      <img src="{{ . }}" alt="{{ $.Params.title }}" loading="lazy" />
     {{ else }}
-      <span class="ambassador-cover-initial">{{ substr .Params.title 0 1 }}</span>
+      <span class="amb-initial">{{ substr .Params.title 0 1 }}</span>
     {{ end }}
   </div>
-
-  <div class="ambassador-info">
+  <div class="amb-card-body">
+    {{ with .Params.status }}{{ if ne . "active" }}<span class="tag amb-status amb-status-{{ . }}">{{ . | humanize | title }}</span>{{ end }}{{ end }}
     <h3>{{ .Params.title }}</h3>
-    {{ with .Params.location }}
-    <span class="ambassador-location">{{ . }}</span>
-    {{ end }}
-    {{ with .Params.bio }}
-    <p class="ambassador-bio">{{ . }}</p>
-    {{ end }}
+    {{ with .Params.location }}<p class="amb-location">{{ . }}</p>{{ end }}
+    {{ with .Params.bio }}<p class="amb-bio">{{ . }}</p>{{ end }}
     {{ with .Params.contributions }}
-    <div class="ambassador-contributions">
-      <span class="contributions-label">Contributions</span>
+    <div class="amb-contribs">
+      <span class="amb-label">Contributions</span>
       <ul>
-        {{ range . }}
-        <li>
-          <a href="{{ .url }}" target="_blank" rel="noopener">{{ .title }}</a>
-          <span class="contribution-type">{{ .type }}</span>
-        </li>
-        {{ end }}
+        {{ range . }}<li><a href="{{ .url }}" target="_blank" rel="noopener">{{ .title }}</a> <span>{{ .type }}</span></li>{{ end }}
       </ul>
     </div>
     {{ end }}
     {{ with .Params.socials }}
-    <div class="ambassador-socials">
-      {{ range . }}
-      <a href="{{ .url }}" target="_blank" rel="noopener" aria-label="{{ .name }}">
-        <img src="{{ .icon }}" alt="{{ .name }}" />
-      </a>
-      {{ end }}
+    <div class="amb-socials">
+      {{ range . }}<a href="{{ .url }}" target="_blank" rel="noopener" aria-label="{{ .name }}"><img src="{{ .icon }}" alt="" width="20" height="20" /></a>{{ end }}
     </div>
     {{ end }}
   </div>
-</div>
+</article>

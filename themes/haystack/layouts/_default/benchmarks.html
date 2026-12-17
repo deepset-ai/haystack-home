@@ -8,51 +8,47 @@
   {{ $retrieverSpeed := (index .Site.Data.benchmarks $version "retriever_speed") }}
 
 
-  <div class="container">
-    <div class="inner inner-top">
-      <article class="article-content">
-        <div class="benchmarks-heading">  
-          {{/* Page Title */}}
-          <h1>{{ .Params.title }}</h1>
-
+  <div class="inner-page bench-page">
+    <header class="inner-hero">
+      <p class="breadcrumb">Resources / Benchmarks</p>
+      <div class="inner-hero-copy">
+        <h1>{{ .Params.title }}.</h1>
+        <div>
+          <p>Reader and retriever speed and accuracy for each Haystack release, measured on the same hardware and datasets.</p>
           {{/* Version Select */}}
-          <select id="select-menu" onchange="window.open(this.value,'_self');">
-            {{ $v := .Params.version }}
-
-            {{ range where .Site.RegularPages "Section" "benchmarks" }}
-              <option
-                value="/benchmarks/{{ .Params.version }}"
-                data-version="{{ replace .Params.version "v" "" }}"
-                {{ if eq $v .Params.version }}selected{{ end }}
-              >
-                {{ .Params.version }}
-              </option>
-            {{ end }}
-
-          </select>
-          <span class="focus"></span>
+          <label class="bench-version" for="select-menu">
+            <span>Version</span>
+            <select id="select-menu" onchange="window.open(this.value,'_self');">
+              {{ $v := .Params.version }}
+              {{ range where .Site.RegularPages "Section" "benchmarks" }}
+                <option
+                  value="/benchmarks/{{ .Params.version }}"
+                  data-version="{{ replace .Params.version "v" "" }}"
+                  {{ if eq $v .Params.version }}selected{{ end }}
+                >
+                  {{ .Params.version }}
+                </option>
+              {{ end }}
+            </select>
+          </label>
         </div>
+      </div>
+    </header>
 
-        {{/* Reader Performance */}}
-        <h2>{{ $readerPerformance.title }}</h2>
-        <p>{{ $readerPerformance.description | safeHTML }}</p>
-        <div id="reader-performance" class="google-chart"></div>
-
-        {{/* Retriever Performance */}}
-        <h2>{{ $retrieverPerformance.title }}</h2>
-        <p>{{ $retrieverPerformance.description | safeHTML }}</p>
-        <div id="retriever-performance" class="google-chart"></div>
-
-        {{/* Retriever Accuracy */}}
-        <h2>{{ $retrieverAccuracy.title }}</h2>
-        <p>{{ $retrieverAccuracy.description | safeHTML }}</p>
-        <div id="retriever-accuracy" class="google-chart"></div>
-
-        {{/* Retriever Speed */}}
-        <h2>{{ $retrieverSpeed.title }}</h2>
-        <p>{{ $retrieverSpeed.description | safeHTML }}</p>
-        <div id="retriever-speed" class="google-chart"></div>
-      </article>
+    <div class="bench-body">
+      {{ range $s := (slice
+        (dict "id" "reader-performance" "d" $readerPerformance)
+        (dict "id" "retriever-performance" "d" $retrieverPerformance)
+        (dict "id" "retriever-accuracy" "d" $retrieverAccuracy)
+        (dict "id" "retriever-speed" "d" $retrieverSpeed)) }}
+      <section class="bench-section">
+        <div class="bench-copy">
+          <h2>{{ $s.d.title }}</h2>
+          <p>{{ $s.d.description | safeHTML }}</p>
+        </div>
+        <div id="{{ $s.id }}" class="google-chart"></div>
+      </section>
+      {{ end }}
     </div>
   </div>
 
@@ -83,6 +79,14 @@
       }
 
       {{/* Draw Charts */}}
+      const chartBase = {
+        fontName: "Haffer, Arial, sans-serif",
+        colors: ["#3356f1", "#1b1d3b", "#8ea7ff", "#c3cff7"],
+        textStyle: { color: "#555b78" },
+        hAxis: { textStyle: { color: "#555b78" }, gridlines: { color: "#e6eaf7" } },
+        vAxis: { textStyle: { color: "#555b78" }, gridlines: { color: "#e6eaf7" } },
+      }
+
       const readerPerformance = {{ $readerPerformance }}
       const retrieverPerformance = {{ $retrieverPerformance }}
       const retrieverAccuracy = {{ $retrieverAccuracy }}
@@ -122,7 +126,7 @@
         const options = {
           "width": "100%",
           "height": 400,
-          colors: ["#22BA99", "#63C7CA", "#49B0E4", "#FBB14B"],
+          ...chartBase,
           bar: {
             groupWidth: "65%",
           },
@@ -158,7 +162,7 @@
         const options = {
           "width": "100%",
           "height": 500,
-          colors: ["#22BA99", "#63C7CA", "#49B0E4", "#FBB14B"],
+          ...chartBase,
           bar: {
             groupWidth: "65%",
           },
@@ -211,7 +215,7 @@
         const options = {
           "width": "100%",
           "height": 500,
-          colors: ["#22BA99", "#FBB14B", "#63C7CA", "#49B0E4"],
+          ...chartBase,
           hAxis: {
             title: retrieverAccuracy.axis[0].x,
           },
@@ -267,7 +271,7 @@
         const options = {
           "width": "100%",
           "height": 500,
-          colors: ["#22BA99", "#63C7CA", "#49B0E4", "#FBB14B"],
+          ...chartBase,
           hAxis: {
             title: retrieverSpeed.axis[0].x,
           },

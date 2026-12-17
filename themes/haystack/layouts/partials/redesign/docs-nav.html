@@ -1,0 +1,11 @@
+{{/* Overview sidebar. Context: current page (or nil) plus .section ("tutorials", "cookbook") for the active entry. */}}
+{{ $current := . }}
+{{ $section := "" }}{{ with .Section }}{{ $section = . }}{{ end }}
+<aside class="docs-nav">
+  <strong>Overview</strong>
+  {{ range where (where site.Pages "Section" "overview") "Params.hidden" "!=" true }}
+    {{ if not .IsSection }}<a href="{{ .RelPermalink }}"{{ if eq $current.RelPermalink .RelPermalink }} class="active" aria-current="page"{{ end }}>{{ .Params.title }}</a>{{ end }}
+  {{ end }}
+  <a href="/tutorials/"{{ if eq $section "tutorials" }} class="active" aria-current="page"{{ end }}>Tutorials</a>
+  <a href="/cookbook/"{{ if eq $section "cookbook" }} class="active" aria-current="page"{{ end }}>Cookbook</a>
+</aside>

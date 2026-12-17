@@ -1,16 +1,15 @@
-{{/* Upcoming Events */}}
+{{/* Upcoming Events (redesign) */}}
 {{ with .Params.eventsSection }}
-<section class="upcoming-events" {{ if .anchor }} id="{{ .anchor }}" {{ end }}>
-    <div class="container container-padded">
-    <div class="upcoming-events">
-        <h2>{{ .title }}</h3>
-            <p>{{ .text }}</p>
-            {{ partial "arrow-button" (dict "context" . "type" "link" "text" .buttonText "url" .url) }}
-            
-            <div class="luma-embed">
-                {{ partial "consent-embed" (dict "service" "luma" "height" "450" "width" "100%" "style" "border: 2px solid #01AE9D; border-radius: 4px") }}
-            </div>
+<section class="amb-section com-events"{{ if .anchor }} id="{{ .anchor }}"{{ end }}>
+  <div class="com-head">
+    <div class="amb-head">
+      <h2>{{ .title }}</h2>
+      <p class="amb-sub">{{ .text }}</p>
     </div>
-</div>
+    <a class="button button-light" href="{{ .url }}" rel="noopener">{{ .buttonText }} <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="luma-embed com-embed">
+    {{ partial "consent-embed" (dict "service" "luma" "height" "450" "width" "100%") }}
+  </div>
 </section>
 {{ end }}

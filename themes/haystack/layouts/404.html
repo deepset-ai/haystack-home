@@ -1,19 +1,8 @@
 {{ define "main" }}
-<div class="error-page">
-  <div class="container">
-    <div class="inner">
-      <div class="text">
-        <span>404</span>
-
-        <p>Sorry, the page you were looking for was not found 😔</p>
-      </div>
-
-        <div class="buttons">
-          {{ partial "arrow-button" (dict "context" . "type" "link" "text" "Back to Homepage" "url" "/" "color" "green") }}
-          {{ partial "arrow-button" (dict "context" . "type" "link" "text" "Documentation" "url" "https://docs.haystack.deepset.ai/docs" "color" "green") }}
-          {{ partial "arrow-button" (dict "context" . "type" "link" "text" "Haystack Blog" "url" "https://haystack.deepset.ai/blog" "color" "green") }}
-        </div>
-      </div>
-    </div>
-  </div>
+<div class="err404" role="main">
+  <span class="err404-num" aria-hidden="true">404</span>
+  <i class="err404-b1"></i><i class="err404-b2"></i><i class="err404-b3"></i><i class="err404-b4"></i>
+  <a class="err404-btn" href="/">get back to home page <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 10L10 2M4 2h6v6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  <p class="err404-text">it seems the page you are looking for doesn't exist.</p>
+</div>
 {{ end }}

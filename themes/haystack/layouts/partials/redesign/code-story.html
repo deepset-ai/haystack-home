@@ -1,0 +1,47 @@
+<section class="code-story section"><div class="code-card"><div class="code-tabs" role="tablist" aria-label="Example files"><button type="button" role="tab" id="tab-pipeline" aria-selected="true" aria-controls="panel-pipeline" class="active">pipeline.py</button><button type="button" role="tab" id="tab-output" aria-selected="false" aria-controls="panel-output" tabindex="-1">output.json</button><i aria-hidden="true">•••</i></div><pre id="panel-pipeline" role="tabpanel" aria-labelledby="tab-pipeline" tabindex="0"><code>from haystack import Pipeline
+from haystack.components.builders import PromptBuilder
+
+pipeline = Pipeline()
+pipeline.add_component("retriever", retriever)
+pipeline.add_component("prompt", PromptBuilder(template))
+pipeline.add_component("llm", generator)
+
+pipeline.connect("retriever", "prompt.documents")
+pipeline.connect("prompt", "llm")
+
+result = pipeline.run({"query": question})</code></pre><pre id="panel-output" role="tabpanel" aria-labelledby="tab-output" tabindex="0" hidden><code>{
+  "retriever": {
+    "documents": [
+      {"content": "Haystack is an open-source AI framework…", "score": 0.92}
+    ]
+  },
+  "llm": {
+    "replies": [
+      "Haystack is an open-source framework for building production-ready, LLM-powered applications."
+    ]
+  }
+}</code></pre><div class="code-status"><span>● main</span><span>Python 3.12</span></div></div><div class="code-copy"><h2>Your stack.<br>Your logic.<br>Your advantage.</h2><p>Haystack gives developers small, interoperable building blocks instead of a rigid platform. Compose exactly the AI system your use case needs.</p><a class="text-link" href="/overview/intro/">Explore the documentation <span aria-hidden="true">↗</span></a></div></section>
+<script>
+(function () {
+  var card = document.currentScript.previousElementSibling.querySelector('.code-card');
+  if (!card) return;
+  var tabs = Array.prototype.slice.call(card.querySelectorAll('[role="tab"]'));
+  function select(tab, focus) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.classList.toggle('active', on);
+      t.setAttribute('aria-selected', on);
+      t.tabIndex = on ? 0 : -1;
+      card.querySelector('#' + t.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (focus) tab.focus();
+  }
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener('click', function () { select(tab); });
+    tab.addEventListener('keydown', function (e) {
+      var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (d) { e.preventDefault(); select(tabs[(i + d + tabs.length) % tabs.length], true); }
+    });
+  });
+})();
+</script>

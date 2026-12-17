@@ -2915,7 +2915,7 @@ body.redesign .feature-list .peek {
   body.redesign .feature-list article:hover .peek,
   body.redesign .feature-list article:focus-within .peek,
   body.redesign .feature-list article:focus .peek {
-    max-height: 260px;
+    max-height: 320px;
     opacity: 1;
     margin-top: 20px;
   }
@@ -2933,26 +2933,26 @@ body.redesign .feature-list .peek-file {
   padding: 10px 16px;
   border-radius: 8px 8px 0 0;
 }
-body.redesign .feature-list .peek pre {
-  margin: 0;
+body.redesign .feature-list .peek-code {
   padding: 16px;
   background: var(--navy);
-  color: #e8ebff;
   border-radius: 0 0 8px 8px;
   font: 13px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace;
   overflow-x: auto;
 }
-body.redesign .feature-list .peek code span {
+body.redesign .feature-list .peek-code span {
   display: block;
   white-space: pre;
   min-height: 1.6em;
+  color: #e8ebff;
+  font: inherit;
 }
-body.redesign .feature-list .peek .add {
-  background: rgba(46, 160, 67, 0.22);
+body.redesign .feature-list .peek-code .add {
+  background: rgba(46, 160, 67, 0.28);
   color: #b6f2c2;
 }
-body.redesign .feature-list .peek .del {
-  background: rgba(248, 81, 73, 0.2);
+body.redesign .feature-list .peek-code .del {
+  background: rgba(248, 81, 73, 0.26);
   color: #ffc1bd;
 }
 /* Contrast: newsletter blurb on the blue band and office addresses in the footer */
